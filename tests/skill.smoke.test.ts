@@ -10,11 +10,12 @@ const read = (p: string) => readFileSync(join(root, p), 'utf8');
 describe('plugin manifest', () => {
   const plugin = JSON.parse(read('.claude-plugin/plugin.json'));
 
-  it('declares name, version, and the bundled MCP server', () => {
+  it('declares name, version and the bundled skill', () => {
     expect(plugin.name).toBe('rlu-ghl');
     expect(plugin.version).toBeTruthy();
-    expect(plugin.mcpServers?.['rlu-ghl']?.command).toBe('node');
-    expect(plugin.mcpServers['rlu-ghl'].args.join(' ')).toContain('dist/server.js');
+    // The plugin ships the skill only; the MCP server is registered by the installer (claude mcp add).
+    expect(plugin.skills).toContain('./skills/rlu-ghl');
+    expect(plugin.mcpServers).toBeUndefined();
   });
 });
 
