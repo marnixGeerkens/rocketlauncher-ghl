@@ -1,176 +1,141 @@
+<div align="center">
+
 # Rocket Launcher MCP (`rlu-ghl`)
 
-**Control your own GoHighLevel account from the terminal, from Claude Code, or from any MCP client.**
-A 3-tier engine that does what a human can do in the GHL UI, exposed as a **CLI + MCP server +
-Claude Code skill** from one TypeScript codebase. Free and open source.
+**Run your whole GoHighLevel account from one command line, from Claude Code, or from any AI app.**
+Free and open source. Built for people who use GoHighLevel, not for developers.
 
-You run `rlu-ghl` against **your own** GoHighLevel account with **your own** credentials.
-Nothing is sent anywhere except to GoHighLevel.
+[![License: GoHighLevel MCP Server Community License](https://img.shields.io/badge/license-community%20(free)-blue)](LICENSE)
+[![Node 20+](https://img.shields.io/badge/node-%E2%89%A520-brightgreen)](https://nodejs.org/en/download)
+[![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)](docs/INSTALL.md)
+[![MCP](https://img.shields.io/badge/MCP-server-8A2BE2)](docs/INSTALL.md#claude-code)
 
-> **No GoHighLevel account yet?** Start a free trial: [30-day free GoHighLevel trial](https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher) (partner link)
+<img src="docs/media/demo.gif" alt="Terminal demo: rlu-ghl --help, auth status, kit import dry run" width="760">
 
----
+</div>
 
-## Install
+GoHighLevel's public API cannot create workflows, build funnels or set up AI agents. `rlu-ghl` can: it uses the
+official API when there is one and falls back to the same internal API and browser your own login uses. One tool, three
+ways to use it: a **CLI**, an **MCP server** (for Claude Code, Cursor, Codex) and a **Claude Code skill**.
+Everything runs on your computer with your own credentials. Nothing is sent anywhere except to GoHighLevel.
 
-macOS, Linux, or Windows (Git Bash). Needs Node 20+ and git.
+> **No GoHighLevel account yet?** [Start the 30-day trial](https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher) (partner link)
 
-```bash
-git clone https://github.com/rocketlauncher-university/rocketlauncher-ghl.git && cd rocketlauncher-ghl && bash install.sh
+## What you can do
+
+| Goal | Command |
+|---|---|
+| See if you are connected | `rlu-ghl auth status` |
+| Search contacts, pipelines, calendars (1,200+ official API tools) | `rlu-ghl call search_contacts '{"limit":5}'` |
+| Preview any change before it happens | `rlu-ghl call create_contact '{"firstName":"Ada"}' --dry-run` |
+| Import **176 workflows, 17 funnels, 25 AI agents, 19 voice agents, 66 AI-built sites** into your account | `rlu-ghl kit import --loc <locationId> --from kits/rocketlauncher-master` |
+| Build a workflow from a sentence | `rlu-ghl workflow build-ai "text new leads within 5 minutes" --dry-run` |
+| List your AI agents | `rlu-ghl super-agent list` |
+| Find leads and push them to your CRM | `rlu-ghl leads search "dentist" --where "Antwerp" --max 25` |
+| Rebuild any website as a GoHighLevel site | `rlu-ghl rebuild extract https://example.com` |
+| Ask Claude in plain language | "How many contacts did I get this week?" (with the plugin or MCP server) |
+
+Every write is blocked until you say `--yes`, and everything big starts as a dry run. See [how it works](docs/HOW-IT-WORKS.md#safety-model).
+
+## Quickstart (about 10 minutes)
+
+**1. Install.** You need [Node.js 20+](https://nodejs.org/en/download) and [git](https://git-scm.com/downloads), then:
+
+```powershell
+# Windows PowerShell
+irm https://raw.githubusercontent.com/marnixGeerkens/rocketlauncher-ghl/main/install.ps1 | iex
 ```
 
-The installer checks Node, installs dependencies, builds, links the `rlu-ghl` command, creates
-`~/.rlu-ghl/.env` (chmod 600) and installs Chromium for Tier 3 (skip with `RLU_GHL_NO_BROWSER=1`).
+```bash
+# macOS / Linux / Git Bash
+curl -fsSL https://raw.githubusercontent.com/marnixGeerkens/rocketlauncher-ghl/main/install.sh | bash
+```
 
-## Quickstart
-
-1. In GoHighLevel: **Settings -> Private Integrations -> Create** a token (give it the scopes you need).
-2. Put it in `~/.rlu-ghl/.env`:
+**2. Add your credentials.** In GoHighLevel: **Settings, Private Integrations, Create new Integration**, tick the scopes,
+copy the `pit-...` token. Your **Location ID** is under **Settings, Business Profile**. Put both in
+`~/.rlu-ghl/.env`:
 
 ```ini
 GHL_API_KEY=pit-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-GHL_LOCATION_ID=your-location-id       # required, there is no default
+GHL_LOCATION_ID=yourLocationId
 ```
 
-3. Check it:
+Step by step with the exact clicks: [docs/INSTALL.md](docs/INSTALL.md#3-get-your-credentials).
+
+**3. Check it.** Open a new terminal:
 
 ```bash
-rlu-ghl auth status                       # which tiers are ready (tokens are redacted)
-rlu-ghl tools list -s contact             # discover tools
-rlu-ghl call search_contacts '{"limit":5}'
+rlu-ghl auth status
 ```
 
-For Tier 2/3 (workflows, funnel builder, anything with no public API) log in once from your own
-browser session:
+![auth status](docs/media/auth-status.png)
+
+`Tier 1 ... ready` means you are connected. Next: [your first 10 commands](docs/GETTING-STARTED.md).
+For workflows, funnels and AI agents run `rlu-ghl auth login` once (opens a browser, [details](docs/INSTALL.md#optional-tier-2-and-3-login)).
+
+## Use it with Claude Code, Cursor or Codex
+
+```text
+/plugin marketplace add marnixGeerkens/rocketlauncher-ghl
+/plugin install rlu-ghl@rocketlauncher
+```
 
 ```bash
-rlu-ghl auth login          # headful login, harvests the session into ~/.rlu-ghl/sessions/
-rlu-ghl call list_workflows # now served by Tier 2
+claude mcp add --scope user rlu-ghl -- node ~/rocketlauncher-mcp/dist/server.js
 ```
+
+Cursor and Codex snippets: [docs/INSTALL.md](docs/INSTALL.md#claude-code).
+
+## The Master Kit
+
+The free RocketLauncher Master Kit is a complete GoHighLevel setup as plain JSON files. It does not rely on a snapshot
+share link, so it keeps working. One command previews it, one command builds it in your account.
+
+![Workflows imported from the Master Kit](docs/media/ghl-workflows.png)
+
+Step by step, with what needs manual work afterwards: [docs/MASTER-KIT.md](docs/MASTER-KIT.md).
 
 ## The 3-tier engine
 
-One capability = one typed function. The CLI, the MCP server and the Claude Code skill all wrap
-the same functions. The dispatcher tries the preferred tier, falls through on unsupported/4xx,
-**reports which tier served each call**, honors `--tier`, and never writes without the safe-mode gate.
+```mermaid
+flowchart LR
+  A["CLI / MCP / Claude skill"] --> D{{"Dispatcher + safety gate"}}
+  D --> T1["Tier 1: official API<br/>your token"]
+  D --> T2["Tier 2: internal app API<br/>your session"]
+  D --> T3["Tier 3: browser<br/>Playwright"]
+```
 
-| Tier | Surface | Unlocks |
-|---|---|---|
-| **1** | Public v2 API (`services.leadconnectorhq.com`) | Hundreds of supported, rate-limited tools. Default. |
-| **2** | Internal API (`backend.leadconnectorhq.com`) | What Tier 1 refuses: workflow create/edit, funnel builder, agents, dashboards. Auth = session token from your own browser. |
-| **3** | Playwright browser driver | Universal fallback for anything with no API; also harvests the Tier-2 session. |
+Tier 1 is the documented API (stable). Tier 2 and 3 unlock what the API refuses (workflow create/edit, funnel builder,
+agents) using your own logged-in session. They are undocumented and can break when GoHighLevel changes its app: use them
+on your own account, at your own risk. The CLI always tells you which tier served a call.
+More: [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md).
 
-## Command groups
+## Documentation
 
-Run `rlu-ghl --help` and `rlu-ghl <group> --help` (full reference: [`docs/CLI.md`](docs/CLI.md)).
-
-| Group | What it does |
+| | |
 |---|---|
-| `auth`, `tools`, `call`, `commands` | credentials, tool registry, generic dispatcher, offline command inventory |
-| `workflow`, `workflow-v3` | build and inspect workflows (Tier 2 + AI builder, official beta API) |
-| `agent`, `super-agent`, `askai`, `voice-ai` | AI Agents, Agent Studio super agents, Ask AI platform, Voice AI |
-| `vibe` / `studio`, `rebuild` | AI Studio app builder; rebuild any site as a GHL-powered site |
-| `funnels`, `dashboard`, `custom-values`, `apps` | funnels and pages, reporting dashboards, custom values, marketplace apps |
-| `location`, `pit`, `provision`, `clients`, `tenants` | sub-accounts, per-location tokens, client provisioning, multi-tenant MCP |
-| `snapshots`, `saas`, `users` | agency snapshots, SaaS mode, users |
-| `template` | master-website template factory |
-| `leads` | lead generator |
-| `blueprint`, `knowledge`, `changelog`, `notify`, `skill`, `browser` | desired-state planning, offline knowledge search, changelog diff, email notify, skill export, Tier-3 helpers |
+| [INSTALL](docs/INSTALL.md) | Windows, macOS, Linux, Claude Code plugin, MCP for Cursor/Codex, top 13 errors |
+| [GETTING-STARTED](docs/GETTING-STARTED.md) | Your first 10 commands |
+| [MASTER-KIT](docs/MASTER-KIT.md) | What is inside and how to import it |
+| [COMMANDS](docs/COMMANDS.md) | Every command group, generated from the CLI |
+| [HOW-IT-WORKS](docs/HOW-IT-WORKS.md) | Tiers, safety model, diagram |
+| [FAQ](docs/FAQ.md) | Is it free, safe, allowed? |
+| [Lead Miner](docs/LEADMINER.md) | Generate and push leads |
+| [All docs](docs/README.md) | Everything else |
 
-## Portable snapshot kits
+## Community and links
 
-`kits/` holds a free, portable snapshot you can export from one account and import into another
-with `rlu-ghl kit export` / `rlu-ghl kit import` (see [`kits/README.md`](kits/README.md) once the
-kit feature is merged). Every import previews under `--dry-run` first.
-
-## Lead generator (`rlu-ghl leads`)
-
-Generate leads (Apify-powered Lead Miner dashboard), search them, land them in your CRM with your
-own tags, email them and hand them to a workflow or AI agent.
-
-```bash
-rlu-ghl leads status --location <locationId>
-rlu-ghl leads search "dentist" --where "Antwerp, Belgium" --max 25 --cap 0.50 --yes --watch
-rlu-ghl leads push <runId> --yes --wait
-rlu-ghl leads pipeline "roofer" --where "Hasselt" --max 20 --cap 0.50 --tags "roofer-lead" --yes
-```
-
-Anything that spends money or writes to the CRM previews under `--dry-run` and refuses to run
-without `--yes`. Details: [`docs/LEADMINER.md`](docs/LEADMINER.md). The Lead Miner app origin can be
-overridden with `LEADMINER_ORIGIN`.
-
-## Site rebuilder (`rlu-ghl rebuild`)
-
-Turn any existing website into a GoHighLevel-powered site: `extract` -> `plan` -> `build` ->
-`publish` -> `verify`. The build step pushes a compiled site into an AI Studio (Vibe) project with
-zero AI credits and is gated.
-
-```bash
-rlu-ghl rebuild extract https://example.com
-rlu-ghl rebuild plan example-com
-rlu-ghl rebuild build example-com --dry-run
-```
-
-## Safety
-
-- **Dry-run first**: global `--dry-run` previews every create/update/delete.
-- **Safe mode**: writes need confirmation (`--yes`); destructive operations are double-gated.
-- **Secrets are never printed**: tokens are redacted in all output and logs.
-- **No default account**: `GHL_LOCATION_ID` is required and the CLI errors if it is unset.
-- Rate limits are respected with throttling and exponential backoff on 429.
-
-## Compliance and stability
-
-Tier 1 uses GoHighLevel's documented public API. **Tiers 2 and 3 use undocumented internal
-endpoints and drive the web app with your own logged-in session.** They can break without notice
-when GoHighLevel changes its app, may not be covered by GoHighLevel's terms, and act only on the
-account you log in with. Use them at your own risk, on your own account, and prefer Tier 1 whenever
-a public endpoint exists. This project is not affiliated with or endorsed by GoHighLevel.
-
-## Configuration
-
-Credentials load from `process.env`, then `~/.rlu-ghl/.env`.
-
-| Key | Required | Notes |
-|---|---|---|
-| `GHL_API_KEY` | yes (or OAuth) | Private Integration Token (`pit-...`) |
-| `GHL_LOCATION_ID` | **yes** | No default |
-| `GHL_API_VERSION` | no | `Version` HTTP header, default `2021-07-28` (not a year) |
-| `RLU_NOTIFY_TO` | no | default recipient for `rlu-ghl notify` |
-| `LEADMINER_ORIGIN` | no | Lead Miner app origin |
-
-`GHL_API_VERSION` is the HTTP `Version` header HighLevel requires on every call, **not the project year**:
-
-```ini
-GHL_API_VERSION=2023-02-21
-```
-
-Do not change it to `2026` unless HighLevel publishes a new required version. `rlu-ghl` falls back
-to `2021-07-28` when unset and accepts a per-call `--api-version` override.
-
-Session state for Tiers 2/3 lives under `~/.rlu-ghl/sessions/<account>/` and is never committed.
-See [`.env.example`](.env.example).
-
-## Use with Claude Code / MCP clients
-
-- Skill: `skills/rlu-ghl/SKILL.md` (also `.claude-plugin/plugin.json` bundles the MCP server).
-- MCP server: `node dist/server.js` (stdio) or `npm run start:http`. See [`AGENT_SETUP.md`](AGENT_SETUP.md).
-
-## Development
-
-```bash
-npm run build && npm run typecheck && npm run lint && npx jest
-```
-
-See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+- Join the community: [RocketLauncher University on Skool](https://www.skool.com/rocketlauncher-university)
+- Website: [rocketlauncher.ai](https://rocketlauncher.ai)
+- Bugs and ideas: [GitHub issues](https://github.com/marnixGeerkens/rocketlauncher-ghl/issues/new/choose)
+- Security: [SECURITY.md](SECURITY.md). Contributing: [CONTRIBUTING.md](CONTRIBUTING.md). Changes: [CHANGELOG.md](CHANGELOG.md)
 
 ## License and attribution
 
-Rocket Launcher MCP is a free, open-source extension of an upstream GoHighLevel MCP server. The
-Tier-1 surface is derived from
-[BusyBee3333/Go-High-Level-MCP-2026-Complete](https://github.com/BusyBee3333/Go-High-Level-MCP-2026-Complete)
-(lineage: [mastanley13/GoHighLevel-MCP](https://github.com/mastanley13/GoHighLevel-MCP)),
-(c) 2024 StrategixAI LLC, under the **GoHighLevel MCP Server Community License**: see
-[`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). That license permits free use, modification and free
-redistribution with attribution, and prohibits commercial resale. Tiers 2 and 3 are original code.
-The upstream documentation is preserved at [`README.upstream.md`](README.upstream.md).
+Rocket Launcher MCP is a free, open-source extension of an upstream GoHighLevel MCP server. The Tier-1 surface is derived
+from [BusyBee3333/Go-High-Level-MCP-2026-Complete](https://github.com/BusyBee3333/Go-High-Level-MCP-2026-Complete)
+(lineage: [mastanley13/GoHighLevel-MCP](https://github.com/mastanley13/GoHighLevel-MCP)), (c) 2024 StrategixAI LLC,
+under the **GoHighLevel MCP Server Community License**: see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). It permits free
+use, modification and free redistribution with attribution, and prohibits commercial resale. Tiers 2 and 3 are original
+code. The upstream README is preserved at [`docs/internal/README.upstream.md`](docs/internal/README.upstream.md).
+Not affiliated with or endorsed by GoHighLevel.
