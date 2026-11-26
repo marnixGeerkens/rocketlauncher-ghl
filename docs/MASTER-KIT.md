@@ -32,9 +32,9 @@ Exact numbers and the export date are in `kits/rocketlauncher-master/manifest.js
 
 *This preview ran against an account that already had the kit, so most rows say `exists`. In a fresh account the numbers sit under `create`.*
 
-![Imported workflows in GoHighLevel](media/ghl-workflows.png)
+![Imported workflows in GoHighLevel](media/gallery/workflows.png)
 
-![Imported funnels in GoHighLevel](media/ghl-funnels.png)
+![Imported funnels in GoHighLevel](media/gallery/funnels.png)
 
 ## Import it, step by step
 
@@ -92,7 +92,7 @@ rlu-ghl kit import --loc <locationId> --from kits/rocketlauncher-master --only v
 Every created asset is logged in `~/.rlu-ghl/audit.jsonl`. At the end you get a list of "references with no mapping":
 things the importer could not wire for you.
 
-![Imported Super Agents in GoHighLevel](media/ghl-super-agents.png)
+![Imported Super Agents in GoHighLevel](media/gallery/agents.png)
 
 ## What needs manual work afterwards
 
