@@ -14,7 +14,8 @@ $RluHome    = Join-Path $HOME '.rlu-ghl'
 function Say($m)  { Write-Host "> $m" -ForegroundColor Cyan }
 function Ok($m)   { Write-Host "OK $m" -ForegroundColor Green }
 function Warn($m) { Write-Host "! $m" -ForegroundColor Yellow }
-function Die($m)  { Write-Host "ERROR: $m" -ForegroundColor Red; exit 1 }
+# throw (not exit): with "irm | iex" an exit would close the user's PowerShell window and hide the message.
+function Die($m)  { Write-Host "ERROR: $m" -ForegroundColor Red; throw "install stopped: $m" }
 # Run a native command and stop if it fails.
 function Run($exe, [string[]]$a) { & $exe @a; if ($LASTEXITCODE -ne 0) { Die "'$exe $($a -join ' ')' failed (exit $LASTEXITCODE)" } }
 
