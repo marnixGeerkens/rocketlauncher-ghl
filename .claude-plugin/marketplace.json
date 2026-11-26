@@ -1,0 +1,15 @@
+{
+  "name": "rocketlauncher",
+  "description": "Rocket Launcher: free GoHighLevel control (CLI, MCP, Claude Code skill).",
+  "owner": {
+    "name": "RocketLauncher",
+    "url": "https://rocketlauncher.ai"
+  },
+  "plugins": [
+    {
+      "name": "rlu-ghl",
+      "source": "./",
+      "description": "Run your GoHighLevel account from Claude Code through the rlu-ghl CLI."
+    }
+  ]
+}

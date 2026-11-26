@@ -1,17 +1,14 @@
 {
   "name": "rlu-ghl",
-  "version": "0.1.0",
-  "description": "Rocket Launcher MCP — the 3-tier GoHighLevel control system. Bundles the GHL MCP server and the rlu-ghl skill (drives the token-efficient CLI). Free & open-source.",
+  "version": "1.0.0",
+  "description": "Rocket Launcher MCP: teaches Claude Code to run your GoHighLevel account through the rlu-ghl CLI (contacts, workflows, funnels, AI agents, kits). Needs the rlu-ghl install (install.sh / install.ps1). Free and open source.",
   "author": {
-    "name": "Rocketlauncher University"
+    "name": "RocketLauncher",
+    "url": "https://rocketlauncher.ai"
   },
-  "homepage": "https://github.com/rocketlauncher-university/rocketlauncher-ghl",
+  "homepage": "https://github.com/marnixGeerkens/rocketlauncher-ghl",
+  "repository": "https://github.com/marnixGeerkens/rocketlauncher-ghl",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": ["gohighlevel", "ghl", "crm", "mcp", "cli", "rocket-launcher"],
-  "mcpServers": {
-    "rlu-ghl": {
-      "command": "node",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/server.js"]
-    }
-  }
+  "skills": ["./skills/rlu-ghl"]
 }

@@ -1,17 +1,15 @@
 #!/usr/bin/env node
 /**
  * rlu-ghl launcher. Imports the compiled CLI from dist/ and runs it.
- * Build first: `npm run build`.
+ * Build first: `npm run build` (the installer does this for you).
  */
-import { fileURLToPath, pathToFileURL } from 'node:url';
-import { dirname, join } from 'node:path';
-import { existsSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
+import { findBuilt } from './_root.mjs';
 
-const here = dirname(fileURLToPath(import.meta.url));
-const entry = join(here, '..', 'dist', 'cli', 'index.js');
+const entry = findBuilt('dist/cli/index.js');
 
-if (!existsSync(entry)) {
-  console.error('rlu-ghl: build output missing. Run `npm run build` first.');
+if (!entry) {
+  console.error('rlu-ghl: build output missing. Run the installer (bash install.sh) or `npm ci && npm run build`.');
   process.exit(1);
 }
 
