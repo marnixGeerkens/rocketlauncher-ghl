@@ -8,6 +8,7 @@
 4. [COMMANDS.md](COMMANDS.md): every command group (generated from the CLI)
 5. [HOW-IT-WORKS.md](HOW-IT-WORKS.md): the three tiers and the safety model
 6. [FAQ.md](FAQ.md)
+7. [WHATS-NEW-HIGHLEVEL.md](WHATS-NEW-HIGHLEVEL.md): HighLevel updates in late 2026 and how they are covered ([full API change digest](GHL-API-CHANGES-2026H2.md))
 
 **Guides for specific features:** [LEADMINER.md](LEADMINER.md) (lead generation), [SAFETY.md](SAFETY.md),
 [TOOL-PROFILES.md](TOOL-PROFILES.md) (how many MCP tools your AI sees), [CLIENTS.md](CLIENTS.md) (MCP client configs),
