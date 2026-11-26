@@ -10,6 +10,8 @@ From zero to your first working command in about 10 minutes. Works on Windows, m
 
 If something goes wrong, jump to [Troubleshooting](#troubleshooting).
 
+> **Step 0: no HighLevel account yet?** [Start the free 30-day trial](https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher) (partner link), then continue below.
+
 ## 1. Prerequisites
 
 | You need | Version | Download |

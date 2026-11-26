@@ -5,6 +5,8 @@ one of them is **read-only or a preview**: nothing in your account changes.
 
 Tip: add `--json` to any command to get raw JSON (handy for scripts and AI agents), and `--help` to see every option.
 
+> **First step if you have no HighLevel account:** [start the free 30-day trial](https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher) (partner link), then finish [INSTALL.md](INSTALL.md).
+
 ## 1. See what exists
 
 ```bash
