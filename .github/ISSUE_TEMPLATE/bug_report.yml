@@ -1,0 +1,32 @@
+name: Bug report
+description: Something does not work as the docs say
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. **Never paste tokens (`pit-...`), session files, Location IDs, customer names or e-mails.** Redact them first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Exact command(s) you ran
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output (redacted). Include `rlu-ghl auth status`.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: "`rlu-ghl --version`, `node -v`, and your OS (Windows / macOS / Linux)"
+    validations:
+      required: true

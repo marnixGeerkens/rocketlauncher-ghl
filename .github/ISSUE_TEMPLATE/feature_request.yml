@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest a command, a kit improvement or a doc fix
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to do in GoHighLevel?
+      description: Describe the task, not the solution. Do not include tokens or customer data.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could `rlu-ghl` help? (optional)
+      description: A command you would like, or a UI action you do by hand today.

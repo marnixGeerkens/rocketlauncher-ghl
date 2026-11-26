@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and show-and-tell (Skool community)
+    url: https://www.skool.com/rocketlauncher-university
+    about: Ask how to use it, share what you built.
+  - name: Security problem
+    url: https://github.com/marnixGeerkens/rocketlauncher-ghl/security/advisories/new
+    about: Report privately, do not open a public issue.
