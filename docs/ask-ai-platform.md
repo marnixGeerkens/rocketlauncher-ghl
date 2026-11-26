@@ -9,7 +9,6 @@ logged-in session (`app.gohighlevel.com/v2/location/<loc>/ask-ai`) plus the un-m
 `copilot` micro-frontend bundle. Treat it as Tier-2: undocumented, unversioned, may break.
 Health-check before use and fall back to Tier 3.
 
-Related: [`agent-notes/ghl-ask-ai-extension.md`](../agent-notes/ghl-ask-ai-extension.md)
 covers the Browser Control Chrome extension (CDP-over-WebSocket).
 
 ---
@@ -193,7 +192,7 @@ drive every Tier-1/2/3 capability from inside GHL.
 ### Browser Control
 
 A pseudo-connector, toggled by `PATCH /ask-ai/connector-config/browser-control`. It is the
-Chrome extension documented in `agent-notes/ghl-ask-ai-extension.md`: GHL's cloud agent
+Chrome extension: GHL's cloud agent
 drives a local Chrome over CDP through a Socket.IO channel. `host_permissions: <all_urls>`,
 so it drives any site, not only GHL.
 

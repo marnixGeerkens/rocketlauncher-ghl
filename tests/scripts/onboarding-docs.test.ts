@@ -42,8 +42,7 @@ describe('onboarding documentation and scripts', () => {
   it('documents and preserves the current HighLevel API Version header default', () => {
     const files = [
       '.env.example',
-      'README.md',
-      'QUICKSTART.md',
+      'docs/INSTALL.md',
       'AGENT_SETUP.md',
       'docs/SETUP.md',
       'docs/TROUBLESHOOTING.md',
@@ -55,7 +54,7 @@ describe('onboarding documentation and scripts', () => {
       expect(contents).toContain('GHL_API_VERSION=2023-02-21');
     }
 
-    expect(read('README.md')).toContain('not the project year');
+    expect(read('docs/INSTALL.md')).toContain('not the project year');
     expect(read('scripts/ghl-mcp.mjs')).toContain('not the project year');
   });
 
@@ -76,7 +75,8 @@ describe('onboarding documentation and scripts', () => {
 
   it('ships agent-facing setup docs, Docker assets, and onboarding CI', () => {
     for (const file of [
-      'QUICKSTART.md',
+      'docs/INSTALL.md',
+      'docs/GETTING-STARTED.md',
       'AGENT_SETUP.md',
       'docs/SETUP.md',
       'docs/USAGE.md',

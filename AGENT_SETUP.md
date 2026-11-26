@@ -1,19 +1,13 @@
 # Agent Setup Guide
 
-Use this file when an AI/dev agent is setting up the repo for a human.
+For humans: start with [docs/INSTALL.md](docs/INSTALL.md). This file is the short version for an agent doing the setup.
 
-For workflow operations and improvements, read [the workflow agent guide](docs/WORKFLOW-AGENT-GUIDE.md).
+## Useful facts
 
-## Engineering intelligence (2026-10-29)
-
-Start with [architecture](docs/architecture.md), [mission evidence](docs/mission-progress.md),
-and [knowledge usage](docs/knowledge-base.md). Preserve dirty work and build before invoking the CLI.
-`node bin/rlu-ghl.mjs --json commands` inventories the actual command tree offline.
-`node bin/rlu-ghl.mjs --json knowledge search workflows` returns reviewed capabilities and sources.
-`blueprint plan` provides a local custom-value plan only; see [examples and limits](docs/innovation-backlog.md).
-The machine's `ghl` executable may alias this CLI: inspect provenance before using official Marketplace commands.
-New workflow v3 documentation does not prove account eligibility. Single-workspace HTTP now requires
-`MCP_HTTP_TOKEN`; read [the audit](docs/security-audit.md) before starting or upgrading a hosted service.
+- Build before invoking the CLI (`npm ci && npm run build`, or run `install.sh` / `install.ps1`).
+- `node bin/rlu-ghl.mjs --json commands` inventories the actual command tree offline (no credentials needed).
+- `node bin/rlu-ghl.mjs --json knowledge search workflows` returns reviewed capabilities and sources.
+- Single-workspace HTTP mode requires `MCP_HTTP_TOKEN`.
 
 ## Goal
 
