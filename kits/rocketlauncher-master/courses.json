@@ -1,0 +1,420 @@
+{
+  "type": "courses",
+  "count": 2,
+  "items": [
+    {
+      "id": "3a026b4a-f7f8-449f-88c8-483ef0636449",
+      "title": "🎓 HighLevel Fundamentals — Learn the Platform",
+      "description": "Everything you need to understand HighLevel — what it is, the CRM, funnels, calendars, automations and the AI Employee. Curated video lessons, zero fluff. Watch Module 1 first. 👇",
+      "posterImage": null,
+      "customCss": null,
+      "customJs": null,
+      "customHeader": null,
+      "customFooter": null,
+      "modules": [
+        {
+          "id": "d7f775a5-becd-49ab-b406-3dc1a31f49d6",
+          "title": "🚀 Module 1 — Start Here: What is HighLevel?",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 0,
+          "lessons": [
+            {
+              "id": "7361c69e-5eea-4171-b5d9-96f26c6e7943",
+              "title": "1.1 — What is HighLevel? The full picture",
+              "description": "<p><strong>One platform that replaces your CRM, email tool, funnel builder, booking system and more. This is the best single walkthrough to understand what HighLevel actually is.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/y2-fP6LiIa8\" title=\"1.1 — What is HighLevel? The full picture\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>What HighLevel replaces (and what it costs you today)</li><li>The core modules: CRM, funnels, calendars, automations</li><li>Who HighLevel is for — agencies, coaches, local businesses</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            },
+            {
+              "id": "cb020a7f-3696-460e-ad1e-79c3de2cab55",
+              "title": "1.2 — Software overview for total beginners",
+              "description": "<p><strong>A calm, complete tour of the dashboard so nothing feels alien when you log in.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/ujvIXXH8Utc\" title=\"1.2 — Software overview for total beginners\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Navigating the dashboard</li><li>Sub-accounts vs agency view</li><li>Where every core tool lives</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 1
+            },
+            {
+              "id": "533dfcdd-d143-45dd-87b7-d55522b35bba",
+              "title": "1.3 — Full free training (deep dive)",
+              "description": "<p><strong>When you are ready to go deeper: a full training that walks the entire platform end-to-end.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/hAeoqETNImQ\" title=\"1.3 — Full free training (deep dive)\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Complete platform walkthrough</li><li>Real setup examples</li><li>Templates you can copy</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 2
+            }
+          ]
+        },
+        {
+          "id": "b844f0ce-5c5e-4047-9d75-22cd9c7dc282",
+          "title": "👥 Module 2 — CRM & Contacts",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 1,
+          "lessons": [
+            {
+              "id": "f6ca1b51-6b2b-49e8-92fc-a50675fd2fe5",
+              "title": "2.1 — Contacts, Smart Lists & custom fields",
+              "description": "<p><strong>The CRM is the heart of HighLevel. Master contacts and everything else clicks.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/deUAleALdXQ\" title=\"2.1 — Contacts, Smart Lists & custom fields\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Contact records and conversations</li><li>Smart Lists that update themselves</li><li>Custom fields done right</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            },
+            {
+              "id": "da6d4729-f08f-4028-b6d6-e28268114b2f",
+              "title": "2.2 — Import your existing contacts",
+              "description": "<p><strong>Bring your current list in cleanly — CSV mapping, dedupe, bulk actions.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/uXHCLmaruek\" title=\"2.2 — Import your existing contacts\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>CSV import + field mapping</li><li>Avoiding duplicate chaos</li><li>Bulk tagging on import</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 1
+            },
+            {
+              "id": "7bd9d45f-b24e-4e67-9a3a-247cdc0a4bb3",
+              "title": "2.3 — Segment with tags + Smart Lists",
+              "description": "<p><strong>Segmentation is how you send the right message to the right person, automatically.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/R3bmh5XvbS4\" title=\"2.3 — Segment with tags + Smart Lists\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Tag strategy that scales</li><li>Building filtered Smart Lists</li><li>Feeding segments into automations</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 2
+            }
+          ]
+        },
+        {
+          "id": "24fdb19c-a379-4147-ac30-773f9cbd8493",
+          "title": "🌪️ Module 3 — Funnels & Websites",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 2,
+          "lessons": [
+            {
+              "id": "27b3815b-6017-4a05-81ae-c7c8862c3433",
+              "title": "3.1 — Your first funnel, step by step",
+              "description": "<p><strong>Start here: a complete beginner build from blank page to live funnel.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/8Jw5ZWedrV8\" title=\"3.1 — Your first funnel, step by step\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Pages, steps and domains</li><li>The funnel builder interface</li><li>Publishing your first funnel</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            },
+            {
+              "id": "728a08a9-04ea-4186-80ad-9ba89e232b58",
+              "title": "3.2 — Build a full funnel from scratch",
+              "description": "<p><strong>A second full build to cement it — watch how an experienced builder structures a funnel.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/GEau5U6xPdM\" title=\"3.2 — Build a full funnel from scratch\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Opt-in → thank-you flow</li><li>Forms wired to the CRM</li><li>Mobile-ready design</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 1
+            },
+            {
+              "id": "57664607-8ff6-45f5-b3e3-05f71a2cf453",
+              "title": "3.3 — The AI Funnel Builder",
+              "description": "<p><strong>Describe the funnel, let the AI build the first draft, then polish. Massive time-saver.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/xOTm9I3R0qk\" title=\"3.3 — The AI Funnel Builder\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Prompting the AI builder</li><li>When to use AI vs manual</li><li>Editing the AI output</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 2
+            }
+          ]
+        },
+        {
+          "id": "19dd28dc-1ce4-4e3d-96d0-bd9652ec4848",
+          "title": "📅 Module 4 — Calendars & Booking",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 3,
+          "lessons": [
+            {
+              "id": "dbee78cc-60b4-4bd3-9995-564cea14f2c9",
+              "title": "4.1 — Calendar setup from zero",
+              "description": "<p><strong>Get a booking calendar live: availability, durations, buffers, sync.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/NCHAfqCjkt4\" title=\"4.1 — Calendar setup from zero\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Calendar types and when to use each</li><li>Google/Outlook sync</li><li>Availability + buffers</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            },
+            {
+              "id": "d5c2b86b-aa99-44a6-91a8-c1125e8aa628",
+              "title": "4.2 — Appointment booking, the full tutorial",
+              "description": "<p><strong>The complete booking flow: calendar → booking page → confirmations.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/EzmH1iOhHL4\" title=\"4.2 — Appointment booking, the full tutorial\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Booking widgets on funnels</li><li>Confirmation + reminder basics</li><li>Team calendars</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 1
+            },
+            {
+              "id": "891ade98-a21e-4bea-844c-2c86c6086831",
+              "title": "4.3 — Automate everything around bookings",
+              "description": "<p><strong>No-show reminders, follow-ups, rescheduling — all on autopilot.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/EQsAy08B1uI\" title=\"4.3 — Automate everything around bookings\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Reminder sequences that cut no-shows</li><li>Post-appointment follow-up</li><li>Reschedule flows</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 2
+            }
+          ]
+        },
+        {
+          "id": "23a81324-bf74-48c5-9375-8069dbea5b52",
+          "title": "⚡ Module 5 — Automations & Workflows",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 4,
+          "lessons": [
+            {
+              "id": "1c6640c8-d8ce-4a4a-af92-45a9e38433dc",
+              "title": "5.1 — Workflows for beginners",
+              "description": "<p><strong>The automation engine. Triggers, actions, and your first working workflow.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/4wjgRXpyEqY\" title=\"5.1 — Workflows for beginners\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Triggers vs actions</li><li>Your first follow-up automation</li><li>Testing workflows safely</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            },
+            {
+              "id": "761fb0ca-20a0-4733-a03d-f933eea7cdd6",
+              "title": "5.2 — Beginner to advanced (2026 edition)",
+              "description": "<p><strong>The current-generation workflow tutorial — from basic drips to advanced logic.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/pgKCulPwEqg\" title=\"5.2 — Beginner to advanced (2026 edition)\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>If/else branches</li><li>Wait steps and goals</li><li>Multi-channel sequences</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 1
+            },
+            {
+              "id": "6a22183c-4f53-45a4-8cbc-42bd53cc433a",
+              "title": "5.3 — The NEW Advanced Workflow Builder",
+              "description": "<p><strong>HighLevel rebuilt the workflow engine. Here is everything new, step by step.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/xcW9d7z-Kxo\" title=\"5.3 — The NEW Advanced Workflow Builder\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>The new builder UI</li><li>New action types</li><li>Migrating old workflows</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 2
+            },
+            {
+              "id": "65de5496-98b2-40c0-9971-eb2eca20ad8d",
+              "title": "5.4 — Workflow AI: describe it, get the automation",
+              "description": "<p><strong>Type what you want in plain English — Workflow AI scaffolds the automation for you.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/6fk0kAbZaoc\" title=\"5.4 — Workflow AI: describe it, get the automation\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Prompting Workflow AI</li><li>Reviewing generated flows</li><li>Combining AI + manual edits</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 3
+            }
+          ]
+        },
+        {
+          "id": "24a54d75-9ad1-425b-ba75-eccbb77319b1",
+          "title": "🤖 Module 6 — The AI Employee",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 5,
+          "lessons": [
+            {
+              "id": "3765ee37-f2cf-4d53-97b3-a322f3d57c4e",
+              "title": "6.1 — AI Employee: the full guide",
+              "description": "<p><strong>Voice AI, Conversation AI, Reviews AI, Content AI, Funnel AI — the whole AI suite explained.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/Lad9jO8NGbY\" title=\"6.1 — AI Employee: the full guide\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>What each AI does</li><li>Pricing and when it pays off</li><li>Setup order that makes sense</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            },
+            {
+              "id": "38fec57d-a725-4060-a2aa-8c280d2f9efd",
+              "title": "6.2 — Voice AI, step by step",
+              "description": "<p><strong>An AI that answers your phone, qualifies the caller and books the appointment.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/2GHm9etwJKc\" title=\"6.2 — Voice AI, step by step\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Voice agent setup</li><li>Call scripts and goals</li><li>Handoff to humans</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 1
+            },
+            {
+              "id": "da6a85cf-6927-43df-ac3c-7ec1b7aa7107",
+              "title": "6.3 — The ultimate AI Voice Agent build (2026)",
+              "description": "<p><strong>The most complete current voice-agent build — watch after 6.2.</strong></p><div style=\"position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;\"><iframe src=\"https://www.youtube.com/embed/dvk72VwkvYI\" title=\"6.3 — The ultimate AI Voice Agent build (2026)\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><p><strong>What you'll learn:</strong></p><ul><li>Advanced call flows</li><li>Calendar-connected booking</li><li>Real call examples</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start your FREE 30-day HighLevel trial</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0ca3892-4361-4a60-9a08-60f7e7ba0296",
+      "title": "🚀 Master Snapshot — Install Your Business Engine",
+      "description": "The complete done-for-you system: 30 advanced automations, AI voice & chat agents, and live dashboards — installed into your account in minutes. No tech skills. Watch Module 1 first. 👇",
+      "posterImage": null,
+      "customCss": null,
+      "customJs": null,
+      "customHeader": null,
+      "customFooter": null,
+      "modules": [
+        {
+          "id": "94bf6fa3-ffe1-4f85-8c9e-e9e32a3d666c",
+          "title": "🎬 Module 1 — Start Here (what you get)",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 0,
+          "lessons": [
+            {
+              "id": "0f6f8b0b-b332-4279-9e81-9054663e631e",
+              "title": "1.1 — What you're about to get",
+              "description": "<p>Most people use this platform at 5% of its power. This snapshot flips that.</p><p>In the next lessons I'll show you everything inside the <strong>Master Snapshot</strong> — 30 pro automations, AI agents that answer your phone and run your CRM, and dashboards that show you exactly what's working. Then I'll show you how to install the whole thing in minutes.</p><p><strong>Do this first:</strong> start your free 30-day trial below so your account is ready when we get to the install lesson.</p><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            },
+            {
+              "id": "b9d12e5d-8c45-43b9-829e-9511185ae34a",
+              "title": "1.2 — The 3 systems inside",
+              "description": "<p>The snapshot is three connected systems, one install:</p><ol><li>⚡ <strong>30 Super Workflows</strong> — every revenue follow-up, built for you.</li><li>🤖 <strong>AI Agents</strong> — a voice agent that answers calls + a chat agent that runs your CRM.</li><li>📊 <strong>KPI Dashboards</strong> — live boards so you always know what's working.</li></ol><p>The next three modules break each one down.</p><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 1
+            }
+          ]
+        },
+        {
+          "id": "65102d26-b945-4d9e-8955-191f62f192e5",
+          "title": "⚡ Module 2 — The 30 Super Workflows",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 1,
+          "lessons": [
+            {
+              "id": "b4a9aa37-64e8-4000-a44b-3dce744bbe06",
+              "title": "2.1 — Speed-to-Lead (4 flows)",
+              "description": "<p>The money is in the first 5 minutes. These 4 make sure you <em>always</em> win them:</p><ul><li><strong>Speed-to-Lead Pro</strong> — instant multi-channel reply the second a lead comes in</li><li><strong>Missed-Call Text-Back</strong> — every missed call auto-texts back</li><li><strong>Facebook Lead Instant Response</strong> — FB lead ads replied to in seconds</li><li><strong>Lead Source Router</strong> — sends each lead to the right follow-up by source</li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            },
+            {
+              "id": "00957760-9b90-4288-9f24-a9ac7a7b2997",
+              "title": "2.2 — Appointments (4 flows)",
+              "description": "<p>Kill no-shows and fill your calendar:</p><ul><li><strong>Confirm &amp; Remind</strong></li><li><strong>No-Show Recovery</strong></li><li><strong>Post-Appointment Review</strong></li><li><strong>Reschedule Rescue</strong></li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 1
+            },
+            {
+              "id": "356d1873-cc83-487a-acc1-84d19b4330c6",
+              "title": "2.3 — Sales Pipeline (5 flows)",
+              "description": "<p>Never let a deal die in the pipe:</p><ul><li><strong>New Opportunity Fast-Assign</strong></li><li><strong>Stale Opportunity Rescue</strong></li><li><strong>Won-Deal Onboarding Kickoff</strong></li><li><strong>Lost-Deal Nurture</strong></li><li><strong>Hot-Lead Scoring Router</strong></li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 2
+            },
+            {
+              "id": "874aa2fd-66ac-46dc-a5e4-671c5b776e85",
+              "title": "2.4 — Nurture & Reactivation (5 flows)",
+              "description": "<p>Turn your old list into booked calls:</p><ul><li><strong>30-Day Long Nurture</strong></li><li><strong>Cold-Lead Reactivation</strong></li><li><strong>Database Reactivation Drip</strong></li><li><strong>Birthday Delight</strong></li><li><strong>Email Engagement Re-Score</strong></li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 3
+            },
+            {
+              "id": "5a1afd2b-f0fe-4218-9128-2fdb87c6394b",
+              "title": "2.5 — Reputation & Referral (2 flows)",
+              "description": "<p>Compound growth on autopilot:</p><ul><li><strong>Five-Star Review Funnel</strong></li><li><strong>Referral Engine</strong></li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 4
+            },
+            {
+              "id": "ac93bda6-f2b9-44a7-b24c-8dc0b5f8e74e",
+              "title": "2.6 — E-commerce & Payments (4 flows)",
+              "description": "<p>Recover money you're currently losing:</p><ul><li><strong>Abandoned Checkout Recovery</strong></li><li><strong>Payment-Received Upsell</strong></li><li><strong>Failed-Payment Dunning</strong></li><li><strong>New-Order Fulfillment</strong></li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 5
+            },
+            {
+              "id": "e54e95fd-14cc-46a8-b1df-775657bff4a7",
+              "title": "2.7 — Onboarding & Membership (2 flows)",
+              "description": "<p>Make every new client feel elite:</p><ul><li><strong>Course Signup Onboarding</strong></li><li><strong>Client Onboarding Sequence</strong></li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 6
+            },
+            {
+              "id": "d1fedd3f-27dc-4cd8-969c-88a23e620c2e",
+              "title": "2.8 — Ops / AI / Integrations (4 flows)",
+              "description": "<p>The smart layer:</p><ul><li><strong>Webhook Enrich &amp; Route</strong></li><li><strong>Hot-Lead Slack Alert</strong></li><li><strong>Survey / NPS Router</strong></li><li><strong>AI Appointment Booking Bot</strong></li></ul><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 7
+            }
+          ]
+        },
+        {
+          "id": "edf09f63-4e88-4007-aec9-5a70f6576bc0",
+          "title": "🤖 Module 3 — The AI Agents",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 2,
+          "lessons": [
+            {
+              "id": "7e2572f8-4dcf-4c1e-96a1-9fe47bb2353b",
+              "title": "3.1 — The Voice Agent",
+              "description": "<p>A real-time voice agent that answers the phone like your best receptionist — understands the caller, searches live for answers, and books the appointment into your calendar. Hands off to a human when it should.</p><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            },
+            {
+              "id": "5c0a518f-5a74-4e97-898a-2093f2edf4ce",
+              "title": "3.2 — The Chat Agent",
+              "description": "<p>A chat agent with <em>hands</em>: it creates contacts, moves pipeline stages, replies to leads and pulls data on command — connected to tools, webhooks and integrations. Runs on autopilot or on demand.</p><p>These come pre-built in the snapshot.</p><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 1
+            }
+          ]
+        },
+        {
+          "id": "8043afe8-4a87-4b2a-b9b1-c8d34c264b1a",
+          "title": "📊 Module 4 — The Dashboards",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 3,
+          "lessons": [
+            {
+              "id": "a8270465-4215-45c2-8469-d16bdc903338",
+              "title": "4.1 — Your business at a glance",
+              "description": "<p>Pre-built KPI boards for leads, opportunities and revenue + a live <strong>Social Media Overview</strong> (posts, reach, followers, engagement) + calls, ads and payments — all installed and populated for you. No building required.</p><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            }
+          ]
+        },
+        {
+          "id": "06391340-b3dd-497b-bee7-7c2d7120374b",
+          "title": "🛠️ Module 5 — Install It",
+          "description": "",
+          "visibility": "published",
+          "dripDays": 0,
+          "sequenceNo": 4,
+          "lessons": [
+            {
+              "id": "ef169941-918e-4e57-a858-08b2935e36ae",
+              "title": "5.1 — Step 1: Start your free trial",
+              "description": "<p>Click the link below to open your free 30-day account. Two minutes. Come back here when you're in.</p><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 0
+            },
+            {
+              "id": "83bfc0b9-d6aa-422f-a23f-09995ab01901",
+              "title": "5.2 — Step 2: Install the snapshot",
+              "description": "<p>Import the snapshot into your new account and watch the workflows, agents and dashboards appear — one install, everything loaded.</p><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 1
+            },
+            {
+              "id": "75d0251b-63ad-4348-a7f8-06e9edbf34c6",
+              "title": "5.3 — Step 3: Make it yours",
+              "description": "<p>Set your <strong>business name</strong>, <strong>booking link</strong> and <strong>offer link</strong> once in <strong>Settings → Custom Values</strong> — every workflow personalizes itself. Then activate the workflows you want, pick each trigger (calendar/pipeline/form), and <strong>publish</strong>. Done.</p><p><strong>Custom values to set once:</strong> <code>business_name</code>, <code>booking_link</code>, <code>review_link</code>, <code>offer_link</code>, <code>referral_link</code>, <code>business_phone</code>, <code>intake_form_link</code>, <code>portal_link</code>, <code>update_payment_link</code>.</p><p>👉 <a href=\"https://www.gohighlevel.com/highlevel-bootcamp?fp_ref=rocketlauncher\" target=\"_blank\"><strong>Start free & install the snapshot</strong></a> — install everything from this community into your own account.</p>",
+              "contentType": "video",
+              "visibility": "published",
+              "sequenceNo": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

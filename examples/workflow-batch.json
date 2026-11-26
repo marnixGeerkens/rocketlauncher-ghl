@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Batch example - intake note",
+    "steps": [{ "type": "add_notes", "attributes": { "body": "New contact received" } }],
+    "triggers": [{ "type": "contact_created" }]
+  },
+  {
+    "name": "Batch example - follow-up note",
+    "steps": [{ "type": "add_notes", "attributes": { "body": "Follow up with this contact" } }]
+  }
+]

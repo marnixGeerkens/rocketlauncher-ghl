@@ -1,0 +1,43 @@
+Rocket Launcher MCP (rlu-ghl)
+=============================
+
+This project is a free, open-source rebrand and extension of an upstream
+GoHighLevel MCP server. The Tier-1 (public v2 API) tool surface is derived
+from upstream; Tiers 2 and 3 (internal API + Playwright browser driver) are
+100% original code added by the Rocket Launcher MCP project.
+
+UPSTREAM / ATTRIBUTION
+----------------------
+Base project : GoHighLevel MCP Server ("Go-High-Level-MCP-2026-Complete")
+Source repo  : https://github.com/BusyBee3333/Go-High-Level-MCP-2026-Complete
+Lineage repo : https://github.com/mastanley13/GoHighLevel-MCP
+Copyright    : (c) 2024 StrategixAI LLC
+License      : "GoHighLevel MCP Server Community License" — see the LICENSE file.
+
+The upstream LICENSE is preserved verbatim in ./LICENSE and continues to govern
+the inherited Tier-1 code. The Community License permits free use, modification,
+and FREE redistribution with attribution, while prohibiting commercial resale or
+paid products based primarily on the software. Rocket Launcher MCP is distributed
+100% free and open-source and therefore stays within those terms.
+
+Additional upstream contributors are credited in CONTRIBUTORS.md.
+
+WHAT THIS PROJECT ADDS (original work)
+--------------------------------------
+- A unified CLI (`rlu-ghl`) and Claude Code skill wrapping the same typed
+  capability functions as the MCP server (zero duplicated logic).
+- A 3-tier dispatcher (public API -> internal API -> Playwright) with per-call
+  tier reporting and a `--tier` override.
+- Tier 2: internal-API workflow create/edit via capture-and-replay of the user's
+  own logged-in session.
+- Tier 3: Playwright browser driver (persistent login, session/JWT harvest,
+  AI Workflow Builder driving) — universal fallback.
+- Global `--dry-run` + safe-mode write gating; secret redaction; cross-platform
+  config under ~/.rlu-ghl/.
+
+COMPLIANCE
+----------
+Each user runs their OWN GoHighLevel account with their OWN credentials. Tiers 2
+and 3 act only on the authenticated user's own data. No tokens or private code
+are redistributed. The internal API is undocumented/fragile and is discovered at
+runtime from the user's own session — never hardcoded.

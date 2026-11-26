@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "locationId": "fixture-location",
+  "capturedAt": "2026-10-29T12:00:00Z",
+  "customValues": [{ "id": "fixture-value", "name": "business_name", "value": "Old Example" }]
+}

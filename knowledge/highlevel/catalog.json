@@ -1,0 +1,2848 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-10-29",
+  "sources": [
+    {
+      "id": "api-oauth-2-0",
+      "title": "OAuth 2.0 official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/oauth/oauth-2-0-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-ad-manager",
+      "title": "Ad Manager official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/ad-publishing/ad-manager-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-affiliate-manager",
+      "title": "Affiliate Manager official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/affiliate-manager/affiliate-manager-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-ai-agent-studio",
+      "title": "AI Agent Studio official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/agent-studio/agent-studio-apis",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-associations",
+      "title": "Associations official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/associations/associations-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-blogs",
+      "title": "Blogs official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/blogs/blogs-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-brand-boards",
+      "title": "Brand Boards official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/brand-boards/brand-boards-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-business",
+      "title": "Business official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/businesses/business-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-calendars",
+      "title": "Calendars official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/calendars/calendars-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-campaigns",
+      "title": "Campaigns official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/campaigns/campaigns-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-chat-widget",
+      "title": "Chat Widget official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/chat-widget/chat-widget-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-clientportal-ai",
+      "title": "ClientPortal AI official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/clientportal-ai/clientportal-ai",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-companies",
+      "title": "Companies official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/companies/companies-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-contacts",
+      "title": "Contacts official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/contacts/contacts-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-conversation-ai",
+      "title": "Conversation AI official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/conversation-ai/conversation-ai-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-conversations",
+      "title": "Conversations official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/conversations/conversations-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-countdown-timer",
+      "title": "Countdown Timer official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/countdown-timer/countdown-timer-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-courses",
+      "title": "Courses official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/courses/courses-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-custom-fields-v2",
+      "title": "Custom Fields V2 official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/custom-fields/custom-fields-v-2-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-custom-menus",
+      "title": "Custom menus official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/custom-menus/custom-menus-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-email-isv",
+      "title": "Email ISV official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/email-isv/email-isv-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-email",
+      "title": "Email official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/emails/email-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-files",
+      "title": "Files official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/files/files-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-forms",
+      "title": "Forms official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/forms/forms-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-funnels",
+      "title": "Funnels official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/funnels/funnels-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-invoice",
+      "title": "Invoice official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/invoices/invoice-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-knowledge-base",
+      "title": "Knowledge Base official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/knowledge-base/knowledge-base-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-trigger-links",
+      "title": "Trigger Links official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/links/trigger-links-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-sub-account-formerly-location",
+      "title": "Sub-Account (Formerly location) official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/locations/sub-account-formerly-location-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-developer-marketplace",
+      "title": "Developer marketplace official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/marketplace/developer-marketplace-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-media-storage",
+      "title": "Media Storage official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/medias/media-storage-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-objects",
+      "title": "Objects official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/objects/custom-objects-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-opportunities",
+      "title": "Opportunities official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/opportunities/opportunities-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-payments",
+      "title": "Payments official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/payments/payments-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-lc-phone",
+      "title": "LC Phone official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/phone-system/lc-phone-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-products",
+      "title": "Products official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/products/products-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-projects",
+      "title": "Projects official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/projects/projects-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-proposals",
+      "title": "Proposals official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/proposals/documents-and-contracts-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-saas",
+      "title": "SaaS official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/saas-api/saas-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-snapshots",
+      "title": "Snapshots official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/snapshots/snapshots-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-social-planner",
+      "title": "Social Planner official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/social-planner/social-planner-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-store",
+      "title": "Store official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/store/store-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-surveys",
+      "title": "Surveys official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/surveys/surveys-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-users",
+      "title": "Users official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/users/users-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-voice-ai",
+      "title": "Voice AI official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/voice-ai/voice-ai-api",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "api-workflows",
+      "title": "Workflows official API reference",
+      "url": "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "levelup-2026",
+      "title": "LevelUp announcement",
+      "url": "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "changelog",
+      "title": "Official API changelog",
+      "url": "https://marketplace.gohighlevel.com/docs/Changelog",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "leadconnector-mcp",
+      "title": "LeadConnector MCP",
+      "url": "https://marketplace.gohighlevel.com/docs/other/mcp/",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "marketplace-cli",
+      "title": "Marketplace CLI",
+      "url": "https://marketplace.gohighlevel.com/docs/sdk/marketplace-cli",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "developer-mcp",
+      "title": "Marketplace Developer MCP",
+      "url": "https://marketplace.gohighlevel.com/docs/sdk/marketplace-cli/mcp",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "versioning",
+      "title": "API versioning",
+      "url": "https://marketplace.gohighlevel.com/docs/Versioning",
+      "checkedAt": "2026-10-29"
+    },
+    {
+      "id": "rate-limits",
+      "title": "API rate limits",
+      "url": "https://marketplace.gohighlevel.com/docs/other/rate-limits",
+      "checkedAt": "2026-10-29"
+    }
+  ],
+  "entries": [
+    {
+      "id": "api-oauth-2-0",
+      "title": "OAuth 2.0",
+      "domain": "oauth-2-0",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/oauth/oauth-2-0-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "oauth-2-0",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-ad-manager",
+      "title": "Ad Manager",
+      "domain": "ad-manager",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/ad-publishing/ad-manager-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "ad-manager",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-affiliate-manager",
+      "title": "Affiliate Manager",
+      "domain": "affiliate-manager",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/affiliate-manager/affiliate-manager-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "affiliate-manager",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-ai-agent-studio",
+      "title": "AI Agent Studio",
+      "domain": "ai-agent-studio",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/agent-studio/agent-studio-apis"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "ai-agent-studio",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-associations",
+      "title": "Associations",
+      "domain": "associations",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/associations/associations-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "associations",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-blogs",
+      "title": "Blogs",
+      "domain": "blogs",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/blogs/blogs-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "blogs",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-brand-boards",
+      "title": "Brand Boards",
+      "domain": "brand-boards",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/brand-boards/brand-boards-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "brand-boards",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-business",
+      "title": "Business",
+      "domain": "business",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/businesses/business-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "business",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-calendars",
+      "title": "Calendars",
+      "domain": "calendars",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/calendars/calendars-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "calendars",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-campaigns",
+      "title": "Campaigns",
+      "domain": "campaigns",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/campaigns/campaigns-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "campaigns",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-chat-widget",
+      "title": "Chat Widget",
+      "domain": "chat-widget",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/chat-widget/chat-widget-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "chat-widget",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-clientportal-ai",
+      "title": "ClientPortal AI",
+      "domain": "clientportal-ai",
+      "status": "PARTIAL",
+      "summary": "Client portal app creation and build tracking are documented; externalAgent true delegates code generation to the caller.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/clientportal-ai/clientportal-ai"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "clientportal-ai",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-companies",
+      "title": "Companies",
+      "domain": "companies",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/companies/companies-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "companies",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-contacts",
+      "title": "Contacts",
+      "domain": "contacts",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/contacts/contacts-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "contacts",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-conversation-ai",
+      "title": "Conversation AI",
+      "domain": "conversation-ai",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/conversation-ai/conversation-ai-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "conversation-ai",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-conversations",
+      "title": "Conversations",
+      "domain": "conversations",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/conversations/conversations-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "conversations",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-countdown-timer",
+      "title": "Countdown Timer",
+      "domain": "countdown-timer",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/countdown-timer/countdown-timer-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "countdown-timer",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-courses",
+      "title": "Courses",
+      "domain": "courses",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/courses/courses-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "courses",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-custom-fields-v2",
+      "title": "Custom Fields V2",
+      "domain": "custom-fields-v2",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/custom-fields/custom-fields-v-2-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "custom-fields-v2",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-custom-menus",
+      "title": "Custom menus",
+      "domain": "custom-menus",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/custom-menus/custom-menus-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "custom-menus",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-email-isv",
+      "title": "Email ISV",
+      "domain": "email-isv",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/email-isv/email-isv-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "email-isv",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-email",
+      "title": "Email",
+      "domain": "email",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/emails/email-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "email",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-files",
+      "title": "Files",
+      "domain": "files",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/files/files-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "files",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-forms",
+      "title": "Forms",
+      "domain": "forms",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/forms/forms-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "forms",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-funnels",
+      "title": "Funnels",
+      "domain": "funnels",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/funnels/funnels-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "funnels",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-invoice",
+      "title": "Invoice",
+      "domain": "invoice",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/invoices/invoice-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "invoice",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-knowledge-base",
+      "title": "Knowledge Base",
+      "domain": "knowledge-base",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/knowledge-base/knowledge-base-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "knowledge-base",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-trigger-links",
+      "title": "Trigger Links",
+      "domain": "trigger-links",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/links/trigger-links-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "trigger-links",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-sub-account-formerly-location",
+      "title": "Sub-Account (Formerly location)",
+      "domain": "sub-account-formerly-location",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/locations/sub-account-formerly-location-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "sub-account-formerly-location",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-developer-marketplace",
+      "title": "Developer marketplace",
+      "domain": "developer-marketplace",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/marketplace/developer-marketplace-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "developer-marketplace",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-media-storage",
+      "title": "Media Storage",
+      "domain": "media-storage",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/medias/media-storage-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "media-storage",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-objects",
+      "title": "Objects",
+      "domain": "objects",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/objects/custom-objects-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "objects",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-opportunities",
+      "title": "Opportunities",
+      "domain": "opportunities",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/opportunities/opportunities-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "opportunities",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-payments",
+      "title": "Payments",
+      "domain": "payments",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/payments/payments-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "payments",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-lc-phone",
+      "title": "LC Phone",
+      "domain": "lc-phone",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/phone-system/lc-phone-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "lc-phone",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-products",
+      "title": "Products",
+      "domain": "products",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/products/products-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "products",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-projects",
+      "title": "Projects",
+      "domain": "projects",
+      "status": "PARTIAL",
+      "summary": "Location-bound projects, task hierarchy and recurring tasks. Version header v3 is required; APP callers supply locationId in the query.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/projects/projects-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "projects",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-proposals",
+      "title": "Proposals",
+      "domain": "proposals",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/proposals/documents-and-contracts-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "proposals",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-saas",
+      "title": "SaaS",
+      "domain": "saas",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/saas-api/saas-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "saas",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-snapshots",
+      "title": "Snapshots",
+      "domain": "snapshots",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/snapshots/snapshots-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "snapshots",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-social-planner",
+      "title": "Social Planner",
+      "domain": "social-planner",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/social-planner/social-planner-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "social-planner",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-store",
+      "title": "Store",
+      "domain": "store",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/store/store-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "store",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-surveys",
+      "title": "Surveys",
+      "domain": "surveys",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/surveys/surveys-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "surveys",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-users",
+      "title": "Users",
+      "domain": "users",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/users/users-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "users",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-voice-ai",
+      "title": "Voice AI",
+      "domain": "voice-ai",
+      "status": "PARTIAL",
+      "summary": "Official API domain reference is available. Operation-level coverage must be reconciled against the pinned local inventory.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/voice-ai/voice-ai-api"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "voice-ai",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-workflows",
+      "title": "Workflows",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Workflow API is restricted to selected sub-accounts; other locations receive 403 WORKFLOW_API_NOT_ENABLED_FOR_LOCATION.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry.",
+        "Domain documentation does not prove full CLI coverage, granted scopes, or account eligibility; null fields are intentionally unresolved."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "official",
+        "domain"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "workflow-create-workflow",
+      "title": "Create workflow",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Added to the official changelog on 2026-10-19.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog",
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": "POST /workflows/",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Changelog path is relative; the workflow reference documents a /v3 prefix.",
+        "Scopes and payloads must be checked on the individual operation before use.",
+        "Selected sub-accounts only; no account eligibility or runtime execution verified."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "v3",
+        "2026-10-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "workflow-validate-workflow-definition",
+      "title": "Validate workflow definition",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Added to the official changelog on 2026-10-19.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog",
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": "POST /workflows/definition/validate",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Changelog path is relative; the workflow reference documents a /v3 prefix.",
+        "Scopes and payloads must be checked on the individual operation before use.",
+        "Selected sub-accounts only; no account eligibility or runtime execution verified."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "v3",
+        "2026-10-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "workflow-search-workflows",
+      "title": "Search workflows",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Added to the official changelog on 2026-10-19.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog",
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": "POST /workflows/search",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Changelog path is relative; the workflow reference documents a /v3 prefix.",
+        "Scopes and payloads must be checked on the individual operation before use.",
+        "Selected sub-accounts only; no account eligibility or runtime execution verified."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "v3",
+        "2026-10-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "workflow-discover-workflow-step-types",
+      "title": "Discover workflow step types",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Added to the official changelog on 2026-10-19.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog",
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": "GET /workflows/step-types",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Changelog path is relative; the workflow reference documents a /v3 prefix.",
+        "Scopes and payloads must be checked on the individual operation before use.",
+        "Selected sub-accounts only; no account eligibility or runtime execution verified."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "v3",
+        "2026-10-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "workflow-delete-workflow",
+      "title": "Delete workflow",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Added to the official changelog on 2026-10-19.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog",
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": "DELETE /workflows/{workflowId}",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Changelog path is relative; the workflow reference documents a /v3 prefix.",
+        "Scopes and payloads must be checked on the individual operation before use.",
+        "Selected sub-accounts only; no account eligibility or runtime execution verified."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "v3",
+        "2026-10-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "workflow-read-workflow-definition",
+      "title": "Read workflow definition",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Added to the official changelog on 2026-10-19.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog",
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": "GET /workflows/{workflowId}/definition",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Changelog path is relative; the workflow reference documents a /v3 prefix.",
+        "Scopes and payloads must be checked on the individual operation before use.",
+        "Selected sub-accounts only; no account eligibility or runtime execution verified."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "v3",
+        "2026-10-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "workflow-update-workflow-definition",
+      "title": "Update workflow definition",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Added to the official changelog on 2026-10-19.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog",
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": "PUT /workflows/{workflowId}/definition",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Changelog path is relative; the workflow reference documents a /v3 prefix.",
+        "Scopes and payloads must be checked on the individual operation before use.",
+        "Selected sub-accounts only; no account eligibility or runtime execution verified."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "v3",
+        "2026-10-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "workflow-read-workflow-logs",
+      "title": "Read workflow logs",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Added to the official changelog on 2026-10-19.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog",
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": "GET /workflows/{workflowId}/logs",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Changelog path is relative; the workflow reference documents a /v3 prefix.",
+        "Scopes and payloads must be checked on the individual operation before use.",
+        "Selected sub-accounts only; no account eligibility or runtime execution verified."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "v3",
+        "2026-10-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "workflow-aggregate-workflow-logs",
+      "title": "Aggregate workflow logs",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Added to the official changelog on 2026-10-19.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog",
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": "GET /workflows/{workflowId}/logs/aggregate",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Changelog path is relative; the workflow reference documents a /v3 prefix.",
+        "Scopes and payloads must be checked on the individual operation before use.",
+        "Selected sub-accounts only; no account eligibility or runtime execution verified."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "v3",
+        "2026-10-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "workflow-change-workflow-status",
+      "title": "Change workflow status",
+      "domain": "workflows",
+      "status": "BETA",
+      "summary": "Added to the official changelog on 2026-10-19.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog",
+        "https://marketplace.gohighlevel.com/docs/ghl/workflows/workflows-api-v-3"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": "PUT /workflows/{workflowId}/status",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Changelog path is relative; the workflow reference documents a /v3 prefix.",
+        "Scopes and payloads must be checked on the individual operation before use.",
+        "Selected sub-accounts only; no account eligibility or runtime execution verified."
+      ],
+      "tags": [
+        "workflows",
+        "api",
+        "v3",
+        "2026-10-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "project-task-list",
+      "title": "Project task listing",
+      "domain": "projects",
+      "status": "PARTIAL",
+      "summary": "The September 29 changelog replaces legacy task scopes and uses searchAfter pagination.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [
+        "projects/tasks.readonly"
+      ],
+      "endpoint": "GET /projects/lists/{listId}/tasks",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry."
+      ],
+      "tags": [
+        "projects"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "project-folder-read",
+      "title": "Project folder lookup",
+      "domain": "projects",
+      "status": "PARTIAL",
+      "summary": "The September 29 changelog assigns the workspace read scope.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Changelog"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [
+        "projects/workspace.readonly"
+      ],
+      "endpoint": "GET /projects/folders/{folderId}",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry."
+      ],
+      "tags": [
+        "projects"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "official-marketplace-cli",
+      "title": "Marketplace CLI",
+      "domain": "developer-tools",
+      "status": "PARTIAL",
+      "summary": "Official package @gohighlevel/marketplace-cli manages developer apps and configuration synchronization.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/sdk/marketplace-cli"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": "ghl",
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Separate executable and credentials from rlu-ghl; no installation or login performed.",
+        "App publishing, key rotation, billing configuration and portal writes need explicit task scope."
+      ],
+      "tags": [
+        "marketplace",
+        "cli",
+        "developer",
+        "apps",
+        "official"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "official-marketplace-mcp",
+      "title": "Marketplace Developer MCP",
+      "domain": "developer-tools",
+      "status": "PARTIAL",
+      "summary": "Local stdio HighLevelMarketplaceDev provides official documentation search and developer app operations.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/sdk/marketplace-cli/mcp"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": "ghl mcp start",
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Requires Marketplace CLI 1.1.0+ and developer login.",
+        "No setup performed. check-workspace and push-workspace bind writes to a reviewed plan."
+      ],
+      "tags": [
+        "mcp",
+        "developer",
+        "search-docs",
+        "fetch-doc",
+        "marketplace"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "official-leadconnector-mcp",
+      "title": "LeadConnector MCP",
+      "domain": "crm-tools",
+      "status": "PARTIAL",
+      "summary": "OAuth CRM server documents 550+ operations across 38 domains behind four discovery/execution tools.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/other/mcp/"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": "https://services.leadconnectorhq.com/mcp/openai/v2/",
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Available operations depend on granted scopes; multi-location installation is rolling out.",
+        "Select one location per request; inspect describe_operation before execution.",
+        "No OAuth setup or live tool discovery performed."
+      ],
+      "tags": [
+        "mcp",
+        "crm",
+        "list_locations",
+        "search_operations",
+        "describe_operation",
+        "execute_operation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "api-version-policy",
+      "title": "API version selection",
+      "domain": "platform",
+      "status": "PARTIAL",
+      "summary": "Version request headers support named v3 and legacy date versions; retirement dates remain TBD in the current table.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/Versioning"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": "v3",
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "No authenticated account execution was performed for this entry."
+      ],
+      "tags": [
+        "version",
+        "header",
+        "migration",
+        "legacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "oauth-rate-limits",
+      "title": "OAuth API quotas",
+      "domain": "platform",
+      "status": "PARTIAL",
+      "summary": "Documented API 2.0 OAuth budgets are 100 requests per 10 seconds and 200000 per day per app/resource; response headers report remaining quota.",
+      "sources": [
+        "https://marketplace.gohighlevel.com/docs/other/rate-limits"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "documented"
+      ],
+      "limitations": [
+        "Do not assume these limits cover undocumented internal services or every MCP transport.",
+        "No throughput benchmark performed."
+      ],
+      "tags": [
+        "rate-limit",
+        "429",
+        "oauth",
+        "quota"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "levelup-agent-memory",
+      "title": "Agent memory",
+      "domain": "managed-agents",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "managed-agents"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-agent-webhooks",
+      "title": "Webhook-started agents",
+      "domain": "managed-agents",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "managed-agents"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-agent-computers",
+      "title": "Agent browser workspaces",
+      "domain": "managed-agents",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "managed-agents"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-agent-delegation",
+      "title": "Delegated agent tasks",
+      "domain": "managed-agents",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "managed-agents"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-agent-n8n",
+      "title": "n8n agent conversion",
+      "domain": "managed-agents",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "managed-agents"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-portal-builder",
+      "title": "AI portal building",
+      "domain": "client-portal",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "client-portal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-mobile-builder",
+      "title": "AI mobile building",
+      "domain": "client-portal",
+      "status": "BETA",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "client-portal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-project-automation",
+      "title": "AI project automation",
+      "domain": "projects",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "projects"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-reputation-ai",
+      "title": "Agency review automation",
+      "domain": "reputation",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "reputation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-email-screening",
+      "title": "Campaign spam screening",
+      "domain": "email",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "email"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-email-warmup",
+      "title": "Email domain warming",
+      "domain": "email",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "email"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-tiktok-ads",
+      "title": "TikTok lead advertising",
+      "domain": "ads",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "ads"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-calculated-fields",
+      "title": "Computed CRM fields",
+      "domain": "custom-fields",
+      "status": "BETA",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "custom-fields"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-opportunity-workspace",
+      "title": "Deal workspaces",
+      "domain": "opportunities",
+      "status": "BETA",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "opportunities"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-object-workspace",
+      "title": "Object workspaces",
+      "domain": "custom-objects",
+      "status": "BETA",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "custom-objects"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-workflow-maps",
+      "title": "Cross-workflow mapping",
+      "domain": "workflows",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "workflows"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-workflow-experiments",
+      "title": "Workflow split testing",
+      "domain": "workflows",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "workflows"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-snapshot-dependencies",
+      "title": "Snapshot dependency handling",
+      "domain": "snapshots",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "snapshots"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-ask-ai-parallel",
+      "title": "Parallel Ask AI tasks",
+      "domain": "ask-ai",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "ask-ai"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-voice-versioning",
+      "title": "Voice agent drafts",
+      "domain": "voice-ai",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "voice-ai"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-conversation-mcp",
+      "title": "Conversational MCP integration",
+      "domain": "conversation-ai",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "conversation-ai"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-search-visibility",
+      "title": "AI visibility reporting",
+      "domain": "seo",
+      "status": "UNKNOWN",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "seo"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-loyalty",
+      "title": "Loyalty referral program",
+      "domain": "loyalty",
+      "status": "BETA",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "loyalty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-field-services",
+      "title": "Field-service scheduling",
+      "domain": "calendars",
+      "status": "BETA",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "calendars"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "levelup-australia-residency",
+      "title": "Australian data residency",
+      "domain": "platform",
+      "status": "BETA",
+      "summary": "LevelUp announcement.",
+      "sources": [
+        "https://www.gohighlevel.com/post/levelup-day-2026-the-next-evolution-of-highlevel-features-and-enhancements"
+      ],
+      "checkedAt": "2026-10-29",
+      "apiVersion": null,
+      "scopes": [],
+      "endpoint": null,
+      "cli": null,
+      "evidence": [
+        "announced"
+      ],
+      "limitations": [
+        "Announcement only; account availability, API contract, billing and runtime behavior are unverified."
+      ],
+      "tags": [
+        "levelup",
+        "2026-10-27",
+        "platform"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1,0 +1,1698 @@
+{
+  "source": "workflows-marketplace assets endpoint (GHL built-in apps only)",
+  "note": "Premium + native action field schemas. Third-party app actions are per-account — pull live with `rlu-ghl apps actions`.",
+  "extracted": "2026-06-21",
+  "count": 73,
+  "apps": [
+    "affiliate",
+    "Agent Studio",
+    "AI Actions",
+    "appointments",
+    "Associations",
+    "certificates",
+    "communication",
+    "Communities",
+    "Company",
+    "contact",
+    "Conversation AI",
+    "customObjects",
+    "Email ISV Public Edge",
+    "internal",
+    "marketing",
+    "opportunity",
+    "payment",
+    "Voice AI"
+  ],
+  "actions": [
+    {
+      "type": "am-add-lead",
+      "appName": "affiliate",
+      "name": "Add Leads under an Affiliate",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "action",
+          "title": "Choose Action Mapping",
+          "fieldType": "radio",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "DYNAMIC",
+          "fieldType": "DYNAMIC",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "am-add-manual-commission",
+      "appName": "affiliate",
+      "name": "Add manual sales for an Affiliate",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "isTrackAffiliateWithAttributionSource",
+          "title": "Auto-Track Affiliate via Attribution",
+          "fieldType": "toggle",
+          "required": false
+        },
+        {
+          "field": "campaignId",
+          "title": "Campaign",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "DYNAMIC",
+          "fieldType": "DYNAMIC",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "agent_studio_execution",
+      "appName": "Agent Studio",
+      "name": "Invoke Agent in Agent Studio",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "agent_id",
+          "title": "Select Agent",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Agent Inputs",
+          "fieldType": "DYNAMIC",
+          "required": false
+        },
+        {
+          "field": "message",
+          "title": "Message",
+          "fieldType": "string",
+          "required": false
+        },
+        {
+          "field": "attachment",
+          "title": "attachments",
+          "fieldType": "attachment",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "workflow_ai_decision_maker",
+      "appName": "AI Actions",
+      "name": "AI Decision Maker",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "instructions",
+          "title": "Instructions",
+          "fieldType": "textarea",
+          "required": true
+        },
+        {
+          "field": "information",
+          "title": "Additional Context",
+          "fieldType": "textarea",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "workflow_ai_extract_data",
+      "appName": "AI Actions",
+      "name": "AI Extract Data",
+      "beta": true,
+      "inputs": [
+        {
+          "field": "sourceData",
+          "title": "Extract From",
+          "fieldType": "string",
+          "required": true
+        },
+        {
+          "field": "information",
+          "title": "Additional Context",
+          "fieldType": "textarea",
+          "required": false
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        },
+        {
+          "field": "templates",
+          "title": "Templates",
+          "fieldType": "select",
+          "required": false
+        },
+        {
+          "field": "__customInputFields__",
+          "title": "__customInputFields__",
+          "fieldType": "hidden",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "workflow_ai_intent_detection",
+      "appName": "AI Actions",
+      "name": "AI Intent Detection",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "inputText",
+          "title": "Input Text",
+          "fieldType": "textarea",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "workflow_ai_summarize_text",
+      "appName": "AI Actions",
+      "name": "AI Summarize",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "maxLength",
+          "title": "Max Length",
+          "fieldType": "string",
+          "required": true
+        },
+        {
+          "field": "inputText",
+          "title": "Input Text",
+          "fieldType": "textarea",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "workflow_ai_translate_content",
+      "appName": "AI Actions",
+      "name": "AI Translate",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "from",
+          "title": "From Language",
+          "fieldType": "string",
+          "required": true
+        },
+        {
+          "field": "to",
+          "title": "To Language",
+          "fieldType": "string",
+          "required": true
+        },
+        {
+          "field": "inputText",
+          "title": "Input Text",
+          "fieldType": "textarea",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "calendars_create_appointment_note",
+      "appName": "appointments",
+      "name": "Create Appointment / Booking Note",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "appointmentId",
+          "title": "Appointment ID",
+          "fieldType": "string",
+          "required": false
+        },
+        {
+          "field": "body",
+          "title": "Note",
+          "fieldType": "textarea",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "calendars_generate_one_time_booking_link",
+      "appName": "appointments",
+      "name": "Generate One Time Booking Link",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "calendarId",
+          "title": "Calendar",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "add_associated_records_to_workflow",
+      "appName": "Associations",
+      "name": "Add associated records to workflow",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "associatedObject",
+          "title": "Select an Object",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "associate_records",
+      "appName": "Associations",
+      "name": "Associate Records",
+      "beta": true,
+      "inputs": [
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic Field",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "remove_associated_record",
+      "appName": "Associations",
+      "name": "Remove Associated Record",
+      "beta": true,
+      "inputs": [
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic Field",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "remove_associated_records_from_workflow",
+      "appName": "Associations",
+      "name": "Remove Associated Records From Workflow",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "associatedObject",
+          "title": "Select an Object",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "issue_certificates_workflow",
+      "appName": "certificates",
+      "name": "Issue certificate",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "templateId",
+          "title": "Templates",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "appointment_booking",
+      "appName": "communication",
+      "name": "Book Appointment",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "title",
+          "title": "Appointment Title",
+          "fieldType": "string",
+          "required": false
+        },
+        {
+          "field": "calendarId",
+          "title": "Calendar",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "appointment_booking_conversation_ai",
+      "appName": "communication",
+      "name": "Appointment Booking Conversation AI Bot",
+      "beta": true,
+      "inputs": [
+        {
+          "field": "calendarId",
+          "title": "Calendar",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "personality",
+          "title": "PERSONALITY",
+          "fieldType": "textarea",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        },
+        {
+          "field": "additionalInstructions",
+          "title": "ADDITIONAL INSTRUCTIONS",
+          "fieldType": "textarea",
+          "required": true
+        },
+        {
+          "field": "botResponsesLimit",
+          "title": "Maximum messages limit before it goes to appointment not booked",
+          "fieldType": "numerical",
+          "required": true
+        },
+        {
+          "field": "timeOutDuration",
+          "title": "Time out (value)",
+          "fieldType": "numerical",
+          "required": true
+        },
+        {
+          "field": "timeOutDurationUnit",
+          "title": "Time out (unit)",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "channel",
+          "title": "CHANNEL",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "shouldBotNotSendConfirmationMessage",
+          "title": "Don't let the bot send confirmation message",
+          "fieldType": "checkbox",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "live_chat_response",
+      "appName": "communication",
+      "name": "Send Live Chat Message",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "liveChatResponse",
+          "title": "Message",
+          "fieldType": "rich-text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "log-external-call",
+      "appName": "communication",
+      "name": "Log External Call",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "direction",
+          "title": "Direction",
+          "fieldType": "string",
+          "required": true
+        },
+        {
+          "field": "date",
+          "title": "Date",
+          "fieldType": "string",
+          "required": false
+        },
+        {
+          "field": "to",
+          "title": "To",
+          "fieldType": "string",
+          "required": false
+        },
+        {
+          "field": "from",
+          "title": "From",
+          "fieldType": "string",
+          "required": false
+        },
+        {
+          "field": "status",
+          "title": "Call Status",
+          "fieldType": "string",
+          "required": false
+        },
+        {
+          "field": "attachments",
+          "title": "Attachment",
+          "fieldType": "string",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "send_messenger_optin",
+      "appName": "communication",
+      "name": "Send opt-in message",
+      "beta": true,
+      "inputs": [
+        {
+          "field": "optin_title",
+          "title": "Title",
+          "fieldType": "string",
+          "required": false
+        },
+        {
+          "field": "sub_text",
+          "title": "Sub text",
+          "fieldType": "textarea",
+          "required": true
+        },
+        {
+          "field": "attachment",
+          "title": "Image",
+          "fieldType": "attachment",
+          "required": false
+        },
+        {
+          "field": "cta_label",
+          "title": "CTA label",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "send_whatsapp_flow",
+      "appName": "communication",
+      "name": "WhatsApp: Send Flows",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "flow_id",
+          "title": "Select WhatsApp Flow",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "flows_timeout",
+          "title": "TimeOut Time for flows",
+          "fieldType": "numerical",
+          "required": true
+        },
+        {
+          "field": "timeOutDurationUnit",
+          "title": "Time out (unit)",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "DYNAMIC",
+          "fieldType": "DYNAMIC",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "send_whatsapp_message",
+      "appName": "communication",
+      "name": "WhatsApp",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "from_phone_number",
+          "title": "Select From Phone Number",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "template_id",
+          "title": "Select WhatsApp Template",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "wait_for_whatsapp_status",
+          "title": "Wait for WhatsApp message Delivery Status",
+          "fieldType": "toggle",
+          "required": false
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "DYNAMIC",
+          "fieldType": "DYNAMIC",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "tiktok-dm",
+      "appName": "communication",
+      "name": "TikTok Interactive Messenger",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "tiktok_message",
+          "title": "TikTok Interactive Messenger",
+          "fieldType": "rich-text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "update_conversation_ai_status",
+      "appName": "communication",
+      "name": "Update Conversation AI Bot and Status",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "assignedEmployeeId",
+          "title": "Change Assigned Conversation AI Bot",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "status",
+          "title": "Update Bot's Status to",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "whatsapp_24h_window",
+      "appName": "communication",
+      "name": "WhatsApp: Customer Service Window Check",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "from_number_id",
+          "title": "Conversation Phone Number",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "whatsapp_interactive_messages",
+      "appName": "communication",
+      "name": "WhatsApp Interactive Messages",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "DYNAMIC",
+          "title": "Input Interactive Message Details",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "whatsapp_media",
+      "appName": "communication",
+      "name": "WhatsApp Media",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "from_number_id",
+          "title": "From Number",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "media_type",
+          "title": "Media Type",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "media_url",
+          "title": "Media",
+          "fieldType": "attachment",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Caption",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "whatsapp_v2",
+      "appName": "communication",
+      "name": "WhatsApp",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "template_id",
+          "title": "Select WhatsApp Template",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "toggle_branch",
+          "title": "Enable Branches",
+          "fieldType": "toggle",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "DYNAMIC",
+          "fieldType": "DYNAMIC",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "custom-push-notification",
+      "appName": "Communities",
+      "name": "Smart Push Notification",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "title",
+          "title": "Title",
+          "fieldType": "string",
+          "required": true
+        },
+        {
+          "field": "body",
+          "title": "Message Body",
+          "fieldType": "string",
+          "required": true
+        },
+        {
+          "field": "redirectionUrl",
+          "title": "Redirection",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "grant_user_group_gamification_points",
+      "appName": "Communities",
+      "name": "Grant Community Group Leaderboard Points",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "groupId",
+          "title": "Groups",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "points",
+          "title": "Points",
+          "fieldType": "numerical",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "grant-group-access",
+      "appName": "Communities",
+      "name": "Grant Group Access",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "groupId",
+          "title": "Groups",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "grant-private-channel-access",
+      "appName": "Communities",
+      "name": "Grant Private Channel Access",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "groupId",
+          "title": "Group",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Private Channel",
+          "fieldType": "DYNAMIC",
+          "required": true
+        },
+        {
+          "field": "source",
+          "title": "Private Channels Source",
+          "fieldType": "hidden",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "revoke-group-access",
+      "appName": "Communities",
+      "name": "Revoke Group Access",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "groupId",
+          "title": "Groups",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "revoke-private-channel-access",
+      "appName": "Communities",
+      "name": "Revoke Private Channel Access",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "groupId",
+          "title": "Group",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Private Channel",
+          "fieldType": "DYNAMIC",
+          "required": true
+        },
+        {
+          "field": "source",
+          "title": "Private Channels Source",
+          "fieldType": "hidden",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "clear_associated_company_fields",
+      "appName": "Company",
+      "name": "Clear Associated Company Fields",
+      "beta": false,
+      "inputs": []
+    },
+    {
+      "type": "create_and_associate_company",
+      "appName": "Company",
+      "name": "Create And Associate Company",
+      "beta": false,
+      "inputs": []
+    },
+    {
+      "type": "update_associated_company",
+      "appName": "Company",
+      "name": "Update Associated Company",
+      "beta": false,
+      "inputs": []
+    },
+    {
+      "type": "add_contact_tag_tool",
+      "appName": "contact",
+      "name": "Add Contact Tag",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "tags",
+          "title": "Tags",
+          "fieldType": "multiselect",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "assign_to_user_tool",
+      "appName": "contact",
+      "name": "Assign To User",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "user_list",
+          "title": "Users",
+          "fieldType": "multiselect",
+          "required": true
+        },
+        {
+          "field": "only_unassigned_contact",
+          "title": "Only apply to unassigned Contacts",
+          "fieldType": "toggle",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "contact_email_verification",
+      "appName": "contact",
+      "name": "Email Verification",
+      "beta": false,
+      "inputs": []
+    },
+    {
+      "type": "contact_engagement_score",
+      "appName": "contact",
+      "name": "Modify Contact Engagement Score",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "operator",
+          "title": "Adjustment",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "points",
+          "title": "Points",
+          "fieldType": "numerical",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "edit_conversation",
+      "appName": "contact",
+      "name": "Edit Conversation",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "read",
+          "title": "Mark as Read or Unread",
+          "fieldType": "select",
+          "required": false
+        },
+        {
+          "field": "archive",
+          "title": "Archive or Unarchive",
+          "fieldType": "select",
+          "required": false
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "internal-add-contact-followers",
+      "appName": "contact",
+      "name": "Add Contact Followers",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "users",
+          "title": "Followers",
+          "fieldType": "multiselect",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "internal-delete-contact",
+      "appName": "contact",
+      "name": "Delete Contact",
+      "beta": false,
+      "inputs": []
+    },
+    {
+      "type": "internal-remove-contact-followers",
+      "appName": "contact",
+      "name": "Remove Contact Followers",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "isRemoveAllOpportunityFollowers",
+          "title": "Remove all Followers",
+          "fieldType": "toggle",
+          "required": false
+        },
+        {
+          "field": "dynamic",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "lc_merge_contact",
+      "appName": "contact",
+      "name": "Merge Contact",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "match_by",
+          "title": "Match By",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "remove_contact_tag_tool",
+      "appName": "contact",
+      "name": "Remove Contact Tags",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "tags",
+          "title": "Tags",
+          "fieldType": "multiselect",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "task-notification",
+      "appName": "contact",
+      "name": "Add Task",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "title",
+          "title": "workflow.actions.addTask.title",
+          "fieldType": "string",
+          "required": true
+        },
+        {
+          "field": "body",
+          "title": "workflow.actions.addTask.description",
+          "fieldType": "rich-text",
+          "required": true
+        },
+        {
+          "field": "assignedTo",
+          "title": "workflow.actions.addTask.assignTo",
+          "fieldType": "select",
+          "required": false
+        },
+        {
+          "field": "dueDate",
+          "title": "Due_date",
+          "fieldType": "duration-picker",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "conversationai_ai_message",
+      "appName": "Conversation AI",
+      "name": "AI Message",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "message",
+          "title": "Enter the Prompt for The Message",
+          "fieldType": "textarea",
+          "required": true
+        },
+        {
+          "field": "waitForReply",
+          "title": "Wait for contact reply",
+          "fieldType": "checkbox",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "conversationai_ai_splitter",
+      "appName": "Conversation AI",
+      "name": "AI Splitter",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "description",
+          "title": "Description",
+          "fieldType": "textarea",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "conversationai_book_appointment",
+      "appName": "Conversation AI",
+      "name": "Book Appointment",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "promptInstructions",
+          "title": "Enter the Prompt for Calendar Booking",
+          "fieldType": "textarea",
+          "required": false
+        },
+        {
+          "field": "calendarId",
+          "title": "Select Calendar",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "conversationai_continue",
+      "appName": "Conversation AI",
+      "name": "Continue Conversation",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "instructions",
+          "title": "Additional Instructions",
+          "fieldType": "textarea",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "conversationai_custom_message",
+      "appName": "Conversation AI",
+      "name": "Custom Message",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "message",
+          "title": "Enter the Message",
+          "fieldType": "textarea",
+          "required": true
+        },
+        {
+          "field": "waitForReply",
+          "title": "Wait for contact reply",
+          "fieldType": "checkbox",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "conversationai_end",
+      "appName": "Conversation AI",
+      "name": "End Conversation",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "message",
+          "title": "End Custom Message",
+          "fieldType": "textarea",
+          "required": false
+        },
+        {
+          "field": "sleepEnabled",
+          "title": "Reactivate After bot",
+          "fieldType": "checkbox",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Select sleep time",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "conversationai_objective",
+      "appName": "Conversation AI",
+      "name": "AI Capture Information",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "objective",
+          "title": "Describe the Objective",
+          "fieldType": "textarea",
+          "required": true
+        },
+        {
+          "field": "contactField",
+          "title": "Update Contact Field",
+          "fieldType": "select",
+          "required": false
+        },
+        {
+          "field": "instructions",
+          "title": "Additional Instructions",
+          "fieldType": "textarea",
+          "required": false
+        },
+        {
+          "field": "responseExample",
+          "title": "Response Example",
+          "fieldType": "textarea",
+          "required": false
+        },
+        {
+          "field": "skipIfFilled",
+          "title": "Skip objective if field is already filled out ",
+          "fieldType": "checkbox",
+          "required": false
+        },
+        {
+          "field": "maxAttempts",
+          "title": "Maximum Attempts",
+          "fieldType": "numerical",
+          "required": false
+        },
+        {
+          "field": "proceedIfNotMet",
+          "title": "Don’t Proceed to Next Objective If Criteria not Met.",
+          "fieldType": "checkbox",
+          "required": false
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Notify a user",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "conversationai_services_booking",
+      "appName": "Conversation AI",
+      "name": "Services Booking",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "conversationai_services",
+          "title": "Select Services",
+          "fieldType": "multiselect",
+          "required": true
+        },
+        {
+          "field": "conversationai_booking_description",
+          "title": "Service Booking Description",
+          "fieldType": "textarea",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "conversationai_transfer_bot",
+      "appName": "Conversation AI",
+      "name": "Transfer Bot",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "assignedEmployeeId",
+          "title": "Select Bot to Transfer to",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "find_associated_record",
+      "appName": "customObjects",
+      "name": "Find Associated Record",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "associatedObject",
+          "title": "Object to search records in",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "bulk_email_verification",
+      "appName": "Email ISV Public Edge",
+      "name": "Public Bulk Email Verification",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "userCompanyName",
+          "title": "User Company Name",
+          "fieldType": "string",
+          "required": false
+        },
+        {
+          "field": "csvFileUrl",
+          "title": "CSV File Url",
+          "fieldType": "string",
+          "required": true
+        },
+        {
+          "field": "contactId",
+          "title": "Contact ID",
+          "fieldType": "string",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "kb_search",
+      "appName": "internal",
+      "name": "Knowledge Base Search",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "knowledge_base_ids",
+          "title": "Knowledge Bases",
+          "fieldType": "multiselect",
+          "required": true
+        },
+        {
+          "field": "query",
+          "title": "Search Query",
+          "fieldType": "textarea",
+          "required": true
+        },
+        {
+          "field": "limit",
+          "title": "MAX RESULTS",
+          "fieldType": "numerical",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "generate_marketing_audit_report",
+      "appName": "marketing",
+      "name": "Generate Marketing Audit Report",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "find_opportunity",
+      "appName": "opportunity",
+      "name": "Find Opportunity",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "sorting",
+          "title": "Opportunity To Be Found",
+          "fieldType": "select",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "internal_create_opportunity",
+      "appName": "opportunity",
+      "name": "Create Opportunity",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "DYNAMIC",
+          "title": "DYNAMIC",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "internal_update_opportunity",
+      "appName": "opportunity",
+      "name": "Update opportunity",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "allowBackward",
+          "title": "Allow opportunity to move to any previous stage in pipeline",
+          "fieldType": "toggle",
+          "required": false
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "DYNAMIC",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "internal-add-opportunities-followers",
+      "appName": "opportunity",
+      "name": "Add Follower(s) to Opportunity",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "users",
+          "title": "Followers",
+          "fieldType": "multiselect",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "internal-add-opportunity-owner",
+      "appName": "opportunity",
+      "name": "Add Owner to Opportunity",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "user",
+          "title": "User",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "onlyUnAssigned",
+          "title": "Only Apply to Unassigned Opportunities",
+          "fieldType": "toggle",
+          "required": false
+        },
+        {
+          "field": "dynamic",
+          "title": "Dynamic Field",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "internal-remove-opportunities-followers",
+      "appName": "opportunity",
+      "name": "Remove Follower(s) from Opportunity",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "users",
+          "title": "Users",
+          "fieldType": "multiselect",
+          "required": false
+        },
+        {
+          "field": "isRemoveAllOpportunityFollowers",
+          "title": "Remove all Followers",
+          "fieldType": "toggle",
+          "required": false
+        },
+        {
+          "field": "dynamic",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "internal-remove-opportunity-owner",
+      "appName": "opportunity",
+      "name": "Remove Owner from Opportunity",
+      "beta": false,
+      "inputs": []
+    },
+    {
+      "type": "create_recurring_invoice",
+      "appName": "payment",
+      "name": "Send Recurring Invoice",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "userId",
+          "title": "From User",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "templateId",
+          "title": "Invoice Template",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "liveMode",
+          "title": "Payment Mode",
+          "fieldType": "toggle",
+          "required": true
+        },
+        {
+          "field": "startDateType",
+          "title": "Start Date",
+          "fieldType": "radio",
+          "required": true
+        },
+        {
+          "field": "startDate",
+          "title": "Select Start Date",
+          "fieldType": "hidden",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        },
+        {
+          "field": "endType",
+          "title": "End",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "endDate",
+          "title": "End Date",
+          "fieldType": "hidden",
+          "required": true
+        },
+        {
+          "field": "count",
+          "title": "End After X Occurrences",
+          "fieldType": "hidden",
+          "required": true
+        },
+        {
+          "field": "intervalType",
+          "title": "How Often?",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "numOfWeek",
+          "title": "Select Week Of Month",
+          "fieldType": "hidden",
+          "required": true
+        },
+        {
+          "field": "dayOfWeek",
+          "title": "Select Day Of Week",
+          "fieldType": "hidden",
+          "required": true
+        },
+        {
+          "field": "dayOfMonth",
+          "title": "Select Day Of Month",
+          "fieldType": "hidden",
+          "required": true
+        },
+        {
+          "field": "monthOfYear",
+          "title": "Select Month Of Year",
+          "fieldType": "hidden",
+          "required": true
+        },
+        {
+          "field": "interval",
+          "title": "Every X",
+          "fieldType": "numerical",
+          "required": true
+        },
+        {
+          "field": "daysBefore",
+          "title": "Send Invoice X Days In Advance",
+          "fieldType": "hidden",
+          "required": true
+        },
+        {
+          "field": "enableAutopayment",
+          "title": "Enable Autopayment",
+          "fieldType": "toggle",
+          "required": true
+        },
+        {
+          "field": "action",
+          "title": "Channel",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "payments_create_estimate",
+      "appName": "payment",
+      "name": "Send Estimate",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "userId",
+          "title": "From User",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "templateId",
+          "title": "Estimate Template",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "liveMode",
+          "title": "Estimate Mode",
+          "fieldType": "radio",
+          "required": true
+        },
+        {
+          "field": "sendMode",
+          "title": "Sending Mode",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "action",
+          "title": "CHANNEL",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "payments_create_invoice",
+      "appName": "payment",
+      "name": "Send Invoice",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "userId",
+          "title": "From User",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "templateId",
+          "title": "Invoice Template",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "liveMode",
+          "title": "Payment Mode",
+          "fieldType": "radio",
+          "required": true
+        },
+        {
+          "field": "action",
+          "title": "Channel",
+          "fieldType": "select",
+          "required": true
+        }
+      ]
+    },
+    {
+      "type": "proposals_estimates_send_document",
+      "appName": "payment",
+      "name": "Send Documents & Contracts",
+      "beta": false,
+      "inputs": [
+        {
+          "field": "userId",
+          "title": "From User",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "templateId",
+          "title": "Template",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "sendDocument",
+          "title": "Sending Mode",
+          "fieldType": "select",
+          "required": true
+        },
+        {
+          "field": "DYNAMIC",
+          "title": "DYNAMIC",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    },
+    {
+      "type": "voice_ai_outbound_call",
+      "appName": "Voice AI",
+      "name": "Voice AI Outbound Call",
+      "beta": true,
+      "inputs": [
+        {
+          "field": "DYNAMIC",
+          "title": "Dynamic",
+          "fieldType": "DYNAMIC",
+          "required": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "rlu-ghl",
+  "version": "0.1.0",
+  "description": "Rocket Launcher MCP — the 3-tier GoHighLevel control system. Bundles the GHL MCP server and the rlu-ghl skill (drives the token-efficient CLI). Free & open-source.",
+  "author": {
+    "name": "Rocketlauncher University"
+  },
+  "homepage": "https://github.com/rocketlauncher-university/rocketlauncher-ghl",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["gohighlevel", "ghl", "crm", "mcp", "cli", "rocket-launcher"],
+  "mcpServers": {
+    "rlu-ghl": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/server.js"]
+    }
+  }
+}

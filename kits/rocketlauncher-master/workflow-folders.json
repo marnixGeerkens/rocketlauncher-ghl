@@ -1,0 +1,136 @@
+{
+  "type": "workflow-folders",
+  "count": 26,
+  "items": [
+    {
+      "id": "336a740b-781a-401c-b54b-60b15254dcd0",
+      "name": "01 · Speed-to-Lead",
+      "parentId": null
+    },
+    {
+      "id": "1e83693a-210d-468a-96da-afdd0752d0ad",
+      "name": "02 · Lead Nurture",
+      "parentId": null
+    },
+    {
+      "id": "9e376a55-e2a6-4bf0-9d49-711d310fb4d2",
+      "name": "03 · AI Qualification & Routing",
+      "parentId": null
+    },
+    {
+      "id": "e2fde7f8-b5b1-4103-99c7-dc8811cfdaa0",
+      "name": "04 · Appointment & Booking",
+      "parentId": null
+    },
+    {
+      "id": "06d9b422-7596-4435-8885-d70ba0f5cb7c",
+      "name": "05 · Reviews & Reputation",
+      "parentId": null
+    },
+    {
+      "id": "24e912ee-28f7-44bc-ae80-5a4075374f52",
+      "name": "06 · Reactivation & Win-Back",
+      "parentId": null
+    },
+    {
+      "id": "18224e55-1d54-4db6-b021-335c4a0b9951",
+      "name": "07 · Retention & Loyalty",
+      "parentId": null
+    },
+    {
+      "id": "8773341f-d431-4213-b5af-184e4f1b6f06",
+      "name": "08 · Sales Pipeline",
+      "parentId": null
+    },
+    {
+      "id": "51d1d9a2-030d-41be-bd13-c266e6206132",
+      "name": "09 · Client Onboarding",
+      "parentId": null
+    },
+    {
+      "id": "07cef1f7-aff0-4246-bd01-aaa11753934f",
+      "name": "10 · Cold Outreach Engine",
+      "parentId": null
+    },
+    {
+      "id": "42576a81-c753-40c4-8f01-f2b97789dd18",
+      "name": "11 · Referral & Growth",
+      "parentId": null
+    },
+    {
+      "id": "3fb340de-9c88-4e05-b7bd-1a786f38f744",
+      "name": "12 · Revenue Recovery",
+      "parentId": null
+    },
+    {
+      "id": "eb7d2c3b-0174-435d-a5b7-cee5e5ff917a",
+      "name": "13 · Internal Ops",
+      "parentId": null
+    },
+    {
+      "id": "d8cc2edd-3360-4ced-b70a-ed8567720432",
+      "name": "14 . Lead Generation",
+      "parentId": null
+    },
+    {
+      "id": "82c13c75-a6f6-4690-86de-410e819c2a3e",
+      "name": "RLU Library · Auto detailing v1",
+      "parentId": null
+    },
+    {
+      "id": "86f44132-975b-4833-8e93-a8e0cbb39bc4",
+      "name": "RLU Library · Cleaning v1",
+      "parentId": null
+    },
+    {
+      "id": "5f4cfdb0-c03e-4277-a01a-489d37fb6f8f",
+      "name": "RLU Library · Coaching v1",
+      "parentId": null
+    },
+    {
+      "id": "1d1c8c84-ab9b-4059-ae3f-0a51c17875b3",
+      "name": "RLU Library · Dental v1",
+      "parentId": null
+    },
+    {
+      "id": "7669bf8c-6bfb-4b7d-85a4-3107f0f72e16",
+      "name": "RLU Library · Fitness v1",
+      "parentId": null
+    },
+    {
+      "id": "172242fe-b48a-4fa2-a44b-acca01e8e1dd",
+      "name": "RLU Library · HVAC v1",
+      "parentId": null
+    },
+    {
+      "id": "686fccc2-5c84-4591-b0e1-b133ea3b9d51",
+      "name": "RLU Library · Plumbing v1",
+      "parentId": null
+    },
+    {
+      "id": "8516e757-a429-4ac5-98a2-2860dee7d7cb",
+      "name": "RLU Library · Real estate v1",
+      "parentId": null
+    },
+    {
+      "id": "52fb1f9b-a308-4672-a5c9-dfe54f19527a",
+      "name": "RLU Library · Roofing v1",
+      "parentId": null
+    },
+    {
+      "id": "eed0b736-4237-4c42-b0b9-79a49ae262ee",
+      "name": "RLU Library · Salon v1",
+      "parentId": null
+    },
+    {
+      "id": "6c968a47-820d-4e7d-8bce-176827e94683",
+      "name": "RocketLauncher Pro Workflows",
+      "parentId": null
+    },
+    {
+      "id": "f71c72f9-bf20-466d-b76a-3d49a89598a8",
+      "name": "Super Workflows",
+      "parentId": null
+    }
+  ]
+}

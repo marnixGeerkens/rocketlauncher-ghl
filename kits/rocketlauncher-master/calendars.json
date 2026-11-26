@@ -1,0 +1,698 @@
+{
+  "type": "calendars",
+  "count": 7,
+  "items": [
+    {
+      "id": "CnJF6unfPDkqGTUY4YJk",
+      "notifications": [],
+      "locationId": "@@LOCATION_ID@@",
+      "teamMembers": [],
+      "name": "Corte e escova · Salão Bela Vida",
+      "description": "Horários para corte, escova e coloração",
+      "calendarType": "event",
+      "eventTitle": "{{contact.name}}",
+      "eventColor": "#8b5cf6",
+      "slotDuration": 45,
+      "slotDurationUnit": "mins",
+      "slotInterval": 45,
+      "slotIntervalUnit": "mins",
+      "slotBufferUnit": "mins",
+      "openHours": [
+        {
+          "daysOfTheWeek": [
+            1
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 18,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            2
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 18,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            3
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 18,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            4
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 18,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            5
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 18,
+              "closeMinute": 0
+            }
+          ]
+        }
+      ],
+      "enableRecurring": false,
+      "autoConfirm": true,
+      "googleInvitationEmails": false,
+      "allowReschedule": false,
+      "allowCancellation": false,
+      "formSubmitType": "ThankYouMessage",
+      "formSubmitThanksMessage": "Obrigado! Seu horário foi reservado. Enviaremos a confirmação por mensagem.",
+      "availabilities": [],
+      "consentLabel": "Aceito receber mensagens deste negócio.",
+      "preBufferUnit": "mins",
+      "isActive": true,
+      "enableClientPortalBooking": false
+    },
+    {
+      "id": "U9Z1vHhXsw8JbdWkvNoB",
+      "notifications": [],
+      "locationId": "@@LOCATION_ID@@",
+      "teamMembers": [],
+      "eventType": "RoundRobin_OptimizeForAvailability",
+      "name": "Maximos AI Demo Call",
+      "description": "",
+      "widgetSlug": "maximos-ai-demo-call-e9947f07-2f34-4f83-b27d-2dad08c5d87c",
+      "calendarType": "round_robin",
+      "widgetType": "default",
+      "eventTitle": "{{contact.name}}",
+      "eventColor": "#0B8043",
+      "slotDuration": 15,
+      "slotDurationUnit": "mins",
+      "slotInterval": 15,
+      "slotIntervalUnit": "mins",
+      "slotBuffer": 0,
+      "slotBufferUnit": "mins",
+      "appoinmentPerSlot": 1,
+      "appoinmentPerDay": 5,
+      "appointmentPerSlot": 1,
+      "appointmentPerDay": 5,
+      "openHours": [
+        {
+          "daysOfTheWeek": [
+            1
+          ],
+          "hours": [
+            {
+              "openHour": 10,
+              "openMinute": 0,
+              "closeHour": 19,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            2
+          ],
+          "hours": [
+            {
+              "openHour": 10,
+              "openMinute": 0,
+              "closeHour": 19,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            3
+          ],
+          "hours": [
+            {
+              "openHour": 10,
+              "openMinute": 0,
+              "closeHour": 19,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            4
+          ],
+          "hours": [
+            {
+              "openHour": 10,
+              "openMinute": 0,
+              "closeHour": 19,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            5
+          ],
+          "hours": [
+            {
+              "openHour": 10,
+              "openMinute": 0,
+              "closeHour": 19,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            6
+          ],
+          "hours": [
+            {
+              "openHour": 10,
+              "openMinute": 0,
+              "closeHour": 19,
+              "closeMinute": 0
+            }
+          ]
+        }
+      ],
+      "enableRecurring": false,
+      "recurring": {
+        "monthDays": [],
+        "weekDays": [],
+        "bookingOption": "skip",
+        "count": 1,
+        "freq": "DAILY",
+        "bookingOverlapDefaultStatus": "",
+        "interval": null
+      },
+      "formId": "",
+      "stickyContact": false,
+      "autoConfirm": true,
+      "googleInvitationEmails": true,
+      "allowReschedule": true,
+      "allowCancellation": true,
+      "shouldAssignContactToTeamMember": false,
+      "shouldSkipAssigningContactForExisting": false,
+      "notes": "Phone:- {{contact.phone}}\nEmail:- {{contact.email}}\n\nNeed to make a change to this event?\nReschedule:-\n{{reschedule_link}}\n\nCancel:-\n{{cancellation_link}}",
+      "pixelId": "",
+      "formSubmitType": "ThankYouMessage",
+      "formSubmitThanksMessage": "Thank you for your appointment request. We will contact you shortly to confirm your request. Please call our office at {{contactMethod}} if you have any questions.",
+      "availabilityType": 0,
+      "availabilities": [],
+      "guestType": "collect_detail",
+      "consentLabel": "I confirm that I want to receive content from this company using any contact information I provide.",
+      "allowBookingAfterUnit": "hours",
+      "allowBookingAfter": 3,
+      "allowBookingFor": 14,
+      "allowBookingForUnit": "days",
+      "preBuffer": 0,
+      "preBufferUnit": "mins",
+      "isActive": false,
+      "enableClientPortalBooking": false
+    },
+    {
+      "id": "g3jW5OH03jax6am5BX4A",
+      "notifications": [],
+      "locationId": "@@LOCATION_ID@@",
+      "teamMembers": [],
+      "eventType": "RoundRobin_OptimizeForAvailability",
+      "name": "Main Service Calendar",
+      "description": "<p style=\"margin:0px;color:#10182899\">Main booking calendar – used by FrontDoor AI to schedule appointments.</p>",
+      "widgetSlug": "main-service-calendar1-81d9b189-fcf4-4079-bf17-8f20556fa85a",
+      "calendarType": "round_robin",
+      "widgetType": "default",
+      "eventTitle": "{{contact.name}}",
+      "eventColor": "#039BE5",
+      "slotDuration": 30,
+      "slotDurationUnit": "mins",
+      "slotInterval": 30,
+      "slotIntervalUnit": "mins",
+      "slotBuffer": 0,
+      "slotBufferUnit": "mins",
+      "appoinmentPerSlot": 1,
+      "appoinmentPerDay": "",
+      "appointmentPerSlot": 1,
+      "appointmentPerDay": "",
+      "openHours": [
+        {
+          "daysOfTheWeek": [
+            1
+          ],
+          "hours": [
+            {
+              "openHour": 8,
+              "openMinute": 0,
+              "closeHour": 17,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            2
+          ],
+          "hours": [
+            {
+              "openHour": 8,
+              "openMinute": 0,
+              "closeHour": 17,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            3
+          ],
+          "hours": [
+            {
+              "openHour": 8,
+              "openMinute": 0,
+              "closeHour": 17,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            4
+          ],
+          "hours": [
+            {
+              "openHour": 8,
+              "openMinute": 0,
+              "closeHour": 17,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            5
+          ],
+          "hours": [
+            {
+              "openHour": 8,
+              "openMinute": 0,
+              "closeHour": 17,
+              "closeMinute": 0
+            }
+          ]
+        }
+      ],
+      "enableRecurring": false,
+      "recurring": {
+        "count": 1,
+        "bookingOption": "skip",
+        "bookingOverlapDefaultStatus": "",
+        "interval": null,
+        "freq": "DAILY",
+        "monthDays": [],
+        "weekDays": []
+      },
+      "formId": "",
+      "stickyContact": false,
+      "autoConfirm": true,
+      "googleInvitationEmails": true,
+      "allowReschedule": true,
+      "allowCancellation": true,
+      "shouldAssignContactToTeamMember": false,
+      "shouldSkipAssigningContactForExisting": false,
+      "notes": "Phone:- {{contact.phone}}\nEmail:- {{contact.email}}\n\nNeed to make a change to this event?\nReschedule:-\n{{reschedule_link}}\n\nCancel:-\n{{cancellation_link}}",
+      "pixelId": "",
+      "formSubmitType": "ThankYouMessage",
+      "formSubmitThanksMessage": "Thank you for your appointment request. We will contact you shortly to confirm your request. Please call our office at {{contactMethod}} if you have any questions.",
+      "availabilityType": 0,
+      "availabilities": [],
+      "guestType": "collect_detail",
+      "consentLabel": "I confirm that I want to receive content from this company using any contact information I provide.",
+      "allowBookingAfterUnit": "days",
+      "allowBookingForUnit": "days",
+      "preBuffer": 5,
+      "preBufferUnit": "hours",
+      "isActive": true,
+      "enableClientPortalBooking": false
+    },
+    {
+      "id": "ln6LTH1eggsrXLgWxQc3",
+      "locationId": "@@LOCATION_ID@@",
+      "teamMembers": [],
+      "name": "Citas · Clínica Sonrisa",
+      "calendarType": "event",
+      "eventTitle": "{{contact.name}}",
+      "eventColor": "#039BE5",
+      "slotDuration": 45,
+      "slotDurationUnit": "mins",
+      "slotInterval": 45,
+      "slotIntervalUnit": "mins",
+      "slotBufferUnit": "mins",
+      "openHours": [
+        {
+          "daysOfTheWeek": [
+            1
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 18,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            2
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 18,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            3
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 18,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            4
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 18,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            5
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 18,
+              "closeMinute": 0
+            }
+          ]
+        }
+      ],
+      "enableRecurring": false,
+      "autoConfirm": true,
+      "googleInvitationEmails": true,
+      "allowReschedule": true,
+      "allowCancellation": true,
+      "formSubmitType": "ThankYouMessage",
+      "formSubmitThanksMessage": "Thank you for your appointment request. We will contact you shortly to confirm your request. Please call our office at {{contactMethod}} if you have any questions.",
+      "availabilities": [],
+      "consentLabel": "I confirm that I want to receive content from this company using any contact information I provide.",
+      "preBufferUnit": "mins",
+      "isActive": true,
+      "enableClientPortalBooking": false
+    },
+    {
+      "id": "mLhwt0vaCW2uErkOe5iC",
+      "locationId": "@@LOCATION_ID@@",
+      "teamMembers": [],
+      "name": "Lisiere — House viewing (demo)",
+      "description": "Affiliate demo: reserve a viewing time for the Lisiere residence. Demonstration only; no physical visit is confirmed.",
+      "calendarType": "event",
+      "eventTitle": "{{contact.name}}",
+      "eventColor": "#039BE5",
+      "slotDuration": 30,
+      "slotDurationUnit": "mins",
+      "slotInterval": 30,
+      "slotIntervalUnit": "mins",
+      "slotBufferUnit": "mins",
+      "openHours": [
+        {
+          "daysOfTheWeek": [
+            6
+          ],
+          "hours": [
+            {
+              "openHour": 10,
+              "openMinute": 0,
+              "closeHour": 16,
+              "closeMinute": 0
+            }
+          ]
+        }
+      ],
+      "enableRecurring": false,
+      "autoConfirm": false,
+      "googleInvitationEmails": true,
+      "allowReschedule": true,
+      "allowCancellation": true,
+      "formSubmitType": "ThankYouMessage",
+      "formSubmitThanksMessage": "Thank you for your appointment request. We will contact you shortly to confirm your request. Please call our office at {{contactMethod}} if you have any questions.",
+      "availabilities": [],
+      "consentLabel": "I confirm that I want to receive content from this company using any contact information I provide.",
+      "preBufferUnit": "mins",
+      "isActive": true,
+      "enableClientPortalBooking": false
+    },
+    {
+      "id": "oibtqUWDja59fTo5c4Kv",
+      "notifications": [],
+      "locationId": "@@LOCATION_ID@@",
+      "teamMembers": [],
+      "name": "Discovery Call",
+      "description": "30-minute discovery call",
+      "calendarType": "event",
+      "eventTitle": "{{contact.name}}",
+      "eventColor": "#16a34a",
+      "slotDuration": 30,
+      "slotDurationUnit": "mins",
+      "slotInterval": 30,
+      "slotIntervalUnit": "mins",
+      "slotBufferUnit": "mins",
+      "openHours": [
+        {
+          "daysOfTheWeek": [
+            1
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 17,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            2
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 17,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            3
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 17,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            4
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 17,
+              "closeMinute": 0
+            }
+          ]
+        },
+        {
+          "daysOfTheWeek": [
+            5
+          ],
+          "hours": [
+            {
+              "openHour": 9,
+              "openMinute": 0,
+              "closeHour": 17,
+              "closeMinute": 0
+            }
+          ]
+        }
+      ],
+      "enableRecurring": false,
+      "autoConfirm": true,
+      "googleInvitationEmails": false,
+      "allowReschedule": false,
+      "allowCancellation": false,
+      "formSubmitType": "ThankYouMessage",
+      "formSubmitThanksMessage": "Thank you for your appointment request. We will contact you shortly to confirm your request. Please call our office at {{contactMethod}} if you have any questions.",
+      "availabilities": [],
+      "consentLabel": "I confirm that I want to receive content from this company using any contact information I provide.",
+      "preBufferUnit": "mins",
+      "isActive": true,
+      "enableClientPortalBooking": false
+    },
+    {
+      "id": "ye2juaz0Zr1lqhtl7eg2",
+      "notifications": [],
+      "locationId": "@@LOCATION_ID@@",
+      "teamMembers": [],
+      "eventType": "RoundRobin_OptimizeForAvailability",
+      "name": "Dummy Calendar",
+      "description": "",
+      "widgetSlug": "dummy-calendar--08315fe0-2c56-43bc-8d91-1a42415ba18e",
+      "calendarType": "round_robin",
+      "eventTitle": "{{contact.name}}",
+      "eventColor": "#039BE5",
+      "slotDuration": 30,
+      "slotDurationUnit": "mins",
+      "slotInterval": 30,
+      "slotIntervalUnit": "mins",
+      "slotBuffer": 0,
+      "slotBufferUnit": "mins",
+      "appoinmentPerSlot": 1,
+      "appointmentPerSlot": 1,
+      "openHours": [
+        {
+          "hours": [
+            {
+              "closeHour": 17,
+              "openHour": 8,
+              "closeMinute": 0,
+              "openMinute": 0
+            }
+          ],
+          "daysOfTheWeek": [
+            1
+          ]
+        },
+        {
+          "hours": [
+            {
+              "closeHour": 17,
+              "openHour": 8,
+              "closeMinute": 0,
+              "openMinute": 0
+            }
+          ],
+          "daysOfTheWeek": [
+            2
+          ]
+        },
+        {
+          "hours": [
+            {
+              "closeHour": 17,
+              "openHour": 8,
+              "closeMinute": 0,
+              "openMinute": 0
+            }
+          ],
+          "daysOfTheWeek": [
+            3
+          ]
+        },
+        {
+          "hours": [
+            {
+              "closeHour": 17,
+              "openHour": 8,
+              "closeMinute": 0,
+              "openMinute": 0
+            }
+          ],
+          "daysOfTheWeek": [
+            4
+          ]
+        },
+        {
+          "hours": [
+            {
+              "closeHour": 17,
+              "openHour": 8,
+              "closeMinute": 0,
+              "openMinute": 0
+            }
+          ],
+          "daysOfTheWeek": [
+            5
+          ]
+        }
+      ],
+      "enableRecurring": false,
+      "recurring": {},
+      "stickyContact": false,
+      "autoConfirm": true,
+      "googleInvitationEmails": false,
+      "allowReschedule": true,
+      "allowCancellation": true,
+      "notes": "Phone:- {{contact.phone}}\nEmail:- {{contact.email}}\n\nNeed to make a change to this event?\nReschedule:-\n{{reschedule_link}}\n\nCancel:-\n{{cancellation_link}}",
+      "formSubmitType": "ThankYouMessage",
+      "formSubmitThanksMessage": "Thank you for your appointment request. We will contact you shortly to confirm your request. Please call our office at {{contactMethod}} if you have any questions.",
+      "availabilityType": 0,
+      "availabilities": [],
+      "guestType": "collect_detail",
+      "consentLabel": "I confirm that I want to receive content from this company using any contact information I provide.",
+      "preBuffer": 0,
+      "preBufferUnit": "mins",
+      "isActive": false,
+      "enableClientPortalBooking": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "endpoint": "POST /workflow/{locationId}/v3/ai/build-workflow?locationId={locationId}",
+  "headers": "Bearer JWT + channel:APP + source:WEB_USER (same as workflow create)",
+  "body": {
+    "sessionId": "v3-{uuid}-{locationId}",
+    "userRequest": "<natural language prompt>",
+    "state": {
+      "workflow": {
+        "actions": [],
+        "triggers": []
+      },
+      "availableActions": [],
+      "availableTriggers": [],
+      "actionConfigs": "<see catalog/actions.json>",
+      "workflowName": "New Workflow : 1781969209365",
+      "creationSource": "builder",
+      "isBuildWithAIEnabled": true,
+      "chatOnly": false
+    }
+  },
+  "followUp": "POST /workflow/{locationId}/v3/ai/message with {sessionId,state} to answer clarifications",
+  "response": "text/event-stream (SSE): data-trace-init, data-workflow-event"
+}

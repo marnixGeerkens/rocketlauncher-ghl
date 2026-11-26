@@ -1,0 +1,234 @@
+{
+  "format": "rlu-ghl-kit",
+  "version": 1,
+  "name": "RocketLauncher Master Snapshot",
+  "exportedAt": "2026-11-26T10:17:05.805Z",
+  "source": {
+    "locationId": "<MASTER_SNAPSHOT_LOCATION_ID>",
+    "companyId": "<YOUR_AGENCY_COMPANY_ID>",
+    "snapshot": "Master Snapshot v1.8 (FMwRHV61LqcOm99x9ZHQ)"
+  },
+  "tool": "rlu-ghl kit export",
+  "assets": [
+    {
+      "type": "tags",
+      "file": "tags.json",
+      "count": 117,
+      "tier": 1,
+      "status": "exported"
+    },
+    {
+      "type": "custom-fields",
+      "file": "custom-fields.json",
+      "count": 62,
+      "tier": 1,
+      "status": "exported"
+    },
+    {
+      "type": "custom-values",
+      "file": "custom-values.json",
+      "count": 56,
+      "tier": 1,
+      "status": "exported"
+    },
+    {
+      "type": "pipelines",
+      "file": "pipelines.json",
+      "count": 13,
+      "tier": 1,
+      "status": "exported"
+    },
+    {
+      "type": "calendars",
+      "file": "calendars.json",
+      "count": 7,
+      "tier": 1,
+      "status": "exported",
+      "notes": [
+        "calendar groups, team members and availability are exported as returned; users are dropped"
+      ]
+    },
+    {
+      "type": "knowledge-bases",
+      "file": "knowledge-bases.json",
+      "count": 2,
+      "tier": 1,
+      "status": "exported",
+      "notes": [
+        "crawler/website sources and uploaded documents are not exported (FAQs only)"
+      ]
+    },
+    {
+      "type": "forms",
+      "file": "forms.json",
+      "count": 1,
+      "tier": 1,
+      "status": "exported",
+      "notes": [
+        "public API returns form metadata only; form field layouts cannot be read or created, rebuild forms by name"
+      ]
+    },
+    {
+      "type": "funnels",
+      "file": "funnels.json",
+      "count": 17,
+      "tier": 2,
+      "status": "exported",
+      "notes": [
+        "native pages need one builder Ctrl+S compile after import to render (see docs/tier2-funnel-builder.md)"
+      ]
+    },
+    {
+      "type": "workflow-folders",
+      "file": "workflow-folders.json",
+      "count": 26,
+      "tier": 2,
+      "status": "exported"
+    },
+    {
+      "type": "workflows",
+      "file": "workflows.json",
+      "count": 176,
+      "tier": 2,
+      "status": "exported",
+      "notes": [
+        "workflows import as DRAFT; connect integrations/numbers/domains, then publish by hand"
+      ]
+    },
+    {
+      "type": "super-agents",
+      "file": "super-agents.json",
+      "count": 25,
+      "tier": 2,
+      "status": "exported",
+      "notes": [
+        "plugin/MCP connections (marketplace app accounts) are account-bound: reconnect them after import"
+      ]
+    },
+    {
+      "type": "voice-agents",
+      "file": "voice-agents.json",
+      "count": 19,
+      "tier": 2,
+      "status": "exported"
+    },
+    {
+      "type": "conversation-ai",
+      "file": "conversation-ai.json",
+      "count": 1,
+      "tier": 1,
+      "status": "exported",
+      "notes": [
+        "export only: no importer"
+      ]
+    },
+    {
+      "type": "agent-studio",
+      "file": "agent-studio.json",
+      "count": 0,
+      "tier": 2,
+      "status": "exported",
+      "notes": [
+        "classic Agent Studio agents; the 38 \"agent studio\" agents of the Master Snapshot are Super Agents (see super-agents)"
+      ]
+    },
+    {
+      "type": "courses",
+      "file": "courses.json",
+      "count": 2,
+      "tier": 2,
+      "status": "exported",
+      "notes": [
+        "lesson text/HTML only; uploaded videos, files and offers are not exported"
+      ]
+    },
+    {
+      "type": "rentals",
+      "file": "rentals.json",
+      "count": 12,
+      "tier": 2,
+      "status": "exported",
+      "notes": [
+        "image URLs point at the source media library; re-upload if the source account is closed"
+      ]
+    },
+    {
+      "type": "dashboards",
+      "file": "dashboards.json",
+      "count": 2,
+      "tier": 2,
+      "status": "exported",
+      "notes": [
+        "import creates an empty dashboard per entry; widget layout is exported but not replayed"
+      ]
+    },
+    {
+      "type": "vibe-projects",
+      "file": "vibe-projects.json",
+      "count": 66,
+      "tier": 2,
+      "status": "exported",
+      "notes": [
+        "skipped 52.5 MB of binary asset chunks (*.b64), lockfiles, build output and files over 400 KB; each project lists them under skippedFiles. Re-upload media after import",
+        "project secrets/env values are never exported; set them again after import"
+      ]
+    },
+    {
+      "type": "design-kit",
+      "file": "design-kit.json",
+      "count": 1,
+      "tier": 1,
+      "status": "exported",
+      "notes": [
+        "export only: no importer"
+      ]
+    },
+    {
+      "type": "review-settings",
+      "count": 0,
+      "status": "skipped",
+      "reason": "public API review-settings endpoints return 404 (get_review_links/get_review_widget_settings); set review links/widget by hand"
+    },
+    {
+      "type": "contact-views",
+      "count": 0,
+      "status": "skipped",
+      "reason": "no readable endpoint identified for the contact detail view layout (UI-only); recreate by hand"
+    }
+  ],
+  "secretPlaceholders": [
+    {
+      "name": "pm_webhook",
+      "fieldKey": "{{ custom_values.pm_webhook }}",
+      "reason": "secret-name"
+    },
+    {
+      "name": "ops_webhook",
+      "fieldKey": "{{ custom_values.ops_webhook }}",
+      "reason": "secret-name"
+    },
+    {
+      "name": "fulfillment_webhook",
+      "fieldKey": "{{ custom_values.fulfillment_webhook }}",
+      "reason": "secret-name"
+    },
+    {
+      "name": "accounting_webhook",
+      "fieldKey": "{{ custom_values.accounting_webhook }}",
+      "reason": "secret-name"
+    },
+    {
+      "name": "Lead Miner Embed Key",
+      "fieldKey": "{{ custom_values.lead_miner_embed_key }}",
+      "reason": "secret-value"
+    }
+  ],
+  "stripped": {
+    "secretKeys": 6,
+    "secretStrings": 4,
+    "emails": 139,
+    "phones": 53,
+    "droppedKeys": 112
+  },
+  "note": "Config only. No contacts, conversations, opportunities or messages. Secrets, emails and phone numbers are replaced by placeholders."
+}

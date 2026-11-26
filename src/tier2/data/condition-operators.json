@@ -1,0 +1,76 @@
+{
+  "source": "client-app-automation-workflows bundle",
+  "extracted": "2026-06-21",
+  "uiLabels": {
+    "is": "Is",
+    "is_any_of": "Is any of",
+    "exists": "Exists",
+    "is_not": "Is not",
+    "does_not_exist": "Does not Exist",
+    "contains": "Contains",
+    "equals_to": "Equals to",
+    "less_than": "Less than",
+    "greater_than": "Greater than",
+    "less_than_equal": "Less than or equal to",
+    "greater_than_equal": "Greater than or equal to"
+  },
+  "backendOperators": {
+    "EQUAL": "==",
+    "EQUAL_OR": "=",
+    "HAS_VALUE": "has_value",
+    "HAS_NO_VALUE": "has_no_value",
+    "NOT_EQUALS": "!=",
+    "LESS_EQUALS": "<=",
+    "LESS": "<",
+    "GREATER_EQUALS": ">=",
+    "GREATER": ">",
+    "CONTAINS": "contains",
+    "CONTAINS_ANY": "contains-any",
+    "CONTAINS_NONE": "contains-none",
+    "EXACT": "exact",
+    "TIME_DIFF_NOW_GTE": "time-diff-now-gte",
+    "TIME_DIFF_NOW_LTE": "time-diff-now-lte",
+    "IS_IN_ARRAY": "is-in-array",
+    "IS_NOT_IN_ARRAY": "is-not-in-array",
+    "INDEX_OF_TRUE": "index-of-true",
+    "INDEX_OF_FALSE": "index-of-false",
+    "IS_ANY_OF": "is-any-of",
+    "IS_NONE_OF": "is-none-of",
+    "ADD_INDEX_OF_TRUE": "add-index-of-true",
+    "REMOVE_INDEX_OF_TRUE": "remove-index-of-true",
+    "HAS_CHANGED": "has-changed",
+    "MATCHES_INTENT": "matches_intent",
+    "CUSTOM_FIELD_EQ": "custom-field-eq",
+    "STRING_CONTAINS_ANY_OF": "string-contains-any-of",
+    "STRING_CONTAINS_NONE_OF": "string-contains-none-of",
+    "STRING_MATCHES_ANY_OF": "string-matches-any-of",
+    "STRING_MATCHES_NONE_OF": "string-matches-none-of",
+    "BETWEEN": "between",
+    "ARRAY_MATCHES_ANY_FRAGMENT": "array-matches-any-fragment",
+    "ARRAY_NOT_MATCHES_ANY_FRAGMENT": "array-not-matches-any-fragment"
+  },
+  "valueTypes": [
+    "boolean/select",
+    "text/date",
+    "text/input",
+    "text/phone",
+    "text/select",
+    "text/string"
+  ],
+  "stickyNoteApi": {
+    "note": "Canvas sticky notes = documentation annotations (rich text + images) on the workflow canvas.",
+    "base": "https://backend.leadconnectorhq.com/workflows",
+    "endpoints": {
+      "list": "GET    {base}/sticky-notes-all?workflowId={workflowId}&locationId={loc}",
+      "create": "POST   {base}/sticky-note?locationId={loc}            body: {...note, workflowId, locationId}",
+      "update": "PATCH  {base}/sticky-note?_id={id}&locationId={loc}   body: {...note}",
+      "delete": "DELETE {base}/sticky-note?_id={id}&locationId={loc}"
+    },
+    "verified": {
+      "create": true,
+      "list": true,
+      "update": true,
+      "delete": true
+    }
+  }
+}

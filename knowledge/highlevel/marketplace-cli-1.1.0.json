@@ -1,0 +1,843 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-10-29",
+  "source": "https://www.npmjs.com/package/@gohighlevel/marketplace-cli",
+  "package": "@gohighlevel/marketplace-cli",
+  "version": "1.1.0",
+  "integrity": "sha512-3xx3QEbdpS0nxm3ZXfGfG6pmBGqjSAtCS/snVTvmY1h7pY3UEDEwXqXSKoB5BI9TxiC1ScKJ3QeUPKDLYCz68w==",
+  "evidence": "Published package manifest inspected; no authenticated execution",
+  "commands": [
+    {
+      "id": "login",
+      "description": "Log in to your GoHighLevel developer account",
+      "flags": [
+        "json",
+        "no-browser",
+        "profile"
+      ]
+    },
+    {
+      "id": "logout",
+      "description": "Log out of the CLI: delete the stored tokens and app selection so every API command requires `ghl login` again",
+      "flags": [
+        "json"
+      ]
+    },
+    {
+      "id": "update",
+      "description": "Update the GHL Marketplace CLI to the latest published version",
+      "flags": [
+        "json",
+        "dry-run",
+        "package-manager"
+      ]
+    },
+    {
+      "id": "account",
+      "description": "List developer accounts and show which account is active",
+      "flags": [
+        "json"
+      ]
+    },
+    {
+      "id": "account:switch",
+      "description": "Switch the active developer account without logging in again",
+      "flags": [
+        "json"
+      ]
+    },
+    {
+      "id": "app:analyze",
+      "description": "Analyze the draft version and suggest the next version number",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:basic-info",
+      "description": "Edit the basic info of the selected app (interactive, or via flags)",
+      "flags": [
+        "json",
+        "app",
+        "name",
+        "tagline",
+        "company",
+        "website",
+        "category",
+        "niche",
+        "logo-url"
+      ]
+    },
+    {
+      "id": "app:create",
+      "description": "Create a new app and its local JSON workspace",
+      "flags": [
+        "json",
+        "name",
+        "type",
+        "target",
+        "installer",
+        "listing",
+        "directory",
+        "folder"
+      ]
+    },
+    {
+      "id": "app:current",
+      "description": "Show the current workspace app or the stored app selection",
+      "flags": [
+        "json"
+      ]
+    },
+    {
+      "id": "app:deprecate",
+      "description": "Schedule deprecation of the selected version",
+      "flags": [
+        "json",
+        "app",
+        "date",
+        "timezone",
+        "reason",
+        "force"
+      ]
+    },
+    {
+      "id": "app:diff",
+      "description": "Compare local app JSON with the developer portal without changing either side",
+      "flags": [
+        "json",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:draft",
+      "description": "Create a new draft version from the selected (live) version",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:info",
+      "description": "Show all details of the selected app",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:list",
+      "description": "List apps in your developer account",
+      "flags": [
+        "json",
+        "limit",
+        "skip",
+        "search"
+      ]
+    },
+    {
+      "id": "app:listing",
+      "description": "Edit the listing configuration of the selected app (interactive, or via flags)",
+      "flags": [
+        "json",
+        "app",
+        "type",
+        "target",
+        "installer",
+        "listing",
+        "keywords"
+      ]
+    },
+    {
+      "id": "app:profiles",
+      "description": "Edit the agency and sub-account profiles of the selected app",
+      "flags": [
+        "json",
+        "app",
+        "description",
+        "video-url",
+        "sub-account",
+        "sub-description",
+        "sub-video-url"
+      ]
+    },
+    {
+      "id": "app:publish",
+      "description": "Publish the draft version (private apps go live; public apps enter marketplace review)",
+      "flags": [
+        "json",
+        "app",
+        "version",
+        "agency-notes",
+        "sub-account-notes",
+        "force"
+      ]
+    },
+    {
+      "id": "app:pull",
+      "description": "Pull an app version into the current workspace or a new local folder",
+      "flags": [
+        "json",
+        "version",
+        "directory",
+        "folder",
+        "with-types",
+        "force"
+      ]
+    },
+    {
+      "id": "app:push",
+      "description": "Validate and push changed local app sections to the developer portal",
+      "flags": [
+        "json",
+        "directory",
+        "dry-run"
+      ]
+    },
+    {
+      "id": "app:review-details",
+      "description": "Edit the app-review details (demo videos, test credentials) required for review submission",
+      "flags": [
+        "json",
+        "app",
+        "demo",
+        "scopes-demo",
+        "credentials",
+        "notes",
+        "private-reason"
+      ]
+    },
+    {
+      "id": "app:security-review",
+      "description": "Request a security review for the selected app",
+      "flags": [
+        "json",
+        "app",
+        "force"
+      ]
+    },
+    {
+      "id": "app:sso-key",
+      "description": "Generate (or rotate) the SSO key of the selected app",
+      "flags": [
+        "json",
+        "app",
+        "force",
+        "reveal"
+      ]
+    },
+    {
+      "id": "app:support",
+      "description": "Edit the support details of the selected app (interactive, or via flags)",
+      "flags": [
+        "json",
+        "app",
+        "email",
+        "phone",
+        "website",
+        "docs-url",
+        "terms-url",
+        "privacy-url",
+        "service"
+      ]
+    },
+    {
+      "id": "app:types",
+      "description": "Generate declarations, action toolchain configuration, and JSON Schemas for an app workspace",
+      "flags": [
+        "json",
+        "directory",
+        "output"
+      ]
+    },
+    {
+      "id": "app:use",
+      "description": "Select the app that subsequent commands will target",
+      "flags": [
+        "json"
+      ]
+    },
+    {
+      "id": "app:validate",
+      "description": "Validate local app JSON before pushing it to the developer portal",
+      "flags": [
+        "json",
+        "directory",
+        "remote",
+        "app",
+        "json-schema",
+        "schema"
+      ]
+    },
+    {
+      "id": "app:versions",
+      "description": "List all versions of the selected app",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:withdraw",
+      "description": "Withdraw the selected version from marketplace review",
+      "flags": [
+        "json",
+        "app",
+        "force"
+      ]
+    },
+    {
+      "id": "mcp:setup",
+      "description": "Register the HighLevelMarketplaceDev MCP server with AI coding clients (Claude Code, Codex CLI, Cursor, Gemini CLI, VS Code, Windsurf)",
+      "flags": [
+        "json",
+        "client",
+        "standalone",
+        "cli-version",
+        "registry"
+      ]
+    },
+    {
+      "id": "mcp:start",
+      "description": "Run the HighLevelMarketplaceDev MCP server over stdio; AI clients start it after `ghl mcp setup`",
+      "flags": []
+    },
+    {
+      "id": "sandbox:create",
+      "description": "Create a sandbox agency account for testing your apps",
+      "flags": [
+        "json",
+        "name",
+        "password"
+      ]
+    },
+    {
+      "id": "sandbox:delete",
+      "description": "Delete a sandbox agency account from your developer account",
+      "flags": [
+        "json",
+        "force"
+      ]
+    },
+    {
+      "id": "sandbox",
+      "description": "List sandbox accounts in your developer account",
+      "flags": [
+        "json"
+      ]
+    },
+    {
+      "id": "secrets",
+      "description": "List masked one-time secrets for the current workspace or selected app",
+      "flags": [
+        "json",
+        "app",
+        "include-account"
+      ]
+    },
+    {
+      "id": "secrets:reveal",
+      "description": "Reveal and permanently remove one-time secrets for the current workspace or selected app",
+      "flags": [
+        "app",
+        "include-account",
+        "force"
+      ]
+    },
+    {
+      "id": "app:actions:create",
+      "description": "Add a workflow action draft with checked JavaScript or TypeScript; push creates it remotely",
+      "flags": [
+        "json",
+        "key",
+        "directory",
+        "typescript"
+      ]
+    },
+    {
+      "id": "app:actions:delete",
+      "description": "Remove a local workflow action file; run actions push to delete the remote action",
+      "flags": [
+        "json",
+        "directory",
+        "force"
+      ]
+    },
+    {
+      "id": "app:actions:diff",
+      "description": "Compare local workflow actions with the last pull and current portal state",
+      "flags": [
+        "json",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:actions",
+      "description": "List workflow actions registered for an app",
+      "flags": [
+        "json",
+        "app",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:actions:new-version",
+      "description": "Create a new editable draft version from a published workflow action",
+      "flags": [
+        "json",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:actions:publish",
+      "description": "Validate and publish a workflow action draft with a change log",
+      "flags": [
+        "json",
+        "directory",
+        "version",
+        "notes",
+        "force"
+      ]
+    },
+    {
+      "id": "app:actions:pull",
+      "description": "Pull workflow actions while preserving compatible TypeScript and reporting conflicts",
+      "flags": [
+        "json",
+        "app",
+        "directory",
+        "force"
+      ]
+    },
+    {
+      "id": "app:actions:push",
+      "description": "Validate all action files and independently push each changed workflow action",
+      "flags": [
+        "json",
+        "directory",
+        "dry-run",
+        "force"
+      ]
+    },
+    {
+      "id": "app:actions:test",
+      "description": "Execute a local workflow action configuration through the portal test runner",
+      "flags": [
+        "json",
+        "directory",
+        "version",
+        "input",
+        "input-file",
+        "location"
+      ]
+    },
+    {
+      "id": "app:actions:validate",
+      "description": "Validate action JSON and compile referenced JavaScript or TypeScript without calling an API",
+      "flags": [
+        "json",
+        "directory",
+        "publishable",
+        "action",
+        "version"
+      ]
+    },
+    {
+      "id": "app:billing:diff",
+      "description": "Compare local billing JSON with the last pull and current portal state",
+      "flags": [
+        "json",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:billing",
+      "description": "Show subscription plans and usage meters registered for an app",
+      "flags": [
+        "json",
+        "app",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:billing:pull",
+      "description": "Pull subscription plans and usage meters into local billing JSON files",
+      "flags": [
+        "json",
+        "app",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:billing:push",
+      "description": "Validate and independently push changed subscription plans and usage meters",
+      "flags": [
+        "json",
+        "directory",
+        "dry-run",
+        "force"
+      ]
+    },
+    {
+      "id": "app:billing:validate",
+      "description": "Validate local subscription and usage billing JSON without calling an API",
+      "flags": [
+        "json",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:keys:create",
+      "description": "Create a client key + secret pair for the selected app",
+      "flags": [
+        "json",
+        "app",
+        "reveal"
+      ]
+    },
+    {
+      "id": "app:keys:default",
+      "description": "Mark a client key as the default one",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:keys:delete",
+      "description": "Delete a client key from the selected app",
+      "flags": [
+        "json",
+        "app",
+        "force"
+      ]
+    },
+    {
+      "id": "app:keys",
+      "description": "Show the client keys of the selected app",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:media:delete",
+      "description": "Delete uploaded media (logo or screenshots) from the app",
+      "flags": [
+        "json",
+        "app",
+        "force"
+      ]
+    },
+    {
+      "id": "app:media:upload",
+      "description": "Upload the app logo or screenshots and attach them to the app",
+      "flags": [
+        "json",
+        "app",
+        "logo",
+        "profile"
+      ]
+    },
+    {
+      "id": "app:pricing:add",
+      "description": "Add a pricing plan to the selected app",
+      "flags": [
+        "json",
+        "app",
+        "name",
+        "free",
+        "amount",
+        "location-amount",
+        "feature",
+        "interval"
+      ]
+    },
+    {
+      "id": "app:pricing",
+      "description": "Show the pricing configuration and plans of the selected app",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:pricing:remove",
+      "description": "Remove a pricing plan from the selected app",
+      "flags": [
+        "json",
+        "app",
+        "force"
+      ]
+    },
+    {
+      "id": "app:pricing:setup",
+      "description": "Configure the pricing model of the selected app",
+      "flags": [
+        "json",
+        "app",
+        "model",
+        "external-billing-url",
+        "trial-days",
+        "force"
+      ]
+    },
+    {
+      "id": "app:redirect:add",
+      "description": "Add OAuth redirect URIs to the selected app",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:redirect:default",
+      "description": "Mark a redirect URI as the default one",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:redirect",
+      "description": "Show the OAuth redirect URIs of the selected app",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:redirect:remove",
+      "description": "Remove OAuth redirect URIs from the selected app",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:triggers:create",
+      "description": "Add a new workflow trigger draft as its own JSON file; run triggers push to create it remotely",
+      "flags": [
+        "json",
+        "key",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:triggers:delete",
+      "description": "Remove a local workflow trigger file; run triggers push to delete the remote trigger",
+      "flags": [
+        "json",
+        "directory",
+        "force"
+      ]
+    },
+    {
+      "id": "app:triggers:diff",
+      "description": "Compare local workflow triggers with the last pull and current portal state",
+      "flags": [
+        "json",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:triggers",
+      "description": "List workflow triggers registered for an app",
+      "flags": [
+        "json",
+        "app",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:triggers:new-version",
+      "description": "Create a new editable draft version from a published workflow trigger",
+      "flags": [
+        "json",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:triggers:publish",
+      "description": "Validate and publish a workflow trigger draft with a change log",
+      "flags": [
+        "json",
+        "directory",
+        "version",
+        "notes",
+        "force"
+      ]
+    },
+    {
+      "id": "app:triggers:pull",
+      "description": "Pull every workflow trigger into local JSON files",
+      "flags": [
+        "json",
+        "app",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:triggers:push",
+      "description": "Validate all trigger files and independently push each changed workflow trigger",
+      "flags": [
+        "json",
+        "directory",
+        "dry-run",
+        "force"
+      ]
+    },
+    {
+      "id": "app:triggers:validate",
+      "description": "Validate local workflow trigger JSON without calling an API",
+      "flags": [
+        "json",
+        "directory",
+        "publishable",
+        "trigger",
+        "version"
+      ]
+    },
+    {
+      "id": "app:scopes:add",
+      "description": "Add OAuth scopes to the selected app",
+      "flags": [
+        "json",
+        "app",
+        "redirect",
+        "force"
+      ]
+    },
+    {
+      "id": "app:scopes",
+      "description": "Show the OAuth scopes of the selected app",
+      "flags": [
+        "json",
+        "app",
+        "available"
+      ]
+    },
+    {
+      "id": "app:scopes:remove",
+      "description": "Remove OAuth scopes from the selected app",
+      "flags": [
+        "json",
+        "app",
+        "force"
+      ]
+    },
+    {
+      "id": "app:webhook:events",
+      "description": "List webhook events available to the selected app (based on its scopes)",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:webhook",
+      "description": "Show the webhook configuration of the selected app",
+      "flags": [
+        "json",
+        "app"
+      ]
+    },
+    {
+      "id": "app:webhook:subscribe",
+      "description": "Subscribe a local app workspace to webhook events and synchronize it",
+      "flags": [
+        "json",
+        "app",
+        "directory",
+        "url"
+      ]
+    },
+    {
+      "id": "app:webhook:unsubscribe",
+      "description": "Unsubscribe a local app workspace from webhook events and synchronize it",
+      "flags": [
+        "json",
+        "app",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:webhook:url",
+      "description": "Set the webhook URL in a local app workspace and synchronize it",
+      "flags": [
+        "json",
+        "app",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:billing:meter:create",
+      "description": "Add a usage meter to local JSON; run billing push to create it remotely",
+      "flags": [
+        "json",
+        "directory",
+        "product-type",
+        "product-id",
+        "product-name",
+        "direction",
+        "usage-unit",
+        "price-type",
+        "price",
+        "min-price",
+        "max-price",
+        "pricing-page-url",
+        "execution-limit"
+      ]
+    },
+    {
+      "id": "app:billing:meter:delete",
+      "description": "Remove a meter from local JSON; run billing push to delete it remotely",
+      "flags": [
+        "json",
+        "directory",
+        "force"
+      ]
+    },
+    {
+      "id": "app:billing:meter",
+      "description": "List usage meters in the local app workspace",
+      "flags": [
+        "json",
+        "directory"
+      ]
+    },
+    {
+      "id": "app:billing:plan:create",
+      "description": "Add a subscription plan to local JSON; run billing push to create it remotely",
+      "flags": [
+        "json",
+        "directory",
+        "amount",
+        "location-amount",
+        "interval",
+        "feature",
+        "free",
+        "free-for-agency",
+        "free-for-location"
+      ]
+    },
+    {
+      "id": "app:billing:plan:delete",
+      "description": "Remove a plan from local JSON; run billing push to delete it remotely",
+      "flags": [
+        "json",
+        "directory",
+        "force"
+      ]
+    },
+    {
+      "id": "app:billing:plan",
+      "description": "List subscription plans in the local app workspace",
+      "flags": [
+        "json",
+        "directory"
+      ]
+    }
+  ]
+}

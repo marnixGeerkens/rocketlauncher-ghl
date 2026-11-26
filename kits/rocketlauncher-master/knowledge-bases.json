@@ -1,0 +1,58 @@
+{
+  "type": "knowledge-bases",
+  "count": 2,
+  "items": [
+    {
+      "id": "Ps9usgdZHiUtcpe4y0ey",
+      "name": "Legal Assistant 1782213620982",
+      "faqs": [
+        {
+          "question": "How do I apply for a work permit in the U.S./UK/EU?",
+          "answer": "Work permits vary by location. I can guide you through the application process if you provide me with your details."
+        },
+        {
+          "question": "What is a prenuptial agreement, and should I get one?",
+          "answer": "A prenuptial agreement protects assets and sets expectations for your marriage. I can schedule a meeting with a family law attorney to discuss it."
+        },
+        {
+          "question": "How do I get a visa for my spouse or children?",
+          "answer": "You can apply for a family visa to bring relatives to your country. I can assist with the application process if you’d like."
+        },
+        {
+          "question": "How do I file for divorce?",
+          "answer": "Divorce procedures depend on your state or country. I can connect you with a family law expert to discuss your specific situation."
+        },
+        {
+          "question": "How do I challenge an unfair dismissal?",
+          "answer": "If you’ve been unfairly dismissed, you may be able to challenge the decision. I can help schedule a consultation with an employment law expert."
+        },
+        {
+          "question": "How can I apply for permanent residency?",
+          "answer": "The process for permanent residency depends on your current status and where you're applying. I can guide you through the process if you provide some details."
+        },
+        {
+          "question": "What are my rights if I’ve been wrongfully terminated?",
+          "answer": "Wrongful termination involves dismissal in violation of your rights. If you'd like, I can connect you with an employment lawyer to review your case."
+        },
+        {
+          "question": "Can I change my visa status while in the country?",
+          "answer": "Changing your visa status while in the country depends on the laws and your current situation. I can check the details for you."
+        },
+        {
+          "question": "How long does it take to process a visa application?",
+          "answer": "Visa processing times vary based on the type of visa and country. I can assist with tracking the status of your application if you provide your reference number."
+        },
+        {
+          "question": "What documents do I need to bring for a divorce filing?",
+          "answer": "You'll need financial records, proof of marriage, and any prior legal documents. I can connect you with an expert to help you prepare."
+        }
+      ]
+    },
+    {
+      "id": "xEepWrazQILNVjxwhyFA",
+      "name": "Existing knowledge base",
+      "isDefault": true,
+      "faqs": []
+    }
+  ]
+}

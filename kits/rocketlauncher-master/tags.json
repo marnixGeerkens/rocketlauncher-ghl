@@ -1,0 +1,474 @@
+{
+  "type": "tags",
+  "count": 117,
+  "items": [
+    {
+      "id": "kWO4yhlPspiLmnOLLIXS",
+      "name": "advertising"
+    },
+    {
+      "id": "kjlBMy3RXSXJNDR1Xjik",
+      "name": "agency-ghl-user"
+    },
+    {
+      "id": "xZjOiw2xM6qniQE5BBhK",
+      "name": "agency-lead"
+    },
+    {
+      "id": "mUGvlev0w1cu5RyUOkQ4",
+      "name": "agency-no-crm"
+    },
+    {
+      "id": "i8VQDX7iBDbiBepncROM",
+      "name": "agency-other-crm"
+    },
+    {
+      "id": "bmivUueEEiVucRmUYzyf",
+      "name": "agency-queued"
+    },
+    {
+      "id": "O6kR79Tz0p5SyzSQEKq9",
+      "name": "ai-emailed"
+    },
+    {
+      "id": "AiOm0II4B7noYoTp9eL0",
+      "name": "ai-probe-done"
+    },
+    {
+      "id": "pNZQYWqw709rnVUMFANp",
+      "name": "antwerp"
+    },
+    {
+      "id": "Aw2TpYyjN1Ogmutbat63",
+      "name": "appt-booked"
+    },
+    {
+      "id": "4VLk7OnBX3UEI3imInCn",
+      "name": "attended"
+    },
+    {
+      "id": "yufEk2eryjqnIN7fQ18g",
+      "name": "audit-emailed"
+    },
+    {
+      "id": "Ga9J8xllasuh1LQ7iLa7",
+      "name": "audit-sms-sent"
+    },
+    {
+      "id": "E7AWNtsgrSbmovMhTktt",
+      "name": "audit-website"
+    },
+    {
+      "id": "kYZDrvvojFyRjYPDVzx5",
+      "name": "barber"
+    },
+    {
+      "id": "MfaYYpF7d8kcFp9b0LeX",
+      "name": "bear"
+    },
+    {
+      "id": "hl42mGiaq1nvZdxwe0tJ",
+      "name": "beauty salon"
+    },
+    {
+      "id": "B9ak8u648UL9qwUx0ff3",
+      "name": "booked"
+    },
+    {
+      "id": "Bw633tbSgZ55VBmqXPGa",
+      "name": "brussels"
+    },
+    {
+      "id": "pBDDMorD64JpgNsh4AtY",
+      "name": "buyer"
+    },
+    {
+      "id": "p0O6AjuAMtY6k4oJLEds",
+      "name": "channel-a"
+    },
+    {
+      "id": "hjaYEbOCchbMTtKiTwUf",
+      "name": "churn-risk"
+    },
+    {
+      "id": "Iaqfy46b8NNoI3UV7hIw",
+      "name": "cli-test"
+    },
+    {
+      "id": "rxNkUhq9rt73oKAhNrVE",
+      "name": "cli-verified"
+    },
+    {
+      "id": "pkCj4RnOyfqxysrF1CCP",
+      "name": "cliente-novo"
+    },
+    {
+      "id": "A8DzppEZRosNk8vHAFV9",
+      "name": "cliente-nuevo"
+    },
+    {
+      "id": "zGMaed3WEkzfx95FBgBw",
+      "name": "coffee-shops"
+    },
+    {
+      "id": "oT9GlsIPGnaap8GfZL0j",
+      "name": "cold-dead"
+    },
+    {
+      "id": "aOqkixkEhFY3PGDI8g1f",
+      "name": "cold-outreach"
+    },
+    {
+      "id": "RYwUBaILcos5cmjmvsac",
+      "name": "complete"
+    },
+    {
+      "id": "ZGHVSRtRDnZrbt6IYD0N",
+      "name": "consult"
+    },
+    {
+      "id": "hXlHVezijlzDPSUqCjjb",
+      "name": "crm-upsell-emailed"
+    },
+    {
+      "id": "z7yHVt20VtTG6AJfdjXl",
+      "name": "customer"
+    },
+    {
+      "id": "8BNye52D4B90nMbK66TI",
+      "name": "data-incomplete"
+    },
+    {
+      "id": "fROkzabh8z34VqYToc1R",
+      "name": "demo"
+    },
+    {
+      "id": "fgw8wY3S0dHqzX4AJVKp",
+      "name": "demo-es"
+    },
+    {
+      "id": "ezkFkcDbLzEKxgM2deBa",
+      "name": "demo-film"
+    },
+    {
+      "id": "OMvGTkSMTX7NIfwmZrwe",
+      "name": "demo-pt"
+    },
+    {
+      "id": "Tn7icrsXGHxcf6bhMe8w",
+      "name": "dentists"
+    },
+    {
+      "id": "NwBvMnY8W0KwfmMJVvUk",
+      "name": "doctors"
+    },
+    {
+      "id": "SMaOuoK3pxeme78RCpMk",
+      "name": "dormant"
+    },
+    {
+      "id": "I7lUqxodcdJOVoukNbnD",
+      "name": "email-engaged"
+    },
+    {
+      "id": "KTjGKpOPGN8kTSB0ve4x",
+      "name": "engaged"
+    },
+    {
+      "id": "0U01GDnnJ6q8o6kXedKY",
+      "name": "enriched"
+    },
+    {
+      "id": "gX8QXHGwJKvXm64UAouO",
+      "name": "estimate"
+    },
+    {
+      "id": "3lNmAt0z0H9SernhRwdp",
+      "name": "event-lead"
+    },
+    {
+      "id": "KDQdBG9rPLxW9FSnTWmp",
+      "name": "flower-shops"
+    },
+    {
+      "id": "9pt942zTADxTMvriv59H",
+      "name": "google maps lead"
+    },
+    {
+      "id": "EjXr73nAkW4TvRbh4q0b",
+      "name": "google-maps"
+    },
+    {
+      "id": "0hTMGODmsjaHDxwyKtaU",
+      "name": "google-maps-lead"
+    },
+    {
+      "id": "fYoBIpLFqzZFoFEbQMra",
+      "name": "hairdresser"
+    },
+    {
+      "id": "FYfL6nlhsYiKBg1GUKCK",
+      "name": "handmatig-opvolgen"
+    },
+    {
+      "id": "wy53rJEQg8HI86OLhoP0",
+      "name": "happy"
+    },
+    {
+      "id": "TRtPhWrENGIjCGOSVXox",
+      "name": "hot-lead"
+    },
+    {
+      "id": "FlA2U66ujHoqnaELdqi3",
+      "name": "in-progress"
+    },
+    {
+      "id": "k5wbhB1FzbkOPRDAcc3I",
+      "name": "intent-booking"
+    },
+    {
+      "id": "WdBlz6R3PuqTMiYUkTWg",
+      "name": "intent-complaint"
+    },
+    {
+      "id": "kgstJjdk37OH38zEFZVa",
+      "name": "intent-question"
+    },
+    {
+      "id": "20nNfW511KE6GjaG9ZVv",
+      "name": "intent-referral"
+    },
+    {
+      "id": "Y6rzlbKLiwAZVthKX4Xt",
+      "name": "intent-unsubscribe"
+    },
+    {
+      "id": "uhLOAlthlBN5NBdS9QOy",
+      "name": "job-booked"
+    },
+    {
+      "id": "0jvJ5mF6RmKbYL4QWZM6",
+      "name": "lead"
+    },
+    {
+      "id": "oC087tgF2ZTjUhF7sisJ",
+      "name": "lead-hot"
+    },
+    {
+      "id": "7ECvlej8t3LmCNdoywO5",
+      "name": "lead-miner"
+    },
+    {
+      "id": "d34JeVkn1DndajN7oFfG",
+      "name": "leadminer-sync"
+    },
+    {
+      "id": "xTTyrvN2qks4PGZPY8Dl",
+      "name": "london"
+    },
+    {
+      "id": "kVuCeVOiyzTNxCQ4jOfq",
+      "name": "longterm"
+    },
+    {
+      "id": "LXYxbhZEUsXejlLgqmvo",
+      "name": "low-rating"
+    },
+    {
+      "id": "vNpkmqlsk9QrJILIbro2",
+      "name": "manchester"
+    },
+    {
+      "id": "0WjGCaqH1rSZwMlaxYkT",
+      "name": "media-sales"
+    },
+    {
+      "id": "JcNzyZe8D91YhEJGqKvo",
+      "name": "missing-phone"
+    },
+    {
+      "id": "C1RWl14qA2iHkOjFbdAD",
+      "name": "n3-demo-outside-area"
+    },
+    {
+      "id": "PAm2mAtjVsqL6tgIgtHB",
+      "name": "n3-demo-review"
+    },
+    {
+      "id": "8o5tXs985Us2zrRqXC1t",
+      "name": "nail-hair-beauty-salons"
+    },
+    {
+      "id": "o88CYwHdHfDbJ84a42OZ",
+      "name": "new"
+    },
+    {
+      "id": "xMQCMeg7YoZSVjXRa7bZ",
+      "name": "new-client"
+    },
+    {
+      "id": "G1gz4PTwe9Xc84lmH98D",
+      "name": "new-lead"
+    },
+    {
+      "id": "YuLU9JkYG9WYO6pGWsp4",
+      "name": "new-opportunity"
+    },
+    {
+      "id": "H2GsvAnEn4k1w6eVZYwV",
+      "name": "new-website-emailed"
+    },
+    {
+      "id": "9UtyhbYIJunrqGhZe5dz",
+      "name": "new-york"
+    },
+    {
+      "id": "BgZnAee8cFFKziCL3tkG",
+      "name": "niet-interesse"
+    },
+    {
+      "id": "YPlw0VhpnBSwQeVJxNOy",
+      "name": "no-show"
+    },
+    {
+      "id": "SCO5Pkdr2COaTPmEIVPv",
+      "name": "no-website"
+    },
+    {
+      "id": "dhHFNJu1tsWBXLLJ0v0L",
+      "name": "nurture"
+    },
+    {
+      "id": "6aVHXpFrSl2jqkGSXxwj",
+      "name": "nurture-start"
+    },
+    {
+      "id": "vJ2IdVfZwFmwYDfQa7VX",
+      "name": "past-client"
+    },
+    {
+      "id": "BdRvQ7YwwQ6T8OxXNeMG",
+      "name": "pizzeria"
+    },
+    {
+      "id": "cspvcHGua3KXDGusaUrf",
+      "name": "pr-communications"
+    },
+    {
+      "id": "gPYlzW1I6LntpaX96UvF",
+      "name": "priority"
+    },
+    {
+      "id": "wa5sM6h9HFxy6Ol3k5ru",
+      "name": "re-engaged"
+    },
+    {
+      "id": "uwhiHOAToqEW04K72jME",
+      "name": "reactivation-sent"
+    },
+    {
+      "id": "r76hJwWY2ttwWcCg0zeZ",
+      "name": "rebooked"
+    },
+    {
+      "id": "TkLIfu3wGfr80QBxfE2T",
+      "name": "rebooking"
+    },
+    {
+      "id": "PIRtDOUty8bdL555Qiuv",
+      "name": "rebuild-emailed"
+    },
+    {
+      "id": "K1WfwB6gNTsfTvzj699W",
+      "name": "replied"
+    },
+    {
+      "id": "9KDwpSPdIsyDjwfJgVNr",
+      "name": "reply-test"
+    },
+    {
+      "id": "mw6hDySdYRLjDlnUsC92",
+      "name": "restaurants"
+    },
+    {
+      "id": "73TzeF02jkLZwA3T7k6a",
+      "name": "retained"
+    },
+    {
+      "id": "hyYePG9A04rrvTNsqFZW",
+      "name": "rlu-leadminer"
+    },
+    {
+      "id": "qQqN6c1P9C6109vZk7NE",
+      "name": "rlu-roofing-enquiry"
+    },
+    {
+      "id": "2xwF1ma8oqXjRqqdDNw7",
+      "name": "scheduled"
+    },
+    {
+      "id": "4SLnl6CzGQ5feD20Xlve",
+      "name": "seasonal"
+    },
+    {
+      "id": "KGXjvvvEWTVmzOHrD1vR",
+      "name": "seller"
+    },
+    {
+      "id": "DmMQoDTlRYQ3Njo2h7XI",
+      "name": "source-paid-ads"
+    },
+    {
+      "id": "ByS0uFUrzbpmH9aYGNEE",
+      "name": "start-here-a2p"
+    },
+    {
+      "id": "NitDDB58nZBX6OtJxj47",
+      "name": "suppress-review-request"
+    },
+    {
+      "id": "p0KVR2BnmidgLtM5BB4B",
+      "name": "tattoo shop lead"
+    },
+    {
+      "id": "EE41EUM2TiBNDhUqmPIo",
+      "name": "test-merge"
+    },
+    {
+      "id": "yvBBzeacp3cklMeObfm0",
+      "name": "treatment"
+    },
+    {
+      "id": "IFiLPhCR6ly3x74pvnUb",
+      "name": "treatment-plan"
+    },
+    {
+      "id": "zDr7SwxpA41G5lpxe7K8",
+      "name": "under-contract"
+    },
+    {
+      "id": "N85x0pj7miEAlSp9J1xl",
+      "name": "video-production"
+    },
+    {
+      "id": "MycdeYHnHXH0Dm4TpVXJ",
+      "name": "vip-fast-track"
+    },
+    {
+      "id": "yCgMGqOD8dARmuSXbO8q",
+      "name": "warm"
+    },
+    {
+      "id": "AiYu6AP677CLrXTSIIzx",
+      "name": "web-chat"
+    },
+    {
+      "id": "jAMp79S016kQs2N387tJ",
+      "name": "web-development"
+    },
+    {
+      "id": "s0NWw4lA1ArbqFd5HVcZ",
+      "name": "web-portal"
+    }
+  ]
+}

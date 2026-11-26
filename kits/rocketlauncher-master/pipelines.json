@@ -1,0 +1,794 @@
+{
+  "type": "pipelines",
+  "count": 13,
+  "items": [
+    {
+      "id": "OqBtTFs3I5UtfBjSiQlY",
+      "name": "Sales Pipeline",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "29285c66-e63b-47ae-82ec-418e53983c8a",
+          "name": "01 - New Lead",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 14
+        },
+        {
+          "id": "6794b9e4-5826-4de3-9873-8401a1ee53d7",
+          "name": "02 - Attempted Contact",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 29
+        },
+        {
+          "id": "9e74666c-b05f-45dc-a2c7-88fe978b49f6",
+          "name": "03 - Contacted",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 43
+        },
+        {
+          "id": "bd57c20c-1771-42ea-8d82-fbae0d523b6a",
+          "name": "04 - Qualified",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 57
+        },
+        {
+          "id": "b7fb1e1d-fd35-47d1-b605-5e7f09f99e1b",
+          "name": "05 - Proposal Sent",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 71
+        },
+        {
+          "id": "7e3f2d42-2fbe-4a23-a399-71a3146dfe03",
+          "name": "06 - Negotiation",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 86
+        },
+        {
+          "id": "7ab88063-a532-4677-864f-3ad8aa92abaf",
+          "name": "07 - Won",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 6,
+          "stageWinProbability": 100
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "ZyUV31M"
+    },
+    {
+      "id": "RU54bfQA0Iajjd0vziwp",
+      "name": "New Inbound Leads",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "b8628afa-9b7d-4425-b89e-9b689f85528a",
+          "name": "01 - New Inbound",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 17
+        },
+        {
+          "id": "eb86c3a2-47f5-457c-995a-537f98547a13",
+          "name": "02 - Attempted - No Answer",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 33
+        },
+        {
+          "id": "25eb219e-45cb-48d0-8d84-e2c90e9babf5",
+          "name": "03 - Connected",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 50
+        },
+        {
+          "id": "e2addfb0-7dd3-4352-8dc7-a4b9d6bd1f8b",
+          "name": "04 - Booking Sent",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 67
+        },
+        {
+          "id": "c9f0a4a4-688a-4f96-9a30-5e9b7207b6ad",
+          "name": "05 - Appointment Booked",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 83
+        },
+        {
+          "id": "2d608232-5998-452c-80dc-625245aaa91e",
+          "name": "06 - Converted",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 100
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "ZyuaoooV"
+    },
+    {
+      "id": "D1keo8lxteyewemR2N6L",
+      "name": "Database Reactivation",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "7e10d451-64e4-433b-8917-4bd7a36d764a",
+          "name": "01 - In Database - Cold",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 17
+        },
+        {
+          "id": "bd690e34-48f8-4886-bf17-cb383671ea95",
+          "name": "02 - Campaign Sent",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 33
+        },
+        {
+          "id": "2c9238b2-c9e2-4a94-a1e4-729645559f44",
+          "name": "03 - Responded",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 50
+        },
+        {
+          "id": "8f492043-2fab-42a8-adf6-420dc64bfda2",
+          "name": "04 - Offer Extended",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 67
+        },
+        {
+          "id": "66118e55-06fd-40b0-92c8-95d71e61d879",
+          "name": "05 - Re-Engaged",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 83
+        },
+        {
+          "id": "7b3fe415-383f-41c7-b62a-8ab38aacedc6",
+          "name": "06 - Unsubscribed / DNC",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 100
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "ZywXysxh"
+    },
+    {
+      "id": "6dtmb6S2rYg5zmWe1nei",
+      "name": "Appointment Pipeline",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "3dc7328a-8df1-4221-aabe-e386e51224e6",
+          "name": "01 - Booking Requested",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 14
+        },
+        {
+          "id": "488b01a4-d2fe-4477-a169-254a15b81f80",
+          "name": "02 - Scheduled",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 29
+        },
+        {
+          "id": "101e494e-6616-48a8-ad51-febd0776603a",
+          "name": "03 - Confirmed",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 43
+        },
+        {
+          "id": "14c5529c-507b-4043-9147-096f5e5d36ca",
+          "name": "04 - No Show",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 57
+        },
+        {
+          "id": "28dbea00-1e63-4ee4-ada0-43ccfc0afb9d",
+          "name": "05 - Rescheduled",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 71
+        },
+        {
+          "id": "ee726acd-1483-4934-a5b0-1c03a3908ed1",
+          "name": "06 - Attended",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 86
+        },
+        {
+          "id": "ab906cda-8357-44c2-af1d-e1b03e31a550",
+          "name": "07 - Follow-Up Sent",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 6,
+          "stageWinProbability": 100
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "a015L9S"
+    },
+    {
+      "id": "GsVSmXxGl4VHWxdwFB0D",
+      "name": "Home Services - Job Pipeline",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "71fe5986-d4c2-4267-b5ca-3dfec826a193",
+          "name": "01 - New Lead",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 13
+        },
+        {
+          "id": "26872f83-b254-43f7-b6f3-484ff0045cc5",
+          "name": "02 - Contacted",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 25
+        },
+        {
+          "id": "5fb6dcd8-aa49-4d8f-b39d-27804a4f135d",
+          "name": "03 - Estimate Scheduled",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 38
+        },
+        {
+          "id": "952e5424-750f-45f9-8f88-08fc99ad85cb",
+          "name": "04 - Estimate Delivered",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 50
+        },
+        {
+          "id": "050ef3d7-6c1f-46b7-aca8-83937bbd69e9",
+          "name": "05 - Job Booked",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 63
+        },
+        {
+          "id": "d4387fba-899b-4d60-9b57-92519ba4c0a8",
+          "name": "06 - In Progress",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 75
+        },
+        {
+          "id": "36701b38-1868-45e6-ba66-8c14c2777134",
+          "name": "07 - Job Complete",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 6,
+          "stageWinProbability": 88
+        },
+        {
+          "id": "47f2c4cc-dd08-42cd-84d4-a752461c4483",
+          "name": "08 - Review Requested",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 7,
+          "stageWinProbability": 100
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "a1UAD3R"
+    },
+    {
+      "id": "sLvAlauOG93Vvr1VmdJk",
+      "name": "Med Spa - Client Pipeline",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "7e4fb95d-6e04-47c5-b532-b6cd80abac26",
+          "name": "01 - New Inquiry",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 14
+        },
+        {
+          "id": "2d55ae51-0625-4420-948d-eca9acdb473f",
+          "name": "02 - Consultation Booked",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 29
+        },
+        {
+          "id": "d05f3dbd-7e23-42ed-be4e-18cb806835b6",
+          "name": "03 - Consultation Completed",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 43
+        },
+        {
+          "id": "8a4f263f-f3bb-489e-af11-3b77ae6d379f",
+          "name": "04 - Treatment Plan Sent",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 57
+        },
+        {
+          "id": "fe3e26f1-559f-45eb-91d7-41c3264de422",
+          "name": "05 - Treatment Scheduled",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 71
+        },
+        {
+          "id": "ab005836-cff8-406b-8665-61725110f771",
+          "name": "06 - Active Client",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 86
+        },
+        {
+          "id": "ecda70fc-783f-4e95-b749-f4a3e814cfb9",
+          "name": "07 - Rebooking Due",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 6,
+          "stageWinProbability": 100
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "a1VJUFTG"
+    },
+    {
+      "id": "Gkzxv6CCxsTATRT8gmaG",
+      "name": "Dental - Patient Pipeline",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "22f43745-0a34-4fca-9a39-c2b8078f70fa",
+          "name": "01 - New Inquiry",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 14
+        },
+        {
+          "id": "21497cf3-922a-407a-9382-d5fba8b360be",
+          "name": "02 - Consultation Booked",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 29
+        },
+        {
+          "id": "935cfd89-907f-438b-a4c7-49531d0f45d2",
+          "name": "03 - Consultation Completed",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 43
+        },
+        {
+          "id": "3c659f68-6be8-4af1-9a28-bb1088441ad0",
+          "name": "04 - Treatment Plan Presented",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 57
+        },
+        {
+          "id": "7a5080f3-090a-4822-b6fb-57b06a151623",
+          "name": "05 - Treatment Scheduled",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 71
+        },
+        {
+          "id": "a12e161b-0cf0-4f76-991d-e44b5a0daa7b",
+          "name": "06 - Active Patient",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 86
+        },
+        {
+          "id": "f5f5f868-fca8-4d52-a7f2-670fa7b991cf",
+          "name": "07 - Recall Due",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 6,
+          "stageWinProbability": 100
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "a1n18FYV"
+    },
+    {
+      "id": "2spPv9tVtprjpgg2yXRj",
+      "name": "Salon & Barber - Booking Pipeline",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "45a2c16f-09d6-474a-ac7d-baa7512a007b",
+          "name": "01 - New Inquiry",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 17
+        },
+        {
+          "id": "5c0d96db-41ac-4209-bdf4-a150f9e932d6",
+          "name": "02 - Appointment Booked",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 33
+        },
+        {
+          "id": "44ee3406-b4d1-45c6-9f33-2e56f1dc1ac8",
+          "name": "03 - Confirmed",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 50
+        },
+        {
+          "id": "b611fd8d-6285-43ad-9a29-a8135386988d",
+          "name": "04 - Serviced",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 67
+        },
+        {
+          "id": "73e72a0a-b6ef-4c56-ac90-62e50986bf2d",
+          "name": "05 - Rebooked",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 83
+        },
+        {
+          "id": "728dde1b-a851-4cc8-9ea0-5328688e82cc",
+          "name": "06 - Loyalty / VIP",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 100
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "a1oTk5zl"
+    },
+    {
+      "id": "0QlSsUQrQo3BysE6VPT7",
+      "name": "Law Firm - Client Intake",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "8cabf1af-58bc-4488-a676-7350987ddc72",
+          "name": "01 - New Inquiry",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 14
+        },
+        {
+          "id": "f5c47197-9ea7-447a-9ccd-8a3f41efc38b",
+          "name": "02 - Conflict Check",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 29
+        },
+        {
+          "id": "95b10d8b-df34-4028-a94d-6b7b7ef1598b",
+          "name": "03 - Consultation Scheduled",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 43
+        },
+        {
+          "id": "8fb8d2b1-0622-45df-b3e3-9b0e7c34f08b",
+          "name": "04 - Consultation Completed",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 57
+        },
+        {
+          "id": "3f249375-c1bd-45c5-b9a5-a2aad1f19a73",
+          "name": "05 - Retainer Sent",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 71
+        },
+        {
+          "id": "1886a1eb-40ee-4fe6-b537-e2616dcdfe44",
+          "name": "06 - Retained - Active Matter",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 86
+        },
+        {
+          "id": "3bb4fbaa-a6c8-4e46-b8aa-4e3898200504",
+          "name": "07 - Matter Closed",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 6,
+          "stageWinProbability": 100
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "a2tCEXM"
+    },
+    {
+      "id": "KLPbWU6EBtZSqHq2gyMd",
+      "name": "Real Estate - Buyer & Seller",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "70587009-5f09-47e7-864e-668830e6fef5",
+          "name": "01 - New Lead",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 14
+        },
+        {
+          "id": "9bb106e5-9efa-4587-a297-6a2627a61515",
+          "name": "02 - Contacted",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 29
+        },
+        {
+          "id": "8ffc7242-9871-458e-884b-12b172a632c4",
+          "name": "03 - Pre-Qualified / Valuation",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 43
+        },
+        {
+          "id": "bdb1db84-6be6-4646-9421-41010b4f2d01",
+          "name": "04 - Showing / Listing Appt",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 57
+        },
+        {
+          "id": "a9e05b93-3804-4064-874d-0e036a721dfd",
+          "name": "05 - Active Search / Listed",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 71
+        },
+        {
+          "id": "167a13ab-06f9-4c17-8d88-ea544533f858",
+          "name": "06 - Offer / Under Contract",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 86
+        },
+        {
+          "id": "593c0bf9-ad83-4330-8df4-14407a867797",
+          "name": "07 - Closed",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 6,
+          "stageWinProbability": 100
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "a3AVcnf"
+    },
+    {
+      "id": "XuI3eFTrjGwyEsnCtoHk",
+      "name": "Website Leads",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": true,
+      "stages": [
+        {
+          "id": "8a760d35-8d43-4e84-a1a2-da1cd12905ce",
+          "name": "New Lead",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 5
+        },
+        {
+          "id": "5c5a19fe-849e-4066-b7e1-8a86f41d5573",
+          "name": "Outreach Sent",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 15
+        },
+        {
+          "id": "5ab7ae13-f63c-49bd-88fe-ef684c67c560",
+          "name": "Engaged",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 35
+        },
+        {
+          "id": "933d7f34-1059-47d8-bbff-24ff00bfe8a3",
+          "name": "Call Booked",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 55
+        },
+        {
+          "id": "8a752708-d3ce-4503-9b83-a89023d4a2ab",
+          "name": "Proposal Sent",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 4,
+          "stageWinProbability": 75
+        },
+        {
+          "id": "2fd66df9-5cc1-452a-bd97-6e6ef7959314",
+          "name": "Won",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 5,
+          "stageWinProbability": 100
+        },
+        {
+          "id": "7077d474-00ab-40c2-a47f-2638ac326047",
+          "name": "Lost",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 6,
+          "stageWinProbability": 0
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "a3ERRWB"
+    },
+    {
+      "id": "xLeRtkDH9IRYGidkA2mD",
+      "name": "Lead Miner",
+      "showInFunnel": false,
+      "showInPieChart": false,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "1f2c2a77-087e-4207-a4ef-59d7c77827d0",
+          "name": "New lead",
+          "showInFunnel": true,
+          "showInPieChart": false,
+          "position": 0,
+          "stageWinProbability": 50
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "position": "a3zAvydV"
+    },
+    {
+      "id": "tF8gla8d0nt0RO1734PP",
+      "name": "Funil Bela Vida",
+      "showInFunnel": true,
+      "showInPieChart": true,
+      "useOpportunityProbability": false,
+      "stages": [
+        {
+          "id": "2d26de5d-229b-45fe-b979-41fe7a185d6e",
+          "name": "Novo contato",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 0,
+          "stageWinProbability": 20,
+          "color": "#64748B"
+        },
+        {
+          "id": "4e0ba24d-b7c4-48c0-aea5-a63c92f6175c",
+          "name": "Agendado",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 1,
+          "stageWinProbability": 40,
+          "color": "#64748B"
+        },
+        {
+          "id": "1bc4175d-08bc-4c4b-a25c-535fcca620bb",
+          "name": "Atendido",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 2,
+          "stageWinProbability": 60,
+          "color": "#64748B"
+        },
+        {
+          "id": "427ba377-c256-4fd1-be41-21ef320cdfd1",
+          "name": "Cliente fiel",
+          "showInFunnel": true,
+          "showInPieChart": true,
+          "position": 3,
+          "stageWinProbability": 80,
+          "color": "#64748B"
+        }
+      ],
+      "locationId": "@@LOCATION_ID@@",
+      "colorRenderMode": "none",
+      "position": "a5MEbMv"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "type": "custom-values",
+  "count": 56,
+  "items": [
+    {
+      "id": "LaBk7DKknWSiWuZx1WFD",
+      "name": "business_name",
+      "fieldKey": "{{ custom_values.business_name }}",
+      "value": "RocketLauncher",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "G1CAaL3C755xdkri2UoM",
+      "name": "offer_link",
+      "fieldKey": "{{ custom_values.offer_link }}",
+      "value": "https://REPLACE-ME/offer",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "qGYMFJ5c3cT4w40K9jY4",
+      "name": "booking_link",
+      "fieldKey": "{{ custom_values.booking_link }}",
+      "value": "https://REPLACE-ME/book",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "eXDb5TZmamKBxl1LoBRp",
+      "name": "review_link",
+      "fieldKey": "{{ custom_values.review_link }}",
+      "value": "https://REPLACE-ME/review",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "2wRTYxPKWmKzH4FpiOTL",
+      "name": "update_payment_link",
+      "fieldKey": "{{ custom_values.update_payment_link }}",
+      "value": "https://REPLACE-ME/billing",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "jWIvUHY1vyyiM4VZWIlg",
+      "name": "referral_link",
+      "fieldKey": "{{ custom_values.referral_link }}",
+      "value": "https://REPLACE-ME/refer",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "iRO4GXkJXHS9CTXUr5JA",
+      "name": "portal_link",
+      "fieldKey": "{{ custom_values.portal_link }}",
+      "value": "https://REPLACE-ME/portal",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "XFiSNFAABFLlFlXaz8uU",
+      "name": "intake_form_link",
+      "fieldKey": "{{ custom_values.intake_form_link }}",
+      "value": "https://REPLACE-ME/intake",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "r9dbKx214cmbqHEPXMwg",
+      "name": "enrich_endpoint",
+      "fieldKey": "{{ custom_values.enrich_endpoint }}",
+      "value": "https://REPLACE-ME-your-webhook",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "17kS9pWuokwFj5jnh9Ze",
+      "name": "pm_webhook",
+      "fieldKey": "{{ custom_values.pm_webhook }}",
+      "value": "<SET_ME:pm_webhook>",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "KkOIa5KuKxXVeJX0lTGj",
+      "name": "ops_webhook",
+      "fieldKey": "{{ custom_values.ops_webhook }}",
+      "value": "<SET_ME:ops_webhook>",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "sWJFrcIEWhAyZPRPcsJ3",
+      "name": "fulfillment_webhook",
+      "fieldKey": "{{ custom_values.fulfillment_webhook }}",
+      "value": "<SET_ME:fulfillment_webhook>",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "HXQhzQHZUAdPlYKZJAPF",
+      "name": "accounting_webhook",
+      "fieldKey": "{{ custom_values.accounting_webhook }}",
+      "value": "<SET_ME:accounting_webhook>",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "sZvKfU0J6scuU91IBOOl",
+      "name": "tagline",
+      "fieldKey": "{{ custom_values.tagline }}",
+      "value": "AI · CRM · WEBSITES",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "AwF7nPCYtJoJwLR6w3On",
+      "name": "logo_url",
+      "fieldKey": "{{ custom_values.logo_url }}",
+      "value": "https://REPLACE-ME/logo.png",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "CmgH1PUnvio4sE1uIsxL",
+      "name": "primary_hex",
+      "fieldKey": "{{ custom_values.primary_hex }}",
+      "value": "#CC785C",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "2OleJm3szWHhs38US7bV",
+      "name": "secondary_hex",
+      "fieldKey": "{{ custom_values.secondary_hex }}",
+      "value": "#0B0F1A",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "x7BRpULw6aKdCz4NKgHd",
+      "name": "industry",
+      "fieldKey": "{{ custom_values.industry }}",
+      "value": "[Your industry]",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "c5gI1IA6FwrudceG4bsj",
+      "name": "rep_phone",
+      "fieldKey": "{{ custom_values.rep_phone }}",
+      "value": "+15550100100",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "epDxDXKYGwlghpwqZ2nZ",
+      "name": "rep_email",
+      "fieldKey": "{{ custom_values.rep_email }}",
+      "value": "you@example.com",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "aFZDs9QsqYGEzyRoplsk",
+      "name": "owner_phone",
+      "fieldKey": "{{ custom_values.owner_phone }}",
+      "value": "+15550100100",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "cJcEu5xPdakvp01wpXb6",
+      "name": "business_phone",
+      "fieldKey": "{{ custom_values.business_phone }}",
+      "value": "+15550100100",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "Gv2QLT4m25DIaJUdWyAy",
+      "name": "business_email",
+      "fieldKey": "{{ custom_values.business_email }}",
+      "value": "you@example.com",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "oFaL3nIRCcrHNyRt9JaU",
+      "name": "address",
+      "fieldKey": "{{ custom_values.address }}",
+      "value": "[Street, City, State ZIP]",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "s8z5jWKjOlE6VAU2JBb2",
+      "name": "hours",
+      "fieldKey": "{{ custom_values.hours }}",
+      "value": "Mon-Fri 9-5",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "738wscKBJbKtehid9qGc",
+      "name": "website_url",
+      "fieldKey": "{{ custom_values.website_url }}",
+      "value": "https://REPLACE-ME.com",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "72cDvargfOnae7hx8TGw",
+      "name": "facebook_url",
+      "fieldKey": "{{ custom_values.facebook_url }}",
+      "value": "https://facebook.com/REPLACE-ME",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "KhmJ3CPfmhjPi9fL6Hq4",
+      "name": "instagram_url",
+      "fieldKey": "{{ custom_values.instagram_url }}",
+      "value": "https://instagram.com/REPLACE-ME",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "eXenRT6FXSTQRkDviskX",
+      "name": "proposal_link",
+      "fieldKey": "{{ custom_values.proposal_link }}",
+      "value": "https://REPLACE-ME/proposal",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "oZJNWQYun95W9pxyDkcQ",
+      "name": "lead_magnet_link",
+      "fieldKey": "{{ custom_values.lead_magnet_link }}",
+      "value": "https://REPLACE-ME/guide",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "AZVunetITrOO9pwtjqsk",
+      "name": "roi_case_link",
+      "fieldKey": "{{ custom_values.roi_case_link }}",
+      "value": "https://REPLACE-ME/results",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "DU88UaV5n3tBFiG4pmd1",
+      "name": "offer_primary",
+      "fieldKey": "{{ custom_values.offer_primary }}",
+      "value": "[Your primary offer]",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "tZYchTRoy28ebruPUHyR",
+      "name": "offer_reactivation",
+      "fieldKey": "{{ custom_values.offer_reactivation }}",
+      "value": "[Reactivation offer]",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "PUFstFHQNSbYm76sjbiS",
+      "name": "offer_referral_reward",
+      "fieldKey": "{{ custom_values.offer_referral_reward }}",
+      "value": "[Referral reward]",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "5phpJT64IEvvFgyR1WQp",
+      "name": "offer_birthday",
+      "fieldKey": "{{ custom_values.offer_birthday }}",
+      "value": "[Birthday offer]",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "WH4QOQrTomFZNjEwyG8E",
+      "name": "offer_seasonal",
+      "fieldKey": "{{ custom_values.offer_seasonal }}",
+      "value": "[Seasonal offer]",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "vTWYCPagtxLtpPnTd0LA",
+      "name": "offer_client_winback",
+      "fieldKey": "{{ custom_values.offer_client_winback }}",
+      "value": "[Win-back offer]",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "wxuScQQiW9JR2PXmyv0Y",
+      "name": "ai_agent_name",
+      "fieldKey": "{{ custom_values.ai_agent_name }}",
+      "value": "Robin",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "7003WKU22kcM1hLhW6x8",
+      "name": "ai_voice_language",
+      "fieldKey": "{{ custom_values.ai_voice_language }}",
+      "value": "en-US",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "JER7WJs8z7EMlN6u5N4G",
+      "name": "ai_brand_voice",
+      "fieldKey": "{{ custom_values.ai_brand_voice }}",
+      "value": "Warm, concise, no jargon",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "sIo0fvQMJ3hZtvPDg6BX",
+      "name": "ai_qualification_criteria",
+      "fieldKey": "{{ custom_values.ai_qualification_criteria }}",
+      "value": "[Define hot vs warm vs cold]",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "d1YDUG1r5f5oEvcsJOj4",
+      "name": "ai_services_summary",
+      "fieldKey": "{{ custom_values.ai_services_summary }}",
+      "value": "[List your core services]",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "DamNrxF0lhXQNfgpMdkA",
+      "name": "ai_transfer_number",
+      "fieldKey": "{{ custom_values.ai_transfer_number }}",
+      "value": "+15550100100",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "RLi5lpGkouRYMLJYKKpO",
+      "name": "ai_offlimits_topics",
+      "fieldKey": "{{ custom_values.ai_offlimits_topics }}",
+      "value": "competitor pricing, legal/medical advice",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "xS5Q5dMbQGrqtZsQ2nGh",
+      "name": "sender_from_name",
+      "fieldKey": "{{ custom_values.sender_from_name }}",
+      "value": "RocketLauncher",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "akgqcXDKxQl5jfRnTpkJ",
+      "name": "sender_signature",
+      "fieldKey": "{{ custom_values.sender_signature }}",
+      "value": "<SET_ME:sender_name>",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "u57H0u7VWrCiXbPqscB0",
+      "name": "a2p_guide_link",
+      "fieldKey": "{{ custom_values.a2p_guide_link }}",
+      "value": "https://REPLACE-ME/a2p-guide",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "gjsKBBOSVcTyj0iFiSjy",
+      "name": "rl_partner_link",
+      "fieldKey": "{{ custom_values.rl_partner_link }}",
+      "value": "https://REPLACE-ME/partner",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "quxOFaVbgJb4prf9EsWV",
+      "name": "rl_university_url",
+      "fieldKey": "{{ custom_values.rl_university_url }}",
+      "value": "https://www.skool.com/rocketlauncher-university",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "dXNKCPfHB5ULcMswXMpS",
+      "name": "rl_support_url",
+      "fieldKey": "{{ custom_values.rl_support_url }}",
+      "value": "https://REPLACE-ME/support",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "8jWNDWQe3k0Cdl9d9G2Z",
+      "name": "rl_tutorial_index",
+      "fieldKey": "{{ custom_values.rl_tutorial_index }}",
+      "value": "https://REPLACE-ME/tutorials",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "5OktIJG6ZHVHN14caKTY",
+      "name": "leadgen_niche",
+      "fieldKey": "{{ custom_values.leadgen_niche }}",
+      "value": "dentists",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "1rkCdhm5KTLvKw135tai",
+      "name": "leadgen_city",
+      "fieldKey": "{{ custom_values.leadgen_city }}",
+      "value": "Brussels (Belgium)",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "nc9R95QJcRINB6vdXbhL",
+      "name": "leadgen_daily_limit",
+      "fieldKey": "{{ custom_values.leadgen_daily_limit }}",
+      "value": "25",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "MT0vV6eghongFBoO0MHm",
+      "name": "leadgen_include_no_website",
+      "fieldKey": "{{ custom_values.leadgen_include_no_website }}",
+      "value": "yes",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    },
+    {
+      "id": "8zsFzvljTbI7EixDuZgN",
+      "name": "Lead Miner Embed Key",
+      "fieldKey": "{{ custom_values.lead_miner_embed_key }}",
+      "value": "<SET_ME:Lead Miner Embed Key>",
+      "locationId": "@@LOCATION_ID@@",
+      "documentType": "field"
+    }
+  ]
+}

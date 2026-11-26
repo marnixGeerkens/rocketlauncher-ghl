@@ -1,0 +1,2380 @@
+{
+  "schemaVersion": 1,
+  "verifiedDate": "2026-11-26",
+  "primaryApiVersion": "2023-02-21",
+  "officialDocs": {
+    "repo": "https://github.com/GoHighLevel/highlevel-api-docs.git",
+    "branch": "main",
+    "commit": "0af86a4cbd48c66a4071c7e509d1079f9f10ed17",
+    "tag": "0af86a4",
+    "expectedEndpointReferences": 925,
+    "expectedUniqueEndpoints": 925
+  },
+  "liveDocsSupplemental": {
+    "expectedEndpointReferences": 262,
+    "endpoints": [
+      {
+        "method": "DELETE",
+        "path": "/affiliate-manager/{locationId}/affiliate/{affiliateId}/payout-method/{payoutMethodId}",
+        "app": "affiliate-manager",
+        "operationId": "deletePayoutMethod",
+        "source": "live-docs:v3/affiliate-manager/delete-payout-method",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/affiliate-manager/{locationId}/affiliates/{affiliateId}/customer/{customerId}",
+        "app": "affiliate-manager",
+        "operationId": "deleteCustomer",
+        "source": "live-docs:v3/affiliate-manager/delete-customer",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/affiliate-manager/{locationId}/commission/{commissionId}",
+        "app": "affiliate-manager",
+        "operationId": "deleteCommission",
+        "source": "live-docs:v3/affiliate-manager/delete-commission",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/affiliate-manager/{locationId}/media/{mediaId}",
+        "app": "affiliate-manager",
+        "operationId": "deleteAffiliateMedia",
+        "source": "live-docs:v3/affiliate-manager/delete-affiliate-media",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/brand-boards/locations/{locationId}/design-kits/{designKitId}",
+        "app": "brand-boards",
+        "operationId": "deleteDesignKit",
+        "source": "live-docs:v3/brand-boards/delete-design-kit",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/conversation-ai/agents/{agentId}/working-hours",
+        "app": "conversation-ai",
+        "operationId": "deleteAgentWorkingHours",
+        "source": "live-docs:v3/conversation-ai/delete-agent-working-hours",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/countdown-timer/timers/{timerId}",
+        "app": "countdown-timer",
+        "operationId": "deleteCountdownTimer",
+        "source": "live-docs:v3/countdown-timer/delete-countdown-timer",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/courses/enrollments",
+        "app": "courses",
+        "operationId": "revokeEnrollment",
+        "source": "live-docs:v3/courses/delete-enrollment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/courses/offers/{offerId}",
+        "app": "courses",
+        "operationId": "deleteOffer",
+        "source": "live-docs:v3/courses/delete-offer",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/courses/products/{productId}",
+        "app": "courses",
+        "operationId": "deleteCourse",
+        "source": "live-docs:v3/courses/delete-course",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/courses/products/{productId}/assignments/{assignmentId}",
+        "app": "courses",
+        "operationId": "deleteAssignment",
+        "source": "live-docs:v3/courses/delete-assignment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/courses/products/{productId}/categories/{categoryId}",
+        "app": "courses",
+        "operationId": "deleteCategory",
+        "source": "live-docs:v3/courses/delete-category",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/courses/products/{productId}/lessons/{lessonId}",
+        "app": "courses",
+        "operationId": "deleteLesson",
+        "source": "live-docs:v3/courses/delete-lesson",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/courses/products/{productId}/quizzes/{quizId}",
+        "app": "courses",
+        "operationId": "deleteQuiz",
+        "source": "live-docs:v3/courses/delete-quiz",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/emails/public/v2/locations/{locationId}/campaigns/{campaignId}",
+        "app": "emails",
+        "operationId": "delete-email-campaign-v2",
+        "source": "live-docs:ghl/emails/delete-campaign-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/emails/public/v2/locations/{locationId}/templates/{templateId}",
+        "app": "emails",
+        "operationId": "delete-email-template-v2",
+        "source": "live-docs:ghl/emails/delete-email-template-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/knowledge-bases/files/{fileId}",
+        "app": "knowledge-base",
+        "operationId": "deleteAFileFromKnowledgeBase",
+        "source": "live-docs:v3/knowledge-base/delete-file",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/notes/{id}",
+        "app": "objects",
+        "operationId": "deleteNote",
+        "source": "live-docs:v3/objects/delete-note",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/opportunities/lost-reason/{lostReasonId}",
+        "app": "opportunities",
+        "operationId": "deleteLostReason",
+        "source": "live-docs:v3/opportunities/delete-lost-reason",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/opportunities/pipelines/{pipelineId}",
+        "app": "opportunities",
+        "operationId": "deletePipeline",
+        "source": "live-docs:v3/opportunities/delete-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/opportunities/smart-filters/{id}",
+        "app": "opportunities",
+        "operationId": "deleteASmartFilter",
+        "source": "live-docs:v3/opportunities/delete-smart-filter",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/projects/folders/{folderId}",
+        "app": "projects",
+        "operationId": "deleteFolder",
+        "source": "live-docs:v3/projects/delete-projects-folder",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/projects/folders/{folderId}/users/{userId}",
+        "app": "projects",
+        "operationId": "revokeFolderMember",
+        "source": "live-docs:v3/projects/delete-projects-folder-user",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/projects/lists/{listId}",
+        "app": "projects",
+        "operationId": "deleteList",
+        "source": "live-docs:v3/projects/delete-projects-list",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/projects/lists/{listId}/tasks/{taskId}",
+        "app": "projects",
+        "operationId": "removeATaskFromAdditionalList",
+        "source": "live-docs:v3/projects/remove-projects-list-task",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/projects/lists/{listId}/users/{userId}",
+        "app": "projects",
+        "operationId": "revokeListMember",
+        "source": "live-docs:v3/projects/delete-projects-list-user",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/projects/recurring-tasks/{id}",
+        "app": "projects",
+        "operationId": "deleteRecurringTask",
+        "source": "live-docs:v3/projects/delete-projects-recurring-task",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/projects/spaces/{spaceId}",
+        "app": "projects",
+        "operationId": "deleteSpace",
+        "source": "live-docs:v3/projects/delete-projects-space",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/projects/spaces/{spaceId}/users/{userId}",
+        "app": "projects",
+        "operationId": "revokeSpaceMember",
+        "source": "live-docs:v3/projects/delete-projects-space-user",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/projects/tasks/{taskId}",
+        "app": "projects",
+        "operationId": "deleteATaskOrSubtask",
+        "source": "live-docs:v3/projects/delete-projects-task",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/projects/tasks/{taskId}/comments/{commentId}",
+        "app": "projects",
+        "operationId": "deleteAComment",
+        "source": "live-docs:v3/projects/delete-projects-task-comment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/social-media-posting/{locationId}/watermarks/{templateId}",
+        "app": "social-planner",
+        "operationId": "deleteAWatermarkTemplateById",
+        "source": "live-docs:v3/social-planner/delete-watermark",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/workflows/{workflowId}",
+        "app": "workflows",
+        "operationId": "deleteWorkflow",
+        "source": "live-docs:v3/workflows/delete-workflow",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ad-publishing/google/ads/{adId}/publishing-progress",
+        "app": "ad-publishing",
+        "operationId": "getAdPublishingProgress",
+        "source": "live-docs:v3/ad-publishing/google-get-publishing-progress",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/affiliate-manager/{locationId}/affiliate/{affiliateId}/payout-method",
+        "app": "affiliate-manager",
+        "operationId": "listPayoutMethods",
+        "source": "live-docs:v3/affiliate-manager/list-payout-methods",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/affiliate-manager/{locationId}/affiliates/{affiliateId}/customers",
+        "app": "affiliate-manager",
+        "operationId": "listCustomers",
+        "source": "live-docs:v3/affiliate-manager/list-customers",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/affiliate-manager/{locationId}/affiliates/{affiliateId}/lead/validate",
+        "app": "affiliate-manager",
+        "operationId": "validateCustomerLead",
+        "source": "live-docs:v3/affiliate-manager/validate-customer-lead",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/affiliate-manager/{locationId}/campaigns",
+        "app": "affiliate-manager",
+        "operationId": "listCampaigns",
+        "source": "live-docs:v3/affiliate-manager/list-campaigns",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/affiliate-manager/{locationId}/campaigns/{campaignId}",
+        "app": "affiliate-manager",
+        "operationId": "getCampaign",
+        "source": "live-docs:v3/affiliate-manager/get-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/affiliate-manager/{locationId}/country-bank-mapping",
+        "app": "affiliate-manager",
+        "operationId": "listCountryBankMappings",
+        "source": "live-docs:v3/affiliate-manager/list-country-bank-mappings",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/affiliate-manager/{locationId}/media",
+        "app": "affiliate-manager",
+        "operationId": "listAffiliateMedia",
+        "source": "live-docs:v3/affiliate-manager/list-affiliate-media",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/affiliate-manager/affiliate-campaign/{locationId}/referral-id/validate",
+        "app": "affiliate-manager",
+        "operationId": "validateReferralId",
+        "source": "live-docs:v3/affiliate-manager/validate-referral-id",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/agent-studio/managed-agents",
+        "app": "agent-studio",
+        "operationId": "listPublishedManagedAgents",
+        "source": "live-docs:v3/agent-studio/list-managed-agents",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/agent-studio/managed-agents/{managedAgentId}",
+        "app": "agent-studio",
+        "operationId": "getAPublishedManagedAgent",
+        "source": "live-docs:v3/agent-studio/get-managed-agent",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/agent-studio/managed-agents/builds/{buildId}",
+        "app": "agent-studio",
+        "operationId": "getAManagedAgentBuild",
+        "source": "live-docs:v3/agent-studio/get-managed-agent-build",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/catalog/templates",
+        "app": "clientportal-ai",
+        "operationId": "listTheAppTemplatesAProjectCanBeCreatedFrom",
+        "source": "live-docs:v3/clientportal-ai/list-templates",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/cli/projects/{projectId}/context",
+        "app": "clientportal-ai",
+        "operationId": "readAnAppsStackAndOpenItsSandboxForEditing",
+        "source": "live-docs:v3/clientportal-ai/cli-get-project-context",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects",
+        "app": "clientportal-ai",
+        "operationId": "listProjectsInTheCallersLocation",
+        "source": "live-docs:v3/clientportal-ai/list-projects",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects/{projectId}",
+        "app": "clientportal-ai",
+        "operationId": "getAProjectById",
+        "source": "live-docs:v3/clientportal-ai/get-project",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects/{projectId}/app-config",
+        "app": "clientportal-ai",
+        "operationId": "getWhichRevisionOfAnAppIsNewestAppliedAndPublished",
+        "source": "live-docs:v3/clientportal-ai/get-app-customization",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects/{projectId}/app-config/apk-builds/{apkBuildId}",
+        "app": "clientportal-ai",
+        "operationId": "getAnApkBuildsStatusAndDownloadLink",
+        "source": "live-docs:v3/clientportal-ai/get-mobile-apk-build",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects/{projectId}/app-config/revisions",
+        "app": "clientportal-ai",
+        "operationId": "listAPhoneAppsSavedRevisions",
+        "source": "live-docs:v3/clientportal-ai/list-mobile-customization-revisions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects/{projectId}/changes/schema",
+        "app": "clientportal-ai",
+        "operationId": "jsonSchemaAndAnExampleForEachChangeKind",
+        "source": "live-docs:v3/clientportal-ai/get-project-change-schema",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects/{projectId}/custom-domains",
+        "app": "clientportal-ai",
+        "operationId": "listTheCustomDomainsAttachedToAProject",
+        "source": "live-docs:v3/clientportal-ai/list-project-custom-domains",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects/{projectId}/infra/publish-jobs/{publishJobId}",
+        "app": "clientportal-ai",
+        "operationId": "readAPublishJobsProgress",
+        "source": "live-docs:v3/clientportal-ai/get-project-publish-job",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects/{projectId}/publishability",
+        "app": "clientportal-ai",
+        "operationId": "checkWhetherAnAppCanBePublishedNowAndWhichBuildWouldGoLive",
+        "source": "live-docs:v3/clientportal-ai/get-project-publishability",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects/{projectId}/runs",
+        "app": "clientportal-ai",
+        "operationId": "listAnAppsRunsNewestFirst",
+        "source": "live-docs:v3/clientportal-ai/list-agent-runs-for-project",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ai-builder-api/projects/{projectId}/runs/{runId}",
+        "app": "clientportal-ai",
+        "operationId": "getTheCurrentStateOfARunPollfriendly",
+        "source": "live-docs:v3/clientportal-ai/get-agent-run",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/blogs/posts/post/{postId}",
+        "app": "blogs",
+        "operationId": "getBlogPostById",
+        "source": "live-docs:v3/blogs/get-blog-post-by-id",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/brand-boards/locations/{locationId}/design-kits",
+        "app": "brand-boards",
+        "operationId": "listDesignKits",
+        "source": "live-docs:v3/brand-boards/list-design-kits",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/brand-boards/locations/{locationId}/design-kits/{designKitId}",
+        "app": "brand-boards",
+        "operationId": "getDesignKit",
+        "source": "live-docs:v3/brand-boards/get-design-kit",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/contacts/lookup",
+        "app": "contacts",
+        "operationId": "lookupContactByEmailOrPhone",
+        "source": "live-docs:v3/contacts/lookup-contact",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/conversation-ai/agents/{agentId}/actions",
+        "app": "conversation-ai",
+        "operationId": "listActionsForAnAgent",
+        "source": "live-docs:v3/conversation-ai/get-agent-actions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/conversation-ai/agents/{agentId}/working-hours",
+        "app": "conversation-ai",
+        "operationId": "getAgentWorkingHours",
+        "source": "live-docs:v3/conversation-ai/get-agent-working-hours",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/countdown-timer/templates",
+        "app": "countdown-timer",
+        "operationId": "listTimerTemplates",
+        "source": "live-docs:v3/countdown-timer/list-countdown-timer-templates",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/countdown-timer/timers",
+        "app": "countdown-timer",
+        "operationId": "listCountdownTimers",
+        "source": "live-docs:v3/countdown-timer/list-countdown-timers",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/countdown-timer/timers/{timerId}",
+        "app": "countdown-timer",
+        "operationId": "getCountdownTimer",
+        "source": "live-docs:v3/countdown-timer/get-countdown-timer",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/offers",
+        "app": "courses",
+        "operationId": "listOffers",
+        "source": "live-docs:v3/courses/list-offers",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/offers/{offerId}",
+        "app": "courses",
+        "operationId": "getOffer",
+        "source": "live-docs:v3/courses/get-offer",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products",
+        "app": "courses",
+        "operationId": "listCourses",
+        "source": "live-docs:v3/courses/list-courses",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}",
+        "app": "courses",
+        "operationId": "getCourse",
+        "source": "live-docs:v3/courses/get-course",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/assessments",
+        "app": "courses",
+        "operationId": "listAssessments",
+        "source": "live-docs:v3/courses/list-assessments",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/assessments/{assessmentId}",
+        "app": "courses",
+        "operationId": "getAssessment",
+        "source": "live-docs:v3/courses/get-assessment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/categories",
+        "app": "courses",
+        "operationId": "listCategories",
+        "source": "live-docs:v3/courses/list-categories",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/categories/{categoryId}",
+        "app": "courses",
+        "operationId": "getCategory",
+        "source": "live-docs:v3/courses/get-category",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/categories/progress",
+        "app": "courses",
+        "operationId": "listCategoryProgress",
+        "source": "live-docs:v3/courses/list-category-progress",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/completions",
+        "app": "courses",
+        "operationId": "listCompletions",
+        "source": "live-docs:v3/courses/list-completions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/enrollments",
+        "app": "courses",
+        "operationId": "listProductEnrollments",
+        "source": "live-docs:v3/courses/list-enrollments",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/lessons",
+        "app": "courses",
+        "operationId": "listLessons",
+        "source": "live-docs:v3/courses/list-lessons",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/lessons/{lessonId}",
+        "app": "courses",
+        "operationId": "getLesson",
+        "source": "live-docs:v3/courses/get-lesson",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/lessons/{lessonId}/assignment",
+        "app": "courses",
+        "operationId": "getLessonAssignment",
+        "source": "live-docs:v3/courses/get-lesson-assignment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/lessons/{lessonId}/quiz",
+        "app": "courses",
+        "operationId": "getLessonQuiz",
+        "source": "live-docs:v3/courses/get-lesson-quiz",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/products/{productId}/quizzes/{quizId}/questions",
+        "app": "courses",
+        "operationId": "listQuizQuestions",
+        "source": "live-docs:v3/courses/get-quiz-questions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/courses/progress",
+        "app": "courses",
+        "operationId": "listProductProgress",
+        "source": "live-docs:v3/courses/list-bulk-progress",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/emails/locations/{locationId}/campaigns/audience-options",
+        "app": "emails",
+        "operationId": "listAudienceOptions",
+        "source": "live-docs:v3/emails/list-audience-options",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/emails/locations/{locationId}/campaigns/sending-domains",
+        "app": "emails",
+        "operationId": "listSendingDomains",
+        "source": "live-docs:v3/emails/list-sending-domains",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/emails/public/v2/locations/{locationId}/campaigns/bulk-actions",
+        "app": "emails",
+        "operationId": "list-bulk-action-campaigns-v2",
+        "source": "live-docs:ghl/emails/list-bulk-action-campaigns-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/emails/public/v2/locations/{locationId}/campaigns/emails",
+        "app": "emails",
+        "operationId": "list-email-campaigns-v2",
+        "source": "live-docs:ghl/emails/list-email-campaigns-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/emails/public/v2/locations/{locationId}/campaigns/stats/{source}/{sourceId}",
+        "app": "emails",
+        "operationId": "get-campaign-stats-v2",
+        "source": "live-docs:ghl/emails/get-campaign-stats-under-campaigns-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/emails/public/v2/locations/{locationId}/campaigns/workflows",
+        "app": "emails",
+        "operationId": "list-workflow-campaigns-v2",
+        "source": "live-docs:ghl/emails/list-workflow-campaigns-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/emails/public/v2/locations/{locationId}/templates",
+        "app": "emails",
+        "operationId": "list-email-templates-v2",
+        "source": "live-docs:ghl/emails/list-email-templates-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/files/d/{slug}",
+        "app": "files",
+        "operationId": "getFile",
+        "source": "live-docs:v3/files/get-file-by-slug",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/knowledge-bases/files",
+        "app": "knowledge-base",
+        "operationId": "getAllFilesByKnowledgeBase",
+        "source": "live-docs:v3/knowledge-base/get-files-by-knowledge-base-public",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/knowledge-bases/files/{fileId}",
+        "app": "knowledge-base",
+        "operationId": "getFileById",
+        "source": "live-docs:v3/knowledge-base/get-file-by-id",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/locations/{locationId}/features",
+        "app": "locations",
+        "operationId": "getSubaccountFeatures",
+        "source": "live-docs:v3/locations/get-location-permissions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/notes/{id}",
+        "app": "objects",
+        "operationId": "getNote",
+        "source": "live-docs:v3/objects/get-note",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/opportunities/lost-reason/{lostReasonId}",
+        "app": "opportunities",
+        "operationId": "getLostReasonById",
+        "source": "live-docs:v3/opportunities/get-lost-reason-by-id",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/opportunities/pipelines/{pipelineId}",
+        "app": "opportunities",
+        "operationId": "getPipeline",
+        "source": "live-docs:v3/opportunities/get-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/opportunities/smart-filters",
+        "app": "opportunities",
+        "operationId": "getAllSmartFiltersForAPipeline",
+        "source": "live-docs:v3/opportunities/get-smart-filters",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/opportunities/smart-filters/{id}",
+        "app": "opportunities",
+        "operationId": "getASmartFilterById",
+        "source": "live-docs:v3/opportunities/get-smart-filter",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/folders/{folderId}",
+        "app": "projects",
+        "operationId": "getFolder",
+        "source": "live-docs:v3/projects/get-projects-folder",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/folders/{folderId}/lists",
+        "app": "projects",
+        "operationId": "getListsInFolder",
+        "source": "live-docs:v3/projects/get-projects-folder-lists",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/folders/{folderId}/users",
+        "app": "projects",
+        "operationId": "getUsersWithFolderAccess",
+        "source": "live-docs:v3/projects/get-projects-folder-users",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/lists/{listId}",
+        "app": "projects",
+        "operationId": "getList",
+        "source": "live-docs:v3/projects/get-projects-list",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/lists/{listId}/statuses",
+        "app": "projects",
+        "operationId": "getListStatuses",
+        "source": "live-docs:v3/projects/get-projects-list-statuses",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/lists/{listId}/tasks",
+        "app": "projects",
+        "operationId": "getTasks",
+        "source": "live-docs:v3/projects/list-projects-list-tasks",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/lists/{listId}/users",
+        "app": "projects",
+        "operationId": "getUsersWithListAccess",
+        "source": "live-docs:v3/projects/get-projects-list-users",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/recurring-tasks/{id}",
+        "app": "projects",
+        "operationId": "getRecurringTaskById",
+        "source": "live-docs:v3/projects/get-projects-recurring-task",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/spaces",
+        "app": "projects",
+        "operationId": "getAllSpaces",
+        "source": "live-docs:v3/projects/get-projects-spaces",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/spaces/{spaceId}",
+        "app": "projects",
+        "operationId": "getSpace",
+        "source": "live-docs:v3/projects/get-projects-space",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/spaces/{spaceId}/folders",
+        "app": "projects",
+        "operationId": "getFolders",
+        "source": "live-docs:v3/projects/get-projects-space-folders",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/spaces/{spaceId}/lists",
+        "app": "projects",
+        "operationId": "getListsInSpace",
+        "source": "live-docs:v3/projects/get-projects-space-lists",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/spaces/{spaceId}/statuses",
+        "app": "projects",
+        "operationId": "getSpaceStatuses",
+        "source": "live-docs:v3/projects/get-projects-space-statuses",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/spaces/{spaceId}/users",
+        "app": "projects",
+        "operationId": "getUsersWithSpaceAccess",
+        "source": "live-docs:v3/projects/get-projects-space-users",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/tasks/{taskId}",
+        "app": "projects",
+        "operationId": "getATaskById",
+        "source": "live-docs:v3/projects/get-projects-task",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/tasks/{taskId}/comments",
+        "app": "projects",
+        "operationId": "getTaskComments",
+        "source": "live-docs:v3/projects/list-projects-task-comments",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/projects/tasks/{taskId}/lists",
+        "app": "projects",
+        "operationId": "getListsForATask",
+        "source": "live-docs:v3/projects/get-projects-task-lists",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/saas/companies/{companyId}/locations/{locationId}/wallet-balance",
+        "app": "saas-api",
+        "operationId": "getLocationWalletBalance",
+        "source": "live-docs:v3/saas-api/get-location-wallet-balance",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/social-media-posting/{locationId}/community/accounts/{accountId}/users",
+        "app": "social-planner",
+        "operationId": "getCommunityMembers",
+        "source": "live-docs:v3/social-planner/get-community-users",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/social-media-posting/{locationId}/community/groups/{groupId}/users/{contactId}/validate",
+        "app": "social-planner",
+        "operationId": "validateCommunityMember",
+        "source": "live-docs:v3/social-planner/validate-community-user-membership",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/social-media-posting/{locationId}/watermarks",
+        "app": "social-planner",
+        "operationId": "listWatermarkTemplates",
+        "source": "live-docs:v3/social-planner/get-all-watermarks",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/social-media-posting/{locationId}/watermarks/{templateId}",
+        "app": "social-planner",
+        "operationId": "getAWatermarkTemplateById",
+        "source": "live-docs:v3/social-planner/get-watermark",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/wallet/balance",
+        "app": "wallet",
+        "operationId": "getWalletBalance",
+        "source": "live-docs:v3/wallet/get-wallet-balance",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/wallet/billing-summary",
+        "app": "wallet",
+        "operationId": "getBillingSummary",
+        "source": "live-docs:v3/wallet/get-billing-summary",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/wallet/transactions/{transactionId}",
+        "app": "wallet",
+        "operationId": "getWalletTransaction",
+        "source": "live-docs:v3/wallet/get-wallet-transaction",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/wallet/usage-records",
+        "app": "wallet",
+        "operationId": "getUsageRecords",
+        "source": "live-docs:v3/wallet/get-usage-records",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/wallet/usage-records/by-location",
+        "app": "wallet",
+        "operationId": "listUsageRecordsPerSubaccount",
+        "source": "live-docs:v3/wallet/list-company-location-usage-records",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/wallet/usage-records/top-products",
+        "app": "wallet",
+        "operationId": "getTopUsageProducts",
+        "source": "live-docs:v3/wallet/get-top-usage-products",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/wallet/usage-summary",
+        "app": "wallet",
+        "operationId": "getCompanyUsageSummary",
+        "source": "live-docs:v3/wallet/get-company-usage-summary",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/workflows/{workflowId}/definition",
+        "app": "workflows",
+        "operationId": "getWorkflowDefinition",
+        "source": "live-docs:v3/workflows/get-workflow-definition",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/workflows/{workflowId}/logs",
+        "app": "workflows",
+        "operationId": "getWorkflowLogs",
+        "source": "live-docs:v3/workflows/get-workflow-logs",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/workflows/{workflowId}/logs/aggregate",
+        "app": "workflows",
+        "operationId": "getWorkflowLogStatistics",
+        "source": "live-docs:v3/workflows/get-workflow-log-statistics",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/workflows/step-types",
+        "app": "workflows",
+        "operationId": "getStepTypes",
+        "source": "live-docs:v3/workflows/get-workflow-step-types",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/affiliate-manager/{locationId}/affiliate/{affiliateId}/payout-method/{payoutMethodId}/primary",
+        "app": "affiliate-manager",
+        "operationId": "markPayoutMethodAsPrimary",
+        "source": "live-docs:v3/affiliate-manager/mark-payout-method-primary",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/affiliate-manager/{locationId}/affiliates/{affiliateId}/customers/{customerId}/state",
+        "app": "affiliate-manager",
+        "operationId": "updateCustomerState",
+        "source": "live-docs:v3/affiliate-manager/update-customer-state",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/ai-builder-api/projects/{projectId}",
+        "app": "clientportal-ai",
+        "operationId": "renameAnAppArchiveItOrPinItToTheTopOfTheAppList",
+        "source": "live-docs:v3/clientportal-ai/update-project",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/brand-boards/locations/{locationId}/design-kits/{designKitId}",
+        "app": "brand-boards",
+        "operationId": "updateDesignKit",
+        "source": "live-docs:v3/brand-boards/update-design-kit",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/countdown-timer/timers/{timerId}",
+        "app": "countdown-timer",
+        "operationId": "updateCountdownTimer",
+        "source": "live-docs:v3/countdown-timer/update-countdown-timer",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/emails/public/v2/locations/{locationId}/campaigns/{campaignId}",
+        "app": "emails",
+        "operationId": "update-email-campaign-v2",
+        "source": "live-docs:ghl/emails/update-email-campaign-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/emails/public/v2/locations/{locationId}/templates/{templateId}",
+        "app": "emails",
+        "operationId": "update-email-template-v2",
+        "source": "live-docs:ghl/emails/update-email-template-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/locations/{locationId}/features",
+        "app": "locations",
+        "operationId": "partiallyUpdateSubaccountFeatures",
+        "source": "live-docs:v3/locations/patch-location-permissions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/projects/folders/{folderId}",
+        "app": "projects",
+        "operationId": "updateFolder",
+        "source": "live-docs:v3/projects/update-projects-folder",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/projects/lists/{listId}",
+        "app": "projects",
+        "operationId": "updateList",
+        "source": "live-docs:v3/projects/update-projects-list",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/projects/spaces/{spaceId}",
+        "app": "projects",
+        "operationId": "updateSpace",
+        "source": "live-docs:v3/projects/update-projects-space",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/projects/tasks/{taskId}",
+        "app": "projects",
+        "operationId": "updateATaskOrSubtask",
+        "source": "live-docs:v3/projects/update-projects-task",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/projects/tasks/{taskId}/comments/{commentId}",
+        "app": "projects",
+        "operationId": "updateAComment",
+        "source": "live-docs:v3/projects/update-projects-task-comment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/affiliate-manager/{locationId}/affiliate/{affiliateId}/payout-method",
+        "app": "affiliate-manager",
+        "operationId": "createPayoutMethod",
+        "source": "live-docs:v3/affiliate-manager/create-payout-method",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/affiliate-manager/{locationId}/affiliates",
+        "app": "affiliate-manager",
+        "operationId": "createAffiliate",
+        "source": "live-docs:v3/affiliate-manager/create-affiliate",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/affiliate-manager/{locationId}/affiliates/{affiliateId}/lead/create",
+        "app": "affiliate-manager",
+        "operationId": "createCustomerLead",
+        "source": "live-docs:v3/affiliate-manager/create-customer-lead",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/affiliate-manager/{locationId}/affiliates/{affiliateId}/tax-form",
+        "app": "affiliate-manager",
+        "operationId": "uploadAffiliateTaxForm",
+        "source": "live-docs:v3/affiliate-manager/upload-affiliate-tax-form",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/affiliate-manager/{locationId}/commission",
+        "app": "affiliate-manager",
+        "operationId": "createCommission",
+        "source": "live-docs:v3/affiliate-manager/create-commission",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/affiliate-manager/affiliate-campaign/{locationId}/affiliate/{affiliateId}/move-campaign",
+        "app": "affiliate-manager",
+        "operationId": "moveAffiliateToCampaign",
+        "source": "live-docs:v3/affiliate-manager/move-affiliate-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/agent-studio/managed-agents/{managedAgentId}/execute",
+        "app": "agent-studio",
+        "operationId": "executeAPublishedManagedAgent",
+        "source": "live-docs:v3/agent-studio/execute-managed-agent",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/agent-studio/managed-agents/{managedAgentId}/publish",
+        "app": "agent-studio",
+        "operationId": "publishAManagedAgent",
+        "source": "live-docs:v3/agent-studio/publish-managed-agent",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/agent-studio/managed-agents/{managedAgentId}/unpublish",
+        "app": "agent-studio",
+        "operationId": "unpublishAManagedAgent",
+        "source": "live-docs:v3/agent-studio/unpublish-managed-agent",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/agent-studio/managed-agents/builds",
+        "app": "agent-studio",
+        "operationId": "startOrContinueAManagedAgentBuild",
+        "source": "live-docs:v3/agent-studio/start-managed-agent-build",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/cli/projects/{projectId}/sandbox/checkpoint",
+        "app": "clientportal-ai",
+        "operationId": "saveTheAppsSandboxFilesAsThePointItRestartsFrom",
+        "source": "live-docs:v3/clientportal-ai/cli-sandbox-checkpoint",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/cli/projects/{projectId}/sandbox/edit",
+        "app": "clientportal-ai",
+        "operationId": "writePatchOrDeleteOneFileInTheAppsSandbox",
+        "source": "live-docs:v3/clientportal-ai/cli-sandbox-edit",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/cli/projects/{projectId}/sandbox/extension-routes",
+        "app": "clientportal-ai",
+        "operationId": "registerRenameOrRemoveAReactNativeAppsScreens",
+        "source": "live-docs:v3/clientportal-ai/cli-sandbox-register-extension-route",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/cli/projects/{projectId}/sandbox/search",
+        "app": "clientportal-ai",
+        "operationId": "searchTheAppsCodeForLiteralText",
+        "source": "live-docs:v3/clientportal-ai/cli-sandbox-search",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/cli/projects/{projectId}/sandbox/view",
+        "app": "clientportal-ai",
+        "operationId": "readAFileInTheAppsSandboxOrListAFolder",
+        "source": "live-docs:v3/clientportal-ai/cli-sandbox-view",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/projects",
+        "app": "clientportal-ai",
+        "operationId": "createAProject",
+        "source": "live-docs:v3/clientportal-ai/create-project",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/projects/{projectId}/app-config/apk-builds",
+        "app": "clientportal-ai",
+        "operationId": "buildASignedAndroidApkOfAPublishedPhoneAppRevision",
+        "source": "live-docs:v3/clientportal-ai/request-mobile-apk-build",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/projects/{projectId}/app-config/mobile-preview-token",
+        "app": "clientportal-ai",
+        "operationId": "createAPreviewLinkTokenForAPhoneApp",
+        "source": "live-docs:v3/clientportal-ai/create-mobile-experience-preview-token",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/projects/{projectId}/app-config/publish",
+        "app": "clientportal-ai",
+        "operationId": "publishASavedRevisionOfAnAppToItsMembers",
+        "source": "live-docs:v3/clientportal-ai/publish-app-customization",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/projects/{projectId}/app-config/revisions/{revision}/restore",
+        "app": "clientportal-ai",
+        "operationId": "returnAPhoneAppToAnEarlierRevision",
+        "source": "live-docs:v3/clientportal-ai/restore-mobile-customization-revision",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/projects/{projectId}/changes/apply",
+        "app": "clientportal-ai",
+        "operationId": "applyASignedPlanOnce",
+        "source": "live-docs:v3/clientportal-ai/apply-project-change",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/projects/{projectId}/changes/plan",
+        "app": "clientportal-ai",
+        "operationId": "checkAChangeOfOneKindAndSignAPlanForItWithoutWritingAnything",
+        "source": "live-docs:v3/clientportal-ai/plan-project-change",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/projects/{projectId}/infra/promote-to-production",
+        "app": "clientportal-ai",
+        "operationId": "publishAnAppToItsLiveSite",
+        "source": "live-docs:v3/clientportal-ai/promote-project-to-production",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/projects/{projectId}/runs",
+        "app": "clientportal-ai",
+        "operationId": "submitAPromptTheAgentRunsInTheBackground",
+        "source": "live-docs:v3/clientportal-ai/submit-agent-run",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ai-builder-api/projects/{projectId}/runs/{runId}/answers/batch",
+        "app": "clientportal-ai",
+        "operationId": "answerEveryQuestionOfOneFormInASingleWrite",
+        "source": "live-docs:v3/clientportal-ai/answer-agent-run-questions-batch",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/brand-boards/locations/{locationId}/design-kits",
+        "app": "brand-boards",
+        "operationId": "createDesignKit",
+        "source": "live-docs:v3/brand-boards/create-design-kit",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/brand-boards/locations/{locationId}/design-kits/{designKitId}/default",
+        "app": "brand-boards",
+        "operationId": "setDefaultDesignKit",
+        "source": "live-docs:v3/brand-boards/set-default-design-kit",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/contacts/search/count",
+        "app": "contacts",
+        "operationId": "countContacts",
+        "source": "live-docs:v3/contacts/count-contacts",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/conversation-ai/agents/{agentId}/working-hours",
+        "app": "conversation-ai",
+        "operationId": "createAgentWorkingHours",
+        "source": "live-docs:v3/conversation-ai/create-agent-working-hours",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/countdown-timer/timers",
+        "app": "countdown-timer",
+        "operationId": "createCountdownTimer",
+        "source": "live-docs:v3/countdown-timer/create-countdown-timer",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/courses/enrollments",
+        "app": "courses",
+        "operationId": "enrollContact",
+        "source": "live-docs:v3/courses/create-enrollment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/courses/offers",
+        "app": "courses",
+        "operationId": "createOffer",
+        "source": "live-docs:v3/courses/create-offer",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/courses/products",
+        "app": "courses",
+        "operationId": "createCourse",
+        "source": "live-docs:v3/courses/create-course",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/courses/products/{productId}/categories",
+        "app": "courses",
+        "operationId": "createCategory",
+        "source": "live-docs:v3/courses/create-category",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/courses/products/{productId}/lessons",
+        "app": "courses",
+        "operationId": "createLesson",
+        "source": "live-docs:v3/courses/create-lesson",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/courses/products/{productId}/lessons/{lessonId}/assignment",
+        "app": "courses",
+        "operationId": "createLessonAssignment",
+        "source": "live-docs:v3/courses/create-lesson-assignment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/courses/products/{productId}/lessons/{lessonId}/quiz",
+        "app": "courses",
+        "operationId": "createLessonQuiz",
+        "source": "live-docs:v3/courses/create-lesson-quiz",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/emails/{campaignId}/archive",
+        "app": "emails",
+        "operationId": "archiveEmailCampaign",
+        "source": "live-docs:v3/emails/archive-email-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/emails/{campaignId}/cancel",
+        "app": "emails",
+        "operationId": "cancelEmailCampaign",
+        "source": "live-docs:v3/emails/cancel-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/emails/{campaignId}/duplicate",
+        "app": "emails",
+        "operationId": "duplicateEmailCampaign",
+        "source": "live-docs:v3/emails/duplicate-email-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/emails/{campaignId}/pause",
+        "app": "emails",
+        "operationId": "pauseEmailCampaign",
+        "source": "live-docs:v3/emails/pause-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/emails/{campaignId}/preview",
+        "app": "emails",
+        "operationId": "previewEmailCampaign",
+        "source": "live-docs:v3/emails/preview-email-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/emails/{campaignId}/resume",
+        "app": "emails",
+        "operationId": "resumeEmailCampaign",
+        "source": "live-docs:v3/emails/resume-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/emails/{campaignId}/test",
+        "app": "emails",
+        "operationId": "testSendEmailCampaign",
+        "source": "live-docs:v3/emails/test-email-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/emails/{campaignId}/unarchive",
+        "app": "emails",
+        "operationId": "unarchiveEmailCampaign",
+        "source": "live-docs:v3/emails/unarchive-email-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/emails/{campaignId}/validate",
+        "app": "emails",
+        "operationId": "validateEmailCampaignBeforeSending",
+        "source": "live-docs:v3/emails/validate-email-campaign",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/emails/{campaignId}/variations/{index}",
+        "app": "emails",
+        "operationId": "upsertAbVariation",
+        "source": "live-docs:v3/emails/upsert-campaign-variation",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/campaigns/recipients/estimate",
+        "app": "emails",
+        "operationId": "estimateRecipients",
+        "source": "live-docs:v3/emails/estimate-recipients",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/templates/{templateId}/duplicate",
+        "app": "emails",
+        "operationId": "duplicateEmailTemplate",
+        "source": "live-docs:v3/emails/duplicate-email-template",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/templates/{templateId}/preview",
+        "app": "emails",
+        "operationId": "previewEmailTemplate",
+        "source": "live-docs:v3/emails/preview-email-template",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/locations/{locationId}/templates/{templateId}/test",
+        "app": "emails",
+        "operationId": "testSendEmailTemplate",
+        "source": "live-docs:v3/emails/test-email-template",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/public/v2/locations/{locationId}/campaigns/{campaignId}/schedule",
+        "app": "emails",
+        "operationId": "schedule-email-campaign-v2",
+        "source": "live-docs:ghl/emails/schedule-campaign-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/public/v2/locations/{locationId}/campaigns/email-campaign",
+        "app": "emails",
+        "operationId": "create-email-campaign-v2",
+        "source": "live-docs:ghl/emails/create-email-campaign-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/public/v2/locations/{locationId}/templates",
+        "app": "emails",
+        "operationId": "create-email-template-v2",
+        "source": "live-docs:ghl/emails/create-email-template-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/public/v2/locations/{locationId}/templates/folders",
+        "app": "emails",
+        "operationId": "create-template-folder-v2",
+        "source": "live-docs:ghl/emails/create-template-folder-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/emails/public/v2/locations/{locationId}/templates/import",
+        "app": "emails",
+        "operationId": "import-email-template-v2",
+        "source": "live-docs:ghl/emails/import-email-template-v-2",
+        "version": "2023-02-21",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/knowledge-bases/crawler/sitemap-preview",
+        "app": "knowledge-base",
+        "operationId": "previewSitemapUrls",
+        "source": "live-docs:v3/knowledge-base/get-sitemap-preview",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/knowledge-bases/files",
+        "app": "knowledge-base",
+        "operationId": "uploadsAFileToKnowledgeBaseMaxFileSize10mb",
+        "source": "live-docs:v3/knowledge-base/upload-file",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/notes/",
+        "app": "objects",
+        "operationId": "createNote",
+        "source": "live-docs:v3/objects/create-note",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/notes/search",
+        "app": "objects",
+        "operationId": "searchNotes",
+        "source": "live-docs:v3/objects/search-notes",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/opportunities/lost-reason",
+        "app": "opportunities",
+        "operationId": "createLostReason",
+        "source": "live-docs:v3/opportunities/create-lost-reason",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/opportunities/pipelines",
+        "app": "opportunities",
+        "operationId": "createPipeline",
+        "source": "live-docs:v3/opportunities/create-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/opportunities/smart-filters",
+        "app": "opportunities",
+        "operationId": "createANewSmartFilter",
+        "source": "live-docs:v3/opportunities/create-smart-filter",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/opportunities/smart-filters/{id}/restore",
+        "app": "opportunities",
+        "operationId": "restoreADeletedSmartFilter",
+        "source": "live-docs:v3/opportunities/restore-smart-filter",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/projects/folders/{folderId}/lists",
+        "app": "projects",
+        "operationId": "createListInFolder",
+        "source": "live-docs:v3/projects/create-projects-folder-list",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/projects/lists/{listId}/tasks",
+        "app": "projects",
+        "operationId": "createTask",
+        "source": "live-docs:v3/projects/create-projects-list-task",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/projects/lists/{listId}/tasks/{taskId}",
+        "app": "projects",
+        "operationId": "addATaskToAnAdditionalList",
+        "source": "live-docs:v3/projects/add-projects-list-task",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/projects/recurring-tasks",
+        "app": "projects",
+        "operationId": "createRecurringTask",
+        "source": "live-docs:v3/projects/create-projects-recurring-task",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/projects/spaces",
+        "app": "projects",
+        "operationId": "createSpace",
+        "source": "live-docs:v3/projects/create-projects-space",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/projects/spaces/{spaceId}/folders",
+        "app": "projects",
+        "operationId": "createFolder",
+        "source": "live-docs:v3/projects/create-projects-space-folder",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/projects/spaces/{spaceId}/lists",
+        "app": "projects",
+        "operationId": "createListInSpace",
+        "source": "live-docs:v3/projects/create-projects-space-list",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/projects/tasks/{taskId}/comments",
+        "app": "projects",
+        "operationId": "createComment",
+        "source": "live-docs:v3/projects/create-projects-task-comment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/projects/tasks/batch",
+        "app": "projects",
+        "operationId": "fetchTasksByIds",
+        "source": "live-docs:v3/projects/batch-projects-tasks",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/projects/tasks/search",
+        "app": "projects",
+        "operationId": "searchTasks",
+        "source": "live-docs:v3/projects/search-projects-tasks",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/saas/companies/{companyId}/locations/{locationId}/wallet-balance/complimentary-credits",
+        "app": "saas-api",
+        "operationId": "updateLocationWalletBalance",
+        "source": "live-docs:v3/saas-api/update-location-wallet-balance",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/saas/companies/{companyId}/wallet-transactions",
+        "app": "saas-api",
+        "operationId": "listAgencyWalletTransactions",
+        "source": "live-docs:v3/saas-api/list-agency-wallet-transactions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/saas/locations/{locationId}/wallet-transactions",
+        "app": "saas-api",
+        "operationId": "listLocationWalletTransactions",
+        "source": "live-docs:v3/saas-api/list-location-wallet-transactions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/saas/remove-attached-config/{locationId}",
+        "app": "saas-api",
+        "operationId": "removeAttachedConfig",
+        "source": "live-docs:v3/saas-api/remove-attached-config",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/social-media-posting/{locationId}/watermarks",
+        "app": "social-planner",
+        "operationId": "createAWatermarkTemplate",
+        "source": "live-docs:v3/social-planner/create-watermark",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/social-media-posting/{locationId}/watermarks/add-image-watermark",
+        "app": "social-planner",
+        "operationId": "applyWatermarkToAnImage",
+        "source": "live-docs:v3/social-planner/add-watermark-on-image",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/wallet/balance/complimentary-credits",
+        "app": "wallet",
+        "operationId": "addComplimentaryCreditsToASubaccountWallet",
+        "source": "live-docs:v3/wallet/add-complimentary-credits",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/wallet/transactions",
+        "app": "wallet",
+        "operationId": "listWalletTransactions",
+        "source": "live-docs:v3/wallet/list-wallet-transactions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/workflows/",
+        "app": "workflows",
+        "operationId": "createWorkflow",
+        "source": "live-docs:v3/workflows/create-workflow",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/workflows/definition/validate",
+        "app": "workflows",
+        "operationId": "validateWorkflowDefinition",
+        "source": "live-docs:v3/workflows/validate-workflow-definition",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/workflows/search",
+        "app": "workflows",
+        "operationId": "searchWorkflows",
+        "source": "live-docs:v3/workflows/search-workflows",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/affiliate-manager/{locationId}/affiliate/{affiliateId}/payout-method/{payoutMethodId}",
+        "app": "affiliate-manager",
+        "operationId": "updatePayoutMethod",
+        "source": "live-docs:v3/affiliate-manager/update-payout-method",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/affiliate-manager/{locationId}/affiliates/{affiliateId}",
+        "app": "affiliate-manager",
+        "operationId": "updateAffiliate",
+        "source": "live-docs:v3/affiliate-manager/update-affiliate",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/affiliate-manager/{locationId}/affiliates/{affiliateId}/status",
+        "app": "affiliate-manager",
+        "operationId": "updateAffiliateStatus",
+        "source": "live-docs:v3/affiliate-manager/update-affiliate-status",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/affiliate-manager/{locationId}/commission/{commissionId}/deny",
+        "app": "affiliate-manager",
+        "operationId": "denyCommission",
+        "source": "live-docs:v3/affiliate-manager/deny-commission",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/affiliate-manager/{locationId}/commission/{commissionId}/status",
+        "app": "affiliate-manager",
+        "operationId": "updateCommissionStatus",
+        "source": "live-docs:v3/affiliate-manager/update-commission-status",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/affiliate-manager/{locationId}/media/{mediaId}",
+        "app": "affiliate-manager",
+        "operationId": "updateAffiliateMedia",
+        "source": "live-docs:v3/affiliate-manager/update-affiliate-media",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/affiliate-manager/affiliate-campaign/{locationId}/affiliate/{affiliateId}/referral-id",
+        "app": "affiliate-manager",
+        "operationId": "updateAffiliateReferralId",
+        "source": "live-docs:v3/affiliate-manager/update-affiliate-referral-id",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/affiliate-manager/affiliate-campaign/{locationId}/campaign/{campaignId}/affiliate/{affiliateId}/suspension",
+        "app": "affiliate-manager",
+        "operationId": "updateAffiliateSuspension",
+        "source": "live-docs:v3/affiliate-manager/update-affiliate-suspension",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/conversation-ai/agents/{agentId}/working-hours",
+        "app": "conversation-ai",
+        "operationId": "updateAgentWorkingHours",
+        "source": "live-docs:v3/conversation-ai/update-agent-working-hours",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/courses/offers/{offerId}",
+        "app": "courses",
+        "operationId": "updateOffer",
+        "source": "live-docs:v3/courses/update-offer",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/courses/products/{productId}",
+        "app": "courses",
+        "operationId": "updateCourse",
+        "source": "live-docs:v3/courses/update-course",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/courses/products/{productId}/assessments/{assessmentId}/review",
+        "app": "courses",
+        "operationId": "reviewAssessment",
+        "source": "live-docs:v3/courses/review-assessment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/courses/products/{productId}/assignments/{assignmentId}",
+        "app": "courses",
+        "operationId": "updateAssignment",
+        "source": "live-docs:v3/courses/update-assignment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/courses/products/{productId}/categories/{categoryId}",
+        "app": "courses",
+        "operationId": "updateCategory",
+        "source": "live-docs:v3/courses/update-category",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/courses/products/{productId}/categories/{categoryId}/lessons/sequence",
+        "app": "courses",
+        "operationId": "sequenceLessons",
+        "source": "live-docs:v3/courses/sequence-lessons",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/courses/products/{productId}/categories/sequence",
+        "app": "courses",
+        "operationId": "sequenceCategories",
+        "source": "live-docs:v3/courses/sequence-categories",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/courses/products/{productId}/lessons/{lessonId}",
+        "app": "courses",
+        "operationId": "updateLesson",
+        "source": "live-docs:v3/courses/update-lesson",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/courses/products/{productId}/quizzes/{quizId}",
+        "app": "courses",
+        "operationId": "updateQuiz",
+        "source": "live-docs:v3/courses/update-quiz",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/courses/products/{productId}/quizzes/{quizId}/questions",
+        "app": "courses",
+        "operationId": "replaceQuizQuestions",
+        "source": "live-docs:v3/courses/upsert-quiz-questions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/locations/{locationId}/features",
+        "app": "locations",
+        "operationId": "updateSubaccountFeatures",
+        "source": "live-docs:v3/locations/update-location-permissions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/notes/{id}",
+        "app": "objects",
+        "operationId": "updateNote",
+        "source": "live-docs:v3/objects/update-note",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/notes/{id}/relations",
+        "app": "objects",
+        "operationId": "updateNoteRelations",
+        "source": "live-docs:v3/objects/update-note-relations",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/opportunities/lost-reason/{lostReasonId}",
+        "app": "opportunities",
+        "operationId": "updateLostReason",
+        "source": "live-docs:v3/opportunities/update-lost-reason",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/opportunities/pipelines/{pipelineId}",
+        "app": "opportunities",
+        "operationId": "updatePipeline",
+        "source": "live-docs:v3/opportunities/update-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/opportunities/smart-filters/{id}",
+        "app": "opportunities",
+        "operationId": "updateASmartFilter",
+        "source": "live-docs:v3/opportunities/update-smart-filter",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/projects/recurring-tasks/{id}",
+        "app": "projects",
+        "operationId": "updateRecurringTask",
+        "source": "live-docs:v3/projects/update-projects-recurring-task",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/projects/spaces/{spaceId}/statuses",
+        "app": "projects",
+        "operationId": "updateStatuses",
+        "source": "live-docs:v3/projects/upsert-projects-space-statuses",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/projects/tasks/{taskId}/home-list",
+        "app": "projects",
+        "operationId": "moveTask",
+        "source": "live-docs:v3/projects/set-projects-task-home-list",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/social-media-posting/{locationId}/watermarks/{templateId}",
+        "app": "social-planner",
+        "operationId": "updateAWatermarkTemplateById",
+        "source": "live-docs:v3/social-planner/update-watermark",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/workflows/{workflowId}/definition",
+        "app": "workflows",
+        "operationId": "updateWorkflowDefinition",
+        "source": "live-docs:v3/workflows/update-workflow-definition",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/workflows/{workflowId}/status",
+        "app": "workflows",
+        "operationId": "updateWorkflowStatus",
+        "source": "live-docs:v3/workflows/update-workflow-status",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      }
+    ]
+  },
+  "acceptance": {
+    "expectedMissingOfficialEndpoints": 0,
+    "expectedCoveragePercent": 100
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "forms",
+  "count": 1,
+  "items": [
+    {
+      "id": "tWfcBCA5khLc9mVsgQgD",
+      "locationId": "@@LOCATION_ID@@",
+      "name": "Form 0"
+    }
+  ]
+}

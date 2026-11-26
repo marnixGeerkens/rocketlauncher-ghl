@@ -1,0 +1,142 @@
+{
+  "note": "Proven, parameterized workflow templates — ready for `rlu-ghl workflow inject`. Steps use real catalog keys + verified attribute shapes (if_else/custom_webhook decoded from Firebase). Fill {{params}} then inject. Linear + single-condition gate + webhook patterns only (multi-branch → build-ai).",
+  "templates": [
+    {
+      "name": "speed-to-lead",
+      "title": "Speed-to-lead",
+      "description": "New form lead → instant SMS + email, tag as new lead, alert the team. The classic 5-minute response play.",
+      "params": [
+        { "key": "tag", "desc": "tag to apply to new leads", "default": "new-lead" },
+        { "key": "sms", "desc": "the instant SMS text", "default": "Hi {{contact.first_name}}, thanks for reaching out — we'll call you shortly!" },
+        { "key": "emailSubject", "desc": "the welcome email subject", "default": "Thanks for contacting us" }
+      ],
+      "workflow": {
+        "name": "Speed-to-Lead",
+        "triggers": [{ "type": "form_submission" }],
+        "steps": [
+          { "type": "sms", "name": "Instant SMS", "attributes": { "body": "{{sms}}" } },
+          { "type": "email", "name": "Welcome email", "attributes": { "subject": "{{emailSubject}}" } },
+          { "type": "add_contact_tag", "name": "Tag new lead", "attributes": { "tags": ["{{tag}}"] } },
+          { "type": "internal_notification", "name": "Alert sales" }
+        ]
+      }
+    },
+    {
+      "name": "nurture-5touch",
+      "title": "5-touch nurture sequence",
+      "description": "A drip nurture: email now, then 3 more emails spaced by waits, with a final SMS nudge.",
+      "params": [
+        { "key": "startTag", "desc": "tag that enrolls a contact", "default": "nurture" },
+        { "key": "waitDays", "desc": "days between touches", "default": "2" }
+      ],
+      "workflow": {
+        "name": "5-Touch Nurture",
+        "triggers": [{ "type": "contact_tag", "name": "Tagged for nurture" }],
+        "steps": [
+          { "type": "email", "name": "Touch 1 — value", "attributes": { "subject": "Welcome — here's something useful" } },
+          { "type": "wait", "name": "Wait", "attributes": { "value": "{{waitDays}}", "unit": "days" } },
+          { "type": "email", "name": "Touch 2 — story", "attributes": { "subject": "How we helped a client like you" } },
+          { "type": "wait", "name": "Wait", "attributes": { "value": "{{waitDays}}", "unit": "days" } },
+          { "type": "email", "name": "Touch 3 — offer", "attributes": { "subject": "A little something for you" } },
+          { "type": "wait", "name": "Wait", "attributes": { "value": "{{waitDays}}", "unit": "days" } },
+          { "type": "sms", "name": "Touch 4 — SMS nudge", "attributes": { "body": "Hi {{contact.first_name}}, still interested? Reply YES and we'll help." } }
+        ]
+      }
+    },
+    {
+      "name": "review-request",
+      "title": "Review request after appointment",
+      "description": "After an appointment, wait, then ask for a review by SMS (and email).",
+      "params": [
+        { "key": "waitHours", "desc": "hours to wait after the appointment", "default": "2" },
+        { "key": "reviewUrl", "desc": "your Google review link", "default": "{{custom_values.review_link}}" }
+      ],
+      "workflow": {
+        "name": "Review Request",
+        "triggers": [{ "type": "customer_appointment", "name": "Appointment finished" }],
+        "steps": [
+          { "type": "wait", "name": "Wait after appt", "attributes": { "value": "{{waitHours}}", "unit": "hours" } },
+          { "type": "sms", "name": "Ask for review", "attributes": { "body": "Hi {{contact.first_name}}, thanks for visiting! Mind leaving a quick review? {{reviewUrl}}" } },
+          { "type": "review_request", "name": "GHL review request" }
+        ]
+      }
+    },
+    {
+      "name": "webhook-enrich",
+      "title": "Enrich new contact via webhook",
+      "description": "On new contact, POST to an enrichment API, save the response into custom values, then tag.",
+      "params": [
+        { "key": "url", "desc": "your enrichment endpoint", "default": "https://api.example.com/enrich" },
+        { "key": "tag", "desc": "tag after enrichment", "default": "enriched" }
+      ],
+      "workflow": {
+        "name": "Enrich New Contact",
+        "triggers": [{ "type": "contact_created", "name": "New contact" }],
+        "steps": [
+          {
+            "type": "custom_webhook",
+            "name": "Call enrichment API",
+            "attributes": {
+              "event": "CUSTOM",
+              "method": "POST",
+              "url": "{{url}}",
+              "body": { "contentType": "application/json", "rawData": "{\n  \"email\": \"{{contact.email}}\",\n  \"phone\": \"{{contact.phone}}\"\n}", "keyValueData": [] },
+              "headers": [],
+              "parameters": [],
+              "authorization": { "type": "NONE", "data": null },
+              "saveResponse": true,
+              "webhookResponse": { "selectedContact": "" }
+            }
+          },
+          { "type": "add_contact_tag", "name": "Tag enriched", "attributes": { "tags": ["{{tag}}"] } }
+        ]
+      }
+    },
+    {
+      "name": "vip-gate",
+      "title": "VIP gate (single-condition filter)",
+      "description": "Only VIP-tagged contacts continue to a premium SMS — demonstrates an if_else condition gate.",
+      "params": [
+        { "key": "vipTag", "desc": "the tag that marks a VIP", "default": "VIP" },
+        { "key": "sms", "desc": "the premium SMS", "default": "Hi {{contact.first_name}}, as a VIP you get priority — reply and we'll jump on it." }
+      ],
+      "workflow": {
+        "name": "VIP Gate",
+        "triggers": [{ "type": "contact_tag", "name": "Tag added" }],
+        "steps": [
+          {
+            "type": "if_else",
+            "name": "Is VIP?",
+            "attributes": {
+              "currentRecipeType": "CUSTOM",
+              "branches": [
+                { "name": "Is VIP", "operator": "and", "segments": [{ "operator": "and", "conditions": [{ "conditionType": "contact_detail", "conditionSubType": "tags", "conditionOperator": "index-of-true", "conditionValue": ["{{vipTag}}"] }] }] }
+              ],
+              "if": true, "operator": "and", "conditionName": "VIP check", "version": 2, "noneBranchName": "None"
+            }
+          },
+          { "type": "sms", "name": "Premium SMS", "attributes": { "body": "{{sms}}" } }
+        ]
+      }
+    },
+    {
+      "name": "reactivation",
+      "title": "Cold-lead reactivation",
+      "description": "Re-engage cold contacts: email + SMS, wait, then alert the team if no response.",
+      "params": [
+        { "key": "coldTag", "desc": "tag that enrolls cold leads", "default": "cold" },
+        { "key": "waitDays", "desc": "days to wait before the team alert", "default": "3" }
+      ],
+      "workflow": {
+        "name": "Reactivation",
+        "triggers": [{ "type": "contact_tag", "name": "Marked cold" }],
+        "steps": [
+          { "type": "email", "name": "We miss you", "attributes": { "subject": "We'd love to help again" } },
+          { "type": "sms", "name": "SMS nudge", "attributes": { "body": "Hi {{contact.first_name}}, anything we can help with? We're here." } },
+          { "type": "wait", "name": "Wait", "attributes": { "value": "{{waitDays}}", "unit": "days" } },
+          { "type": "internal_notification", "name": "Alert team to follow up" }
+        ]
+      }
+    }
+  ]
+}

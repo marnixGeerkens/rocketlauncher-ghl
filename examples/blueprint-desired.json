@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "locationId": "fixture-location",
+  "customValues": [{ "name": "business_name", "value": "Example Business" }, { "name": "welcome", "value": "Welcome\nHow can we help?" }]
+}

@@ -1,0 +1,1276 @@
+{
+  "if_else": {
+    "kind": "action",
+    "count": 140,
+    "inWorkflows": 29,
+    "keys": [
+      "branches",
+      "conditionName",
+      "currentRecipeType",
+      "else",
+      "if",
+      "noneBranchName",
+      "operator",
+      "version"
+    ],
+    "shape": {
+      "currentRecipeType": "CUSTOM",
+      "branches": [
+        {
+          "name": "Happy client?",
+          "operator": "and",
+          "segments": [
+            {
+              "operator": "and",
+              "conditions": [
+                {
+                  "conditionType": "contact_detail",
+                  "conditionSubType": "tags",
+                  "conditionOperator": "index-of-true",
+                  "conditionValue": [
+                    "happy"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "operator": "and",
+      "if": true,
+      "conditionName": "Happy client?",
+      "version": 2,
+      "noneBranchName": "None"
+    }
+  },
+  "transition": {
+    "kind": "action",
+    "count": 88,
+    "inWorkflows": 21,
+    "keys": [
+      "description",
+      "type"
+    ],
+    "shape": {
+      "type": "wait_reply",
+      "description": "<text>"
+    }
+  },
+  "add_contact_tag": {
+    "kind": "action",
+    "count": 74,
+    "inWorkflows": 51,
+    "keys": [
+      "customTags",
+      "tags"
+    ],
+    "shape": {
+      "tags": [
+        "ai-booking"
+      ]
+    }
+  },
+  "wait": {
+    "kind": "action",
+    "count": 67,
+    "inWorkflows": 37,
+    "keys": [
+      "appointmentCondition",
+      "appointmentStartAfter",
+      "cat",
+      "convertToMultipath",
+      "emailEventSteps",
+      "emailEventStepsLabel",
+      "emailEventTypes",
+      "hybridActionType",
+      "isHybridAction",
+      "name",
+      "reply",
+      "replyLabel",
+      "specificDateInputMode",
+      "startAfter",
+      "timePeriodInputMode",
+      "transitions",
+      "type",
+      "unitInputMode",
+      "window",
+      "windowCondition"
+    ],
+    "shape": {
+      "type": "email_event",
+      "startAfter": {
+        "type": "days",
+        "value": 3,
+        "when": "after"
+      },
+      "name": "Wait",
+      "cat": "multi-path",
+      "emailEventSteps": [
+        "<id>"
+      ],
+      "emailEventStepsLabel": [
+        "Email 2"
+      ],
+      "emailEventTypes": [
+        "opened",
+        "clicked",
+        "unsubscribed",
+        "complained",
+        "failed"
+      ],
+      "isHybridAction": true,
+      "hybridActionType": "wait",
+      "convertToMultipath": true,
+      "transitions": [
+        {
+          "id": "<id>",
+          "name": "wait",
+          "condition": "primary",
+          "conditionType": "user-defined",
+          "isPrimaryBranch": true,
+          "description": "",
+          "attributes": {
+            "type": "wait_email_event",
+            "description": "<text>"
+          }
+        },
+        {
+          "id": "<id>",
+          "name": "timeout",
+          "condition": "timeout",
+          "conditionType": "user-defined",
+          "isPrimaryBranch": false,
+          "description": "",
+          "attributes": {
+            "type": "wait_timeout",
+            "description": "What will happen after 3 days"
+          }
+        }
+      ]
+    }
+  },
+  "email": {
+    "kind": "action",
+    "count": 49,
+    "inWorkflows": 31,
+    "keys": [
+      "alsoNotifyContactFollowers",
+      "alsoNotifyOpportunityFollowers",
+      "assignedOwners",
+      "attachments",
+      "conditions",
+      "createdAt",
+      "from_email",
+      "from_name",
+      "html",
+      "isCloned",
+      "preHeader",
+      "previewUrl",
+      "subject",
+      "trackingOptions",
+      "updatedAt"
+    ],
+    "shape": {
+      "subject": "Your appointment has been booked",
+      "from_email": "<email>",
+      "from_name": "Umar",
+      "previewUrl": "<url>",
+      "createdAt": "2020-03-17T05:53:09.585Z",
+      "updatedAt": "2022-02-22T13:30:09.787Z",
+      "html": "<merge-field>",
+      "attachments": []
+    }
+  },
+  "sms": {
+    "kind": "action",
+    "count": 40,
+    "inWorkflows": 31,
+    "keys": [
+      "alsoNotifyContactFollowers",
+      "alsoNotifyOpportunityFollowers",
+      "assignedOwners",
+      "attachments",
+      "body"
+    ],
+    "shape": {
+      "body": "<merge-field>",
+      "assignedOwners": [
+        "contact_owner"
+      ],
+      "alsoNotifyContactFollowers": false,
+      "alsoNotifyOpportunityFollowers": false
+    }
+  },
+  "internal_notification": {
+    "kind": "action",
+    "count": 34,
+    "inWorkflows": 32,
+    "keys": [
+      "email",
+      "notification",
+      "type"
+    ],
+    "shape": {
+      "type": "email",
+      "email": {
+        "isCloned": false,
+        "html": "<merge-field>",
+        "from_name": "Affiliate master",
+        "from_email": "<merge-field>",
+        "to": "<email>",
+        "userType": "custom_email",
+        "subject": "<merge-field>",
+        "attachments": [],
+        "cc": "<email>"
+      }
+    }
+  },
+  "webhook": {
+    "kind": "action",
+    "count": 34,
+    "inWorkflows": 18,
+    "keys": [
+      "customData",
+      "headers",
+      "method",
+      "url"
+    ],
+    "shape": {
+      "method": "POST",
+      "url": "<url>",
+      "customData": [
+        {
+          "key": "time now",
+          "value": "<merge-field>"
+        }
+      ],
+      "headers": []
+    }
+  },
+  "create_update_contact": {
+    "kind": "action",
+    "count": 15,
+    "inWorkflows": 15,
+    "keys": [
+      "fields",
+      "type"
+    ],
+    "shape": {
+      "type": "create_update_contact",
+      "fields": [
+        {
+          "field": "firstName",
+          "value": "<merge-field>",
+          "title": "First Name",
+          "type": "string",
+          "date": ""
+        },
+        {
+          "field": "lastName",
+          "value": "<merge-field>",
+          "title": "Last Name",
+          "type": "string",
+          "date": ""
+        },
+        {
+          "field": "email",
+          "value": "<merge-field>",
+          "title": "Email",
+          "type": "string",
+          "date": ""
+        },
+        {
+          "field": "phone",
+          "value": "<merge-field>",
+          "title": "Phone",
+          "type": "string",
+          "date": ""
+        }
+      ]
+    }
+  },
+  "create_opportunity": {
+    "kind": "action",
+    "count": 15,
+    "inWorkflows": 9,
+    "keys": [
+      "allow_backward",
+      "fields",
+      "monetary_value",
+      "opportunity_name",
+      "opportunity_source",
+      "opportunity_status",
+      "pipeline_id",
+      "pipeline_stage_id",
+      "type"
+    ],
+    "shape": {
+      "fields": [],
+      "type": "create_opportunity",
+      "pipeline_id": "X0Xms8BwApsIfCF6Gk07",
+      "pipeline_stage_id": "<id>",
+      "opportunity_name": "<merge-field>",
+      "opportunity_source": "Apify",
+      "opportunity_status": "open",
+      "allow_backward": true,
+      "monetary_value": ""
+    }
+  },
+  "whatsapp_v2": {
+    "kind": "action",
+    "count": 15,
+    "inWorkflows": 7,
+    "keys": [
+      "__customInputs__",
+      "__name__",
+      "cat",
+      "convertToMultipath",
+      "from_phone_number",
+      "media_url",
+      "message",
+      "template_id",
+      "timeout_unit",
+      "timeout_value",
+      "toggle_branch",
+      "transitions",
+      "type",
+      "{{contact.email}}",
+      "{{contact.first_name}}",
+      "{{contact.website}}"
+    ],
+    "shape": {
+      "from_phone_number": "<phone>",
+      "template_id": "<id>",
+      "toggle_branch": true,
+      "media_url": "<url>",
+      "message": "<merge-field>",
+      "{{contact.first_name}}": "<merge-field>",
+      "{{contact.website}}": "<merge-field>",
+      "timeout_unit": "minutes",
+      "timeout_value": "30",
+      "type": "whatsapp_v2",
+      "__customInputs__": {},
+      "cat": "multi-path",
+      "convertToMultipath": true,
+      "transitions": [
+        {
+          "id": "<id>",
+          "name": "Undelivered",
+          "fields": {
+            "condition": "Is Message not delivered to the user"
+          },
+          "meta": {
+            "key": "is_not_delivered",
+            "__branchKey__": "predefined_Undelivered"
+          },
+          "conditionType": "pre-defined"
+        },
+        {
+          "id": "<id>",
+          "name": "Get my Plan",
+          "fields": {
+            "condition": "When reply is Get my Plan"
+          },
+          "meta": {
+            "key": "<text>",
+            "__branchKey__": "predefined_Get my Plan"
+          },
+          "conditionType": "pre-defined"
+        },
+        {
+          "id": "<id>",
+          "name": "Time Out",
+          "fields": {
+            "condition": "Time out condition"
+          },
+          "meta": {
+            "key": "whatsappv2_timeout",
+            "__branchKey__": "predefined_Time Out"
+          },
+          "conditionType": "pre-defined"
+        }
+      ],
+      "__name__": "WhatsApp"
+    }
+  },
+  "goto": {
+    "kind": "action",
+    "count": 11,
+    "inWorkflows": 4,
+    "keys": [
+      "targetNodeId",
+      "type"
+    ],
+    "shape": {
+      "targetNodeId": "<id>",
+      "type": "goto"
+    }
+  },
+  "add_notes": {
+    "kind": "action",
+    "count": 8,
+    "inWorkflows": 8,
+    "keys": [
+      "color",
+      "html",
+      "type"
+    ],
+    "shape": {
+      "html": "<html>",
+      "color": "#FEF0C7",
+      "type": "add_notes"
+    }
+  },
+  "internal_create_opportunity": {
+    "kind": "action",
+    "count": 8,
+    "inWorkflows": 8,
+    "keys": [
+      "__customInputFields__",
+      "__customInputs__",
+      "pipelineId",
+      "type"
+    ],
+    "shape": {
+      "pipelineId": "YCthWdyQultFoekHpB2t",
+      "type": "internal_create_opportunity",
+      "__customInputFields__": [
+        {
+          "__customInputs__": {},
+          "value": "<merge-field>",
+          "filterField": "name",
+          "valueFieldType": "string"
+        },
+        {
+          "__customInputs__": {},
+          "value": "open",
+          "filterField": "status",
+          "valueFieldType": "select"
+        },
+        {
+          "__customInputs__": {},
+          "value": "ACCESS",
+          "filterField": "source",
+          "valueFieldType": "string"
+        }
+      ],
+      "__customInputs__": {}
+    }
+  },
+  "fb_interactive_messenger": {
+    "kind": "action",
+    "count": 8,
+    "inWorkflows": 8,
+    "keys": [
+      "actionType",
+      "attachments",
+      "cat",
+      "message",
+      "name",
+      "nonBranchingTransitions",
+      "quickReplies",
+      "replyType",
+      "timeout",
+      "transitions"
+    ],
+    "shape": {
+      "name": "Facebook Interactive Messenger",
+      "cat": "multi-path",
+      "transitions": [
+        {
+          "id": "<id>",
+          "name": "Default Timeout",
+          "condition": "default",
+          "conditionType": "default",
+          "currentStepEnd": false
+        },
+        {
+          "id": "<id>",
+          "name": "Access link",
+          "condition": "web_url",
+          "subCondition": "<url>",
+          "conditionType": "user-defined",
+          "subConditionError": "Web url is not valid",
+          "currentStepEnd": false
+        }
+      ],
+      "nonBranchingTransitions": [],
+      "timeout": 60,
+      "replyType": "comment_reply",
+      "actionType": "buttons",
+      "message": "<merge-field>",
+      "quickReplies": {
+        "transitions": []
+      },
+      "attachments": []
+    }
+  },
+  "contact_engagement_score": {
+    "kind": "action",
+    "count": 7,
+    "inWorkflows": 1,
+    "keys": [
+      "__customInputs__",
+      "operator",
+      "points",
+      "type"
+    ],
+    "shape": {
+      "operator": "Add",
+      "points": 100,
+      "type": "contact_engagement_score",
+      "__customInputs__": {}
+    }
+  },
+  "custom_webhook": {
+    "kind": "action",
+    "count": 6,
+    "inWorkflows": 6,
+    "keys": [
+      "authorization",
+      "body",
+      "event",
+      "headers",
+      "method",
+      "parameters",
+      "saveResponse",
+      "url",
+      "webhookResponse"
+    ],
+    "shape": {
+      "event": "CUSTOM",
+      "method": "POST",
+      "url": "<merge-field>",
+      "body": {
+        "contentType": "application/json",
+        "rawData": "<merge-field>",
+        "keyValueData": []
+      },
+      "headers": [],
+      "parameters": [],
+      "authorization": {
+        "type": "NONE",
+        "data": null
+      },
+      "saveResponse": false,
+      "webhookResponse": {
+        "selectedContact": ""
+      }
+    }
+  },
+  "internal_update_opportunity": {
+    "kind": "action",
+    "count": 6,
+    "inWorkflows": 6,
+    "keys": [
+      "__customInputFields__",
+      "__customInputs__",
+      "allowBackward",
+      "type"
+    ],
+    "shape": {
+      "allowBackward": true,
+      "type": "internal_update_opportunity",
+      "__customInputFields__": [
+        {
+          "__customInputs__": {},
+          "value": "YCthWdyQultFoekHpB2t",
+          "filterField": "pipelineId",
+          "valueFieldType": "select"
+        },
+        {
+          "__customInputs__": {},
+          "value": "<id>",
+          "filterField": "pipelineStageId",
+          "valueFieldType": "select"
+        }
+      ],
+      "__customInputs__": {}
+    }
+  },
+  "facebook_conversion_api": {
+    "kind": "action",
+    "count": 5,
+    "inWorkflows": 5,
+    "keys": [
+      "access_token",
+      "connection_type",
+      "currency",
+      "customMapping",
+      "event_name",
+      "event_type",
+      "isCustomMappingEnabled",
+      "pixel_id",
+      "type"
+    ],
+    "shape": {
+      "type": "facebook_conversion_api",
+      "event_type": "funnel_event",
+      "access_token": "<merge-field>",
+      "event_name": "Lead",
+      "pixel_id": "<merge-field>",
+      "currency": "USD",
+      "connection_type": "INTEGRATION",
+      "customMapping": {},
+      "isCustomMappingEnabled": false
+    }
+  },
+  "agent_studio_execution": {
+    "kind": "action",
+    "count": 5,
+    "inWorkflows": 1,
+    "keys": [
+      "agent_id",
+      "message"
+    ],
+    "shape": {
+      "message": "<text>",
+      "agent_id": ""
+    }
+  },
+  "remove_from_workflow": {
+    "kind": "action",
+    "count": 5,
+    "inWorkflows": 5,
+    "keys": [
+      "allWorkflows",
+      "includeCurrent",
+      "type",
+      "workflow_id"
+    ],
+    "shape": {
+      "type": "remove_from_workflow",
+      "allWorkflows": true,
+      "includeCurrent": false
+    }
+  },
+  "find_opportunity": {
+    "kind": "action",
+    "count": 5,
+    "inWorkflows": 5,
+    "keys": [
+      "__customInputFields__",
+      "__customInputs__",
+      "__name__",
+      "cat",
+      "convertToMultipath",
+      "sorting",
+      "transitions",
+      "type"
+    ],
+    "shape": {
+      "sorting": "latest",
+      "type": "find_opportunity",
+      "__customInputFields__": [
+        {
+          "__customInputs__": {},
+          "value": "eq",
+          "secondValue": "YCthWdyQultFoekHpB2t",
+          "filterField": "pipeline_id"
+        }
+      ],
+      "__customInputs__": {},
+      "cat": "multi-path",
+      "convertToMultipath": true,
+      "transitions": [
+        {
+          "id": "<id>",
+          "name": "Opportunity Found",
+          "fields": [],
+          "meta": {
+            "__branchKey__": "predefined_Opportunity Found"
+          },
+          "conditionType": "pre-defined"
+        },
+        {
+          "id": "<id>",
+          "name": "Opportunity Not Found",
+          "fields": [],
+          "meta": {
+            "__branchKey__": "predefined_Opportunity Not Found"
+          },
+          "conditionType": "pre-defined"
+        }
+      ],
+      "__name__": "Find Opportunity"
+    }
+  },
+  "assign_user": {
+    "kind": "action",
+    "count": 5,
+    "inWorkflows": 5,
+    "keys": [
+      "only_unassigned_contact",
+      "total_index",
+      "traffic_index",
+      "traffic_split",
+      "traffic_weightage",
+      "type",
+      "user_list"
+    ],
+    "shape": {
+      "only_unassigned_contact": false,
+      "total_index": 1,
+      "traffic_split": "equally",
+      "traffic_weightage": {
+        "z7wilcyUN4RKHnmuiYjb": 1
+      },
+      "traffic_index": [
+        {
+          "id": "z7wilcyUN4RKHnmuiYjb",
+          "indexes": [
+            1
+          ]
+        }
+      ],
+      "user_list": [
+        "z7wilcyUN4RKHnmuiYjb"
+      ],
+      "type": "assign_user"
+    }
+  },
+  "review_request": {
+    "kind": "action",
+    "count": 4,
+    "inWorkflows": 4,
+    "keys": [
+      "overrideReviewLink",
+      "type"
+    ],
+    "shape": {
+      "type": "review_request",
+      "overrideReviewLink": "default"
+    }
+  },
+  "drip": {
+    "kind": "action",
+    "count": 4,
+    "inWorkflows": 2,
+    "keys": [
+      "batchSize",
+      "configuredAt",
+      "interval",
+      "type"
+    ],
+    "shape": {
+      "batchSize": 50,
+      "interval": {
+        "timeUnit": "minutes",
+        "value": 5
+      },
+      "type": "drip",
+      "configuredAt": "2026-06-21T21:39:13.025Z"
+    }
+  },
+  "ig_interactive_messenger": {
+    "kind": "action",
+    "count": 4,
+    "inWorkflows": 2,
+    "keys": [
+      "actionType",
+      "attachments",
+      "cat",
+      "message",
+      "name",
+      "nonBranchingTransitions",
+      "quickReplies",
+      "replyType",
+      "timeout",
+      "transitions"
+    ],
+    "shape": {
+      "name": "Instagram Interactive Messenger",
+      "cat": "multi-path",
+      "transitions": [
+        {
+          "id": "<id>",
+          "name": "Default Timeout",
+          "condition": "default",
+          "conditionType": "default",
+          "currentStepEnd": false
+        },
+        {
+          "id": "<id>",
+          "name": "Just followed you ✅",
+          "condition": "Already following 🙌",
+          "subCondition": "quick_reply",
+          "conditionType": "user-defined",
+          "meta": {
+            "actionType": "quick_replies"
+          },
+          "conditionHelpText": "Maximum 20 characters allowed"
+        }
+      ],
+      "nonBranchingTransitions": [],
+      "timeout": 1,
+      "replyType": "comment_reply",
+      "actionType": "quick_replies",
+      "message": "<merge-field>",
+      "quickReplies": {
+        "transitions": [
+          {
+            "id": "<id>",
+            "name": "Just followed you ✅",
+            "condition": "Already following 🙌",
+            "subCondition": "quick_reply",
+            "conditionType": "user-defined",
+            "meta": {
+              "actionType": "quick_replies"
+            },
+            "conditionHelpText": "Maximum 20 characters allowed"
+          }
+        ]
+      },
+      "attachments": []
+    }
+  },
+  "chatgpt": {
+    "kind": "action",
+    "count": 4,
+    "inWorkflows": 1,
+    "keys": [
+      "actionParams",
+      "actionType",
+      "apiKey",
+      "event",
+      "excludeFromHistory",
+      "excludeInstructionsFromHistory",
+      "instructions",
+      "memoryKey",
+      "model",
+      "promptText",
+      "temperature",
+      "type"
+    ],
+    "shape": {
+      "type": "chatgpt",
+      "apiKey": "",
+      "event": "simple-prompt",
+      "model": "gpt-4-turbo-preview",
+      "temperature": "0.2",
+      "promptText": "<merge-field>",
+      "actionType": "custom",
+      "actionParams": {
+        "message": "",
+        "categories": [],
+        "length": "",
+        "from": "",
+        "to": "",
+        "memoryKeyToggle": true,
+        "memoryKeyType": "workflow",
+        "memoryKeyCustom": ""
+      },
+      "memoryKey": "workflow",
+      "excludeFromHistory": false,
+      "excludeInstructionsFromHistory": false,
+      "instructions": "<text>"
+    }
+  },
+  "remove_contact_tag": {
+    "kind": "action",
+    "count": 2,
+    "inWorkflows": 2,
+    "keys": [
+      "tags",
+      "type"
+    ],
+    "shape": {
+      "tags": [
+        "first whatsapp message"
+      ],
+      "type": "remove_contact_tag"
+    }
+  },
+  "workflow_split": {
+    "kind": "action",
+    "count": 2,
+    "inWorkflows": 2,
+    "keys": [
+      "cat",
+      "condition",
+      "extras",
+      "name",
+      "paths",
+      "transitions",
+      "type"
+    ],
+    "shape": {
+      "name": "Split",
+      "cat": "multi-path",
+      "transitions": [
+        {
+          "id": "<id>",
+          "name": "Path A 15 min wachten 5 % kans",
+          "condition": "Path A",
+          "conditionType": "default",
+          "isPrimaryBranch": false,
+          "description": "",
+          "attributes": {}
+        },
+        {
+          "id": "<id>",
+          "name": "Path B  1 uur wachten 15 % kans",
+          "condition": "Path B",
+          "conditionType": "default",
+          "isPrimaryBranch": false,
+          "description": "",
+          "attributes": {}
+        },
+        {
+          "id": "<id>",
+          "name": "Path C  3 uur wachten 25 % kans",
+          "condition": "Path C",
+          "conditionType": "default",
+          "isPrimaryBranch": false,
+          "description": "",
+          "attributes": {}
+        },
+        {
+          "id": "<id>",
+          "name": "Path D 8 uur wachten 30 % kans",
+          "condition": "Path D",
+          "conditionType": "default",
+          "isPrimaryBranch": false,
+          "description": "",
+          "attributes": {}
+        },
+        {
+          "id": "<id>",
+          "name": "Path E 23 uur wachten 25 % kans",
+          "condition": "Path E",
+          "conditionType": "default",
+          "isPrimaryBranch": false,
+          "description": "",
+          "attributes": {}
+        }
+      ],
+      "type": "workflow_split",
+      "paths": [
+        {
+          "name": "Path A 15 min wachten 5 % kans",
+          "id": "<id>"
+        },
+        {
+          "name": "Path B  1 uur wachten 15 % kans",
+          "id": "<id>"
+        },
+        {
+          "name": "Path C  3 uur wachten 25 % kans",
+          "id": "<id>"
+        },
+        {
+          "name": "Path D 8 uur wachten 30 % kans",
+          "id": "<id>"
+        },
+        {
+          "name": "Path E 23 uur wachten 25 % kans",
+          "id": "<id>"
+        }
+      ],
+      "condition": "random-split",
+      "extras": {
+        "weightDistribution": {
+          "<id-1>": 50,
+          "<id-2>": 50,
+          "<id-3>": 0,
+          "<id-4>": 0,
+          "<id-5>": 0
+        }
+      }
+    }
+  },
+  "respond_on_comment": {
+    "kind": "action",
+    "count": 2,
+    "inWorkflows": 2,
+    "keys": [
+      "commentResponse",
+      "likeComment"
+    ],
+    "shape": {
+      "commentResponse": [
+        "Thanks , check your dm's",
+        "Okay cool , I'l send it over in a minute",
+        "Boom , another one :). check your inbox",
+        "sending it in a sec, one moment",
+        "Link is coming your way , check dm's",
+        "allright , i'm on it .. 2 mins",
+        "it's commingg :).  one moment",
+        "allrigthy on my way , i'l send it"
+      ],
+      "likeComment": false
+    }
+  },
+  "send_whatsapp_message": {
+    "kind": "action",
+    "count": 2,
+    "inWorkflows": 2,
+    "keys": [
+      "message",
+      "template_id",
+      "type",
+      "wait_for_whatsapp_status",
+      "{{contact.name}}"
+    ],
+    "shape": {
+      "template_id": "<phone>",
+      "wait_for_whatsapp_status": true,
+      "message": "<merge-field>",
+      "{{contact.name}}": "<merge-field>",
+      "type": "send_whatsapp_message"
+    }
+  },
+  "add_to_affiliate_campaign": {
+    "kind": "action",
+    "count": 2,
+    "inWorkflows": 2,
+    "keys": [
+      "campaign_id",
+      "type"
+    ],
+    "shape": {
+      "campaign_id": "<id>",
+      "type": "add_to_affiliate_campaign"
+    }
+  },
+  "add_appointment_booking_ai_bot": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "first_message",
+      "no_confirmation_message",
+      "send_first_message",
+      "send_success_message",
+      "success_message",
+      "type"
+    ],
+    "shape": {
+      "send_first_message": true,
+      "type": "add_appointment_booking_ai_bot",
+      "no_confirmation_message": false,
+      "send_success_message": false,
+      "first_message": "<merge-field>",
+      "success_message": ""
+    }
+  },
+  "membership_grant_offer": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "type"
+    ],
+    "shape": {
+      "type": "membership_grant_offer"
+    }
+  },
+  "slack_message": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "action",
+      "channel",
+      "integration",
+      "text",
+      "type"
+    ],
+    "shape": {
+      "action": {
+        "id": "",
+        "name": ""
+      },
+      "integration": {
+        "id": "",
+        "name": "",
+        "idType": "altId"
+      },
+      "channel": {
+        "id": "",
+        "name": ""
+      },
+      "text": "",
+      "type": "slack_message"
+    }
+  },
+  "whatsapp_interactive_messages": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "__customInputs__"
+    ],
+    "shape": {
+      "__customInputs__": {}
+    }
+  },
+  "tiktok-dm": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "__customInputs__",
+      "tiktok_message",
+      "type"
+    ],
+    "shape": {
+      "tiktok_message": "<merge-field>",
+      "type": "tiktok-dm",
+      "__customInputs__": {}
+    }
+  },
+  "voicemail": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "attachment"
+    ],
+    "shape": {
+      "attachment": {
+        "url": "<url>",
+        "name": "ElevenLabs_2025-08-13T02_15_00.mp3",
+        "size": 0
+      }
+    }
+  },
+  "workflow_goal": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "action",
+      "op",
+      "segments",
+      "type"
+    ],
+    "shape": {
+      "op": "or",
+      "segments": [
+        {
+          "conditions": [
+            {
+              "goal_condition": "add_contact_tag",
+              "extras": {
+                "tags": [
+                  "replied with_ai demo"
+                ]
+              },
+              "id": "<id>"
+            }
+          ],
+          "op": "or"
+        }
+      ],
+      "type": "workflow_goal",
+      "action": "exit"
+    }
+  },
+  "event_start_date": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "event_start_type",
+      "type",
+      "value"
+    ],
+    "shape": {
+      "type": "event_start_date",
+      "event_start_type": "datetime",
+      "value": "2022-01-28T00:00:00+05:30"
+    }
+  },
+  "dnd_contact": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "dnd_contact",
+      "specific_channels",
+      "type"
+    ],
+    "shape": {
+      "type": "dnd_contact",
+      "dnd_contact": "enable_specific",
+      "specific_channels": [
+        "Email"
+      ]
+    }
+  },
+  "update_affiliate": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "affiliate_state",
+      "type"
+    ],
+    "shape": {
+      "affiliate_state": "active",
+      "type": "update_affiliate"
+    }
+  },
+  "update_contact_field": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "actionType",
+      "fields",
+      "type"
+    ],
+    "shape": {
+      "type": "update_contact_field",
+      "actionType": "update_field_data",
+      "fields": [
+        {
+          "field": "email",
+          "value": "<merge-field>",
+          "title": "Email",
+          "type": "string",
+          "date": ""
+        },
+        {
+          "field": "phone",
+          "value": "<merge-field>",
+          "title": "Phone",
+          "type": "phone",
+          "date": ""
+        },
+        {
+          "field": "firstName",
+          "value": "<merge-field>",
+          "title": "First Name",
+          "type": "string",
+          "date": ""
+        },
+        {
+          "field": "lastName",
+          "value": "<merge-field>",
+          "title": "Last Name",
+          "type": "string",
+          "date": ""
+        }
+      ]
+    }
+  },
+  "call": {
+    "kind": "action",
+    "count": 1,
+    "inWorkflows": 1,
+    "keys": [
+      "call_connect",
+      "disable_detect_voicemail",
+      "timeout",
+      "whisper_message"
+    ],
+    "shape": {
+      "timeout": 60,
+      "whisper_message": "<merge-field>",
+      "disable_detect_voicemail": false,
+      "call_connect": true
+    }
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "source": "client-app-automation-workflows bundle",
+  "extracted": "2026-06-21",
+  "count": 56,
+  "triggers": [
+    {
+      "type": "affiliate_created",
+      "titleKey": "affiliate_created",
+      "descriptionKey": "runs_when_a_new_affiliate_signs",
+      "icon": "ic:outline-handshake",
+      "beta": false
+    },
+    {
+      "type": "appointment",
+      "titleKey": "appointment_status",
+      "descriptionKey": "fires_on_status_change_booked_cancelled",
+      "icon": "heroicons-outline:calendar",
+      "beta": false
+    },
+    {
+      "type": "birthday_reminder",
+      "titleKey": "birthday_reminder",
+      "descriptionKey": "runs_on_each_contacts_birthday_at",
+      "icon": "heroicons-outline:cake",
+      "beta": false
+    },
+    {
+      "type": "call_status",
+      "titleKey": "call_details",
+      "descriptionKey": "fires_after_a_call_ends_with",
+      "icon": "heroicons-outline:phone",
+      "beta": false
+    },
+    {
+      "type": "category_completed",
+      "titleKey": "category_completed",
+      "descriptionKey": "activates_on_finishing_all_lessons_in",
+      "icon": "heroicons-outline:view-grid",
+      "beta": false
+    },
+    {
+      "type": "category_started",
+      "titleKey": "category_started",
+      "descriptionKey": "runs_when_a_learner_begins_a",
+      "icon": "heroicons-outline:view-grid",
+      "beta": false
+    },
+    {
+      "type": "contact_changed",
+      "titleKey": "contact_changed",
+      "descriptionKey": "fires_when_the_chosen_contact_fields",
+      "icon": "heroicons-outline:users",
+      "beta": false
+    },
+    {
+      "type": "contact_created",
+      "titleKey": "contact_created",
+      "descriptionKey": "activates_the_moment_a_new_contact",
+      "icon": "heroicons-outline:user-add",
+      "beta": false
+    },
+    {
+      "type": "contact_tag",
+      "titleKey": "contact_tag",
+      "descriptionKey": "runs_when_the_specified_tag_is",
+      "icon": "heroicons-outline:tag",
+      "beta": false
+    },
+    {
+      "type": "conv_ai_autonomous_trigger",
+      "titleKey": "conv_ai_autonomous_trigger",
+      "icon": "mage:stars-a",
+      "beta": true
+    },
+    {
+      "type": "conv_ai_trigger",
+      "titleKey": "conv_ai_trigger",
+      "icon": "mage:stars-a",
+      "beta": true
+    },
+    {
+      "type": "custom_date_reminder",
+      "titleKey": "custom_date_reminder",
+      "descriptionKey": "enrolls_contacts_on_a_date_stored",
+      "icon": "heroicons-outline:calendar",
+      "beta": false
+    },
+    {
+      "type": "custom_object_changed",
+      "titleKey": "object_changed",
+      "icon": "mingcute:edit-line",
+      "beta": false
+    },
+    {
+      "type": "custom_object_created",
+      "titleKey": "object_created",
+      "icon": "gridicons:create",
+      "beta": false
+    },
+    {
+      "type": "customer_appointment",
+      "titleKey": "customer_booked_appointment",
+      "descriptionKey": "activates_when_a_customer_books_via",
+      "icon": "bx:calendar-check",
+      "beta": false
+    },
+    {
+      "type": "customer_reply",
+      "titleKey": "customer_replied",
+      "descriptionKey": "runs_when_a_customer_replies_to",
+      "icon": "heroicons-outline:chat-alt-2",
+      "beta": false
+    },
+    {
+      "type": "dnd_contact",
+      "titleKey": "contact_dnd",
+      "descriptionKey": "triggers_when_donotdisturb_is_enabled_or",
+      "icon": "heroicons-outline:x-circle",
+      "beta": false
+    },
+    {
+      "type": "facebook_comment_on_post",
+      "titleKey": "facebook_comment_on_post",
+      "descriptionKey": "fires_on_new_comments_on_the",
+      "icon": "ri:messenger-fill",
+      "beta": false
+    },
+    {
+      "type": "facebook_lead_gen",
+      "titleKey": "facebook_lead_form_submitted",
+      "descriptionKey": "fires_each_time_your_fb_lead",
+      "icon": "heroicons-outline:clipboard-list",
+      "beta": false
+    },
+    {
+      "type": "form_submission",
+      "titleKey": "form_submitted",
+      "descriptionKey": "activates_upon_submission_of_the_chosen",
+      "icon": "heroicons-outline:clipboard-list",
+      "beta": false
+    },
+    {
+      "type": "ig_comment_on_post",
+      "titleKey": "instagram_comment_on_post",
+      "descriptionKey": "activates_upon_ig_post_comment_from",
+      "icon": "ri:instagram-fill",
+      "beta": false
+    },
+    {
+      "type": "inbound_trigger",
+      "titleKey": "inbound_trigger",
+      "descriptionKey": "trigger_description_inbound_trigger",
+      "icon": "heroicons-outline:inbox",
+      "beta": false
+    },
+    {
+      "type": "inbound_webhook",
+      "titleKey": "inbound_webhook",
+      "descriptionKey": "starts_the_workflow_when_an_external",
+      "icon": "heroicons-solid:rss",
+      "beta": false
+    },
+    {
+      "type": "invoice",
+      "titleKey": "invoice",
+      "descriptionKey": "fires_on_invoice_creation_send_or",
+      "icon": "la:file-invoice-dollar",
+      "beta": false
+    },
+    {
+      "type": "ivr_incoming_call",
+      "titleKey": "start_ivr_trigger",
+      "descriptionKey": "runs_when_your_ivr_receives_an",
+      "icon": "whh:circlecalloutgoing",
+      "beta": false
+    },
+    {
+      "type": "lesson_completed",
+      "titleKey": "lesson_completed",
+      "descriptionKey": "runs_when_the_lessons_completion_criteria",
+      "icon": "heroicons-outline:check-circle",
+      "beta": false
+    },
+    {
+      "type": "lesson_started",
+      "titleKey": "lesson_started",
+      "descriptionKey": "fires_when_a_lesson_is_opened",
+      "icon": "heroicons-outline:check-circle",
+      "beta": false
+    },
+    {
+      "type": "mailgun_email_event",
+      "titleKey": "email_events",
+      "descriptionKey": "triggers_on_open_click_bounce_or",
+      "icon": "heroicons-outline:mail",
+      "beta": false
+    },
+    {
+      "type": "membership_contact_created",
+      "titleKey": "membership_new_signup",
+      "descriptionKey": "activates_when_a_user_signs_up",
+      "icon": "ant-design:user-add-outlined",
+      "beta": false
+    },
+    {
+      "type": "note_add",
+      "titleKey": "note_added",
+      "descriptionKey": "fires_whenever_a_new_note_is",
+      "icon": "heroicons-outline:document",
+      "beta": false
+    },
+    {
+      "type": "note_changed",
+      "titleKey": "note_changed",
+      "descriptionKey": "activates_when_an_existing_note_is",
+      "icon": "heroicons-outline:document-duplicate",
+      "beta": false
+    },
+    {
+      "type": "offer_access_granted",
+      "titleKey": "offer_access_granted",
+      "descriptionKey": "fires_when_a_user_gains_access_to_offer",
+      "icon": "ic:outline-bookmark-add",
+      "beta": false
+    },
+    {
+      "type": "offer_access_removed",
+      "titleKey": "offer_access_removed",
+      "descriptionKey": "activates_when_a_user_loses_access",
+      "icon": "ic:outline-bookmark-remove",
+      "beta": false
+    },
+    {
+      "type": "opportunity_changed",
+      "titleKey": "opportunity_changed",
+      "descriptionKey": "fires_on_field_updates_within_an",
+      "icon": "heroicons-outline:switch-horizontal",
+      "beta": false
+    },
+    {
+      "type": "opportunity_created",
+      "titleKey": "opportunity_created",
+      "descriptionKey": "runs_at_the_moment_a_new",
+      "icon": "heroicons-outline:switch-horizontal",
+      "beta": false
+    },
+    {
+      "type": "opportunity_decay",
+      "titleKey": "stale_opportunities",
+      "descriptionKey": "triggers_opportunities_idle_longer_than_x",
+      "icon": "fa-solid:thermometer-empty",
+      "beta": false
+    },
+    {
+      "type": "opportunity_status_changed",
+      "titleKey": "opportunity_status_changed",
+      "descriptionKey": "triggers_when_an_opportunitys_status_is",
+      "icon": "heroicons-outline:switch-horizontal",
+      "beta": false
+    },
+    {
+      "type": "order_submission",
+      "titleKey": "order_submitted",
+      "descriptionKey": "fires_after_checkout_completion_in_funnelstore",
+      "icon": "heroicons-outline:clipboard-list",
+      "beta": false
+    },
+    {
+      "type": "payment_received",
+      "titleKey": "payment_received",
+      "descriptionKey": "activates_when_a_payment_record_posts",
+      "icon": "heroicons-outline:clipboard-list",
+      "beta": false
+    },
+    {
+      "type": "pipeline_stage_updated",
+      "titleKey": "pipeline_stage_changed",
+      "descriptionKey": "activates_when_an_opportunity_moves_pipeline",
+      "icon": "heroicons-outline:refresh",
+      "beta": false
+    },
+    {
+      "type": "product_access_granted",
+      "titleKey": "product_access_granted",
+      "descriptionKey": "runs_when_a_product_is_granted",
+      "icon": "heroicons-outline:check",
+      "beta": false
+    },
+    {
+      "type": "product_access_removed",
+      "titleKey": "product_access_removed",
+      "descriptionKey": "fires_on_product_access_revocation",
+      "icon": "heroicons-outline:trash",
+      "beta": false
+    },
+    {
+      "type": "product_completed",
+      "titleKey": "product_completed",
+      "descriptionKey": "fires_when_all_modules_of_a",
+      "icon": "heroicons-outline:check-circle",
+      "beta": false
+    },
+    {
+      "type": "product_started",
+      "titleKey": "product_started",
+      "descriptionKey": "activates_when_first_module_of_a",
+      "icon": "heroicons-outline:check-circle",
+      "beta": false
+    },
+    {
+      "type": "shopify_abandoned_cart",
+      "titleKey": "abandoned_checkout",
+      "descriptionKey": "activates_when_a_cart_is_left",
+      "icon": "mdi:cart-remove",
+      "beta": false
+    },
+    {
+      "type": "shopify_order_fulfilled",
+      "titleKey": "order_fulfilled",
+      "descriptionKey": "activates_when_an_order_is_marked",
+      "icon": "mdi:cart-check",
+      "beta": false
+    },
+    {
+      "type": "shopify_order_placed",
+      "titleKey": "order_placed",
+      "descriptionKey": "fires_on_new_order_creation_in",
+      "icon": "heroicons-outline:check",
+      "beta": false
+    },
+    {
+      "type": "survey_submission",
+      "titleKey": "survey_submitted",
+      "descriptionKey": "fires_when_the_contact_completes_the",
+      "icon": "heroicons-outline:clipboard-list",
+      "beta": false
+    },
+    {
+      "type": "task_added",
+      "titleKey": "task_added",
+      "descriptionKey": "triggers_when_a_task_is_created",
+      "icon": "heroicons-outline:check",
+      "beta": false
+    },
+    {
+      "type": "task_due_date_reminder",
+      "titleKey": "task_reminder",
+      "descriptionKey": "runs_at_the_reminder_time_of",
+      "icon": "heroicons-outline:bell",
+      "beta": false
+    },
+    {
+      "type": "tik_tok_form_submitted",
+      "titleKey": "tiktok_form_submitted",
+      "descriptionKey": "activates_when_a_tiktok_leadgen_form",
+      "icon": "ic:baseline-tiktok",
+      "beta": false
+    },
+    {
+      "type": "trigger_link",
+      "titleKey": "trigger_link_clicked",
+      "descriptionKey": "runs_when_the_tracked_link_in",
+      "icon": "heroicons-outline:cursor-click",
+      "beta": false
+    },
+    {
+      "type": "two_step_form_submission",
+      "titleKey": "order_form_submission",
+      "descriptionKey": "runs_when_an_order_form_is",
+      "icon": "heroicons-outline:clipboard-list",
+      "beta": false
+    },
+    {
+      "type": "user_log_in",
+      "titleKey": "user_login",
+      "descriptionKey": "triggers_on_each_successful_portal_login",
+      "icon": "heroicons-outline:user",
+      "beta": false
+    },
+    {
+      "type": "validation_error",
+      "titleKey": "number_validation",
+      "descriptionKey": "fires_after_a_phone_number_passes",
+      "icon": "heroicons-outline:exclamation",
+      "beta": false
+    },
+    {
+      "type": "video_event",
+      "titleKey": "video_tracking",
+      "descriptionKey": "triggers_when_a_contact_reaches_the",
+      "icon": "clarity:video-gallery-line",
+      "beta": false
+    }
+  ]
+}

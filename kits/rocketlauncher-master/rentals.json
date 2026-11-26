@@ -1,0 +1,586 @@
+{
+  "type": "rentals",
+  "count": 12,
+  "items": [
+    {
+      "kind": "category",
+      "industryType": "rental",
+      "_id": "6a4536afc7b9373d55c1e7e4",
+      "isActive": true,
+      "slug": "signature-suites",
+      "name": "Signature Suites",
+      "description": "Burj Al Arab Jumeirah — Signature Suites",
+      "locationId": "@@LOCATION_ID@@",
+      "isSystemGenerated": false,
+      "images": []
+    },
+    {
+      "kind": "category",
+      "industryType": "rental",
+      "_id": "6a4536afe1334017ae6f50cd",
+      "isActive": true,
+      "slug": "two-three-bedroom-suites",
+      "name": "Two & Three-Bedroom Suites",
+      "description": "Burj Al Arab Jumeirah — Two & Three-Bedroom Suites",
+      "locationId": "@@LOCATION_ID@@",
+      "isSystemGenerated": false,
+      "images": []
+    },
+    {
+      "kind": "category",
+      "industryType": "rental",
+      "_id": "6a4536ae320c202e23dc22f0",
+      "isActive": true,
+      "slug": "one-bedroom-suites",
+      "name": "One-Bedroom Suites",
+      "description": "Burj Al Arab Jumeirah — One-Bedroom Suites",
+      "locationId": "@@LOCATION_ID@@",
+      "isSystemGenerated": false,
+      "images": []
+    },
+    {
+      "kind": "service",
+      "industryType": "rental",
+      "serviceDuration": 30,
+      "serviceDurationUnit": "day",
+      "countAvailableDaysOnly": false,
+      "_id": "6a4536b363c27e4f05dfe8cc",
+      "isActive": true,
+      "isPrivate": false,
+      "name": "Presidential Suite",
+      "slug": "presidential-suite",
+      "description": "<div style=\"max-width:760px;font-family:-apple-system,Segoe UI,Roboto,sans-serif;color:#0d1b2a\">\n  <div style=\"font:600 13px/1 -apple-system;letter-spacing:.14em;text-transform:uppercase;color:#b8912f;margin-bottom:6px\">Burj Al Arab Jumeirah &middot; Dubai, United Arab Emirates</div>\n  <p style=\"font-size:17px;line-height:1.6;margin:0 0 14px\"><b style=\"color:#0a2a5e\">The crown of the hotel — with a private pool in the sky.</b> A 667 m² signature suite with its own infinity pool, sauna and sitting rooms suspended high above the Arabian Gulf.</p>\n  <div style=\"margin:0 0 20px\"><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">📐 667 m² · 7.180 ft²</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">👥 Sleeps 6</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛏️ 2 bedrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛁 4 bathrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🌊 Arabian Gulf view</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🧑‍✈️ 24/7 butler</span></div>\n\n  <div style=\"background:linear-gradient(135deg,#0a2a5e,#b8912f);border-radius:18px;padding:22px 24px;color:#fff;box-shadow:0 14px 34px rgba(10,42,94,.28);margin:0 0 22px\">\n    <div style=\"font:700 18px/1.2 -apple-system;margin-bottom:12px\">Why book this suite</div>\n    <div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>667 m² signature suite with a private sky pool</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Two king bedrooms + two living rooms with sofa beds</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>In-suite sauna, soundproofing and marble bathrooms</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Hermès amenities and a 24-hour personal butler</span></div>\n  </div>\n\n  <div style=\"font:700 17px/1 -apple-system;color:#0a2a5e;margin:0 0 10px\">What’s included</div>\n  <div style=\"margin:0 0 22px\"><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Luxurious <b>Hermès</b> bathroom amenities</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>World-class <b>24-hour butler</b> service</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Chauffeur-driven <b>Rolls-Royce</b> house fleet</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Exclusive access to <b>Sal</b> &amp; <b>Summersalt Beach Club</b></div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Full access to <b>Talise Spa</b> &amp; private beach</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Professional wardrobe packing &amp; shoeshine</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Signature welcome drink &amp; amenity on arrival</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary buggy service between resorts</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Access to Madinat Jumeirah kids’ club</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary high-speed Wi-Fi</div></div>\n\n  <div style=\"background:#0d1b2a;border-radius:16px;padding:20px 24px;text-align:center;color:#fff\">\n    <div style=\"font:700 19px/1.3 -apple-system;color:#e6c463\">Presidential Suite</div>\n    <div style=\"font-size:14px;opacity:.85;margin-top:5px\">667 m² of duplex luxury &middot; from <b>$14.000</b> / night &middot; 5★ &middot; 9.3/10 Wonderful (1.424 reviews)</div>\n  </div>\n</div>",
+      "coverImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/798798983.jpg?k=c64e11f313adb996a3e42293c23fe188af65cdff92c1027c337146d5f0bf0f2d&o=",
+      "bookingUnit": "day",
+      "quantity": 2,
+      "maxQuantity": 2,
+      "hasQuantityEnabled": true,
+      "images": [
+        {
+          "_id": "6a4536b363c27e6701dfe8cd",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/798798983.jpg?k=c64e11f313adb996a3e42293c23fe188af65cdff92c1027c337146d5f0bf0f2d&o=",
+          "name": "Image 1",
+          "position": 0
+        },
+        {
+          "_id": "6a4536b363c27e5e53dfe8ce",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/798816645.jpg?k=1ffda233d1e81388ce3ab0b9878be4a87d2200555aad4b021cf9f960b8cfd680&o=",
+          "name": "Image 2",
+          "position": 1
+        },
+        {
+          "_id": "6a4536b363c27e052edfe8cf",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/798816999.jpg?k=1e2cd04614b48917382b80b23f1ba7402ee847e33d0df5fd6b008a665261710f&o=",
+          "name": "Image 3",
+          "position": 2
+        },
+        {
+          "_id": "6a4536b363c27e8052dfe8d0",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/798823701.jpg?k=48d22751b0df7a08c2229f81fe6373ea9137c70bf3bb8bf57479580c2205d0ee&o=",
+          "name": "Image 4",
+          "position": 3
+        },
+        {
+          "_id": "6a4536b363c27e5fcddfe8d1",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/798816608.jpg?k=5c75c63d4b177a5136180314f537c0eb5b1e9cd49b8c63e057659dbb59b0c752&o=",
+          "name": "Image 5",
+          "position": 4
+        },
+        {
+          "_id": "6a4536b363c27e0f5ddfe8d2",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/798823749.jpg?k=6c40ee41c4a9e26ab620bdaa1cfdfe6d8443e72d7a66b6401ebfab2f8d0f9f47&o=",
+          "name": "Image 6",
+          "position": 5
+        }
+      ],
+      "bookingPeriodType": "date-time-selection",
+      "serviceCategoryId": "6a4536afc7b9373d55c1e7e4",
+      "payment": {
+        "amount": 14000,
+        "description": ""
+      },
+      "intermission": [],
+      "variantName": "Regular",
+      "isVariantsEnabled": false,
+      "productId": "6a4536b3c8e4bbdccd6775bc",
+      "teamMembers": [],
+      "isServiceAvailable": false
+    },
+    {
+      "kind": "service",
+      "industryType": "rental",
+      "serviceDuration": 30,
+      "serviceDurationUnit": "day",
+      "countAvailableDaysOnly": false,
+      "_id": "6a4536b2749c3f56d5748e29",
+      "isActive": true,
+      "isPrivate": false,
+      "name": "Duplex Club Suite",
+      "slug": "duplex-club-suite",
+      "description": "<div style=\"max-width:760px;font-family:-apple-system,Segoe UI,Roboto,sans-serif;color:#0d1b2a\">\n  <div style=\"font:600 13px/1 -apple-system;letter-spacing:.14em;text-transform:uppercase;color:#b8912f;margin-bottom:6px\">Burj Al Arab Jumeirah &middot; Dubai, United Arab Emirates</div>\n  <p style=\"font-size:17px;line-height:1.6;margin:0 0 14px\"><b style=\"color:#0a2a5e\">The club-level duplex with elevated privileges.</b> A 330 m² one-bedroom duplex with a dramatic double-height lounge and the full suite of Burj Al Arab club benefits.</p>\n  <div style=\"margin:0 0 20px\"><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">📐 330 m² · 3.552 ft²</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">👥 Sleeps 4</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛏️ 1 bedroom</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛁 2 bathrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🌊 Arabian Gulf view</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🧑‍✈️ 24/7 butler</span></div>\n\n  <div style=\"background:linear-gradient(135deg,#0a2a5e,#b8912f);border-radius:18px;padding:22px 24px;color:#fff;box-shadow:0 14px 34px rgba(10,42,94,.28);margin:0 0 22px\">\n    <div style=\"font:700 18px/1.2 -apple-system;margin-bottom:12px\">Why book this suite</div>\n    <div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>330 m² duplex with double-height living room</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>King bedroom + generous lounge and dining area</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Spa-tub bathroom, walk-in closet, minibar</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Hermès amenities and a 24-hour personal butler</span></div>\n  </div>\n\n  <div style=\"font:700 17px/1 -apple-system;color:#0a2a5e;margin:0 0 10px\">What’s included</div>\n  <div style=\"margin:0 0 22px\"><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Luxurious <b>Hermès</b> bathroom amenities</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>World-class <b>24-hour butler</b> service</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Chauffeur-driven <b>Rolls-Royce</b> house fleet</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Exclusive access to <b>Sal</b> &amp; <b>Summersalt Beach Club</b></div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Full access to <b>Talise Spa</b> &amp; private beach</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Professional wardrobe packing &amp; shoeshine</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Signature welcome drink &amp; amenity on arrival</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary buggy service between resorts</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Access to Madinat Jumeirah kids’ club</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary high-speed Wi-Fi</div></div>\n\n  <div style=\"background:#0d1b2a;border-radius:16px;padding:20px 24px;text-align:center;color:#fff\">\n    <div style=\"font:700 19px/1.3 -apple-system;color:#e6c463\">Duplex Club Suite</div>\n    <div style=\"font-size:14px;opacity:.85;margin-top:5px\">330 m² of duplex luxury &middot; from <b>$2.900</b> / night &middot; 5★ &middot; 9.3/10 Wonderful (1.424 reviews)</div>\n  </div>\n</div>",
+      "coverImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457378844.jpg?k=1a62a6d7c6dcd325788de0980115dedb8a838f1834ccb296a11c78f6c13ad4ea&o=",
+      "bookingUnit": "day",
+      "quantity": 12,
+      "maxQuantity": 12,
+      "hasQuantityEnabled": true,
+      "images": [
+        {
+          "_id": "6a4536b2749c3f0b57748e2a",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457378844.jpg?k=1a62a6d7c6dcd325788de0980115dedb8a838f1834ccb296a11c78f6c13ad4ea&o=",
+          "name": "Image 1",
+          "position": 0
+        },
+        {
+          "_id": "6a4536b2749c3fe7b5748e2b",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457378800.jpg?k=60fb55d63281d829b8e9aac9723b5e660f1e45066988bbf8907d94332f948a80&o=",
+          "name": "Image 2",
+          "position": 1
+        },
+        {
+          "_id": "6a4536b2749c3fd002748e2c",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457378836.jpg?k=2aa9765c17adb99e4d10a1a50ea2e29ef43dec0bd15e64e95d49e253c06c6543&o=",
+          "name": "Image 3",
+          "position": 2
+        },
+        {
+          "_id": "6a4536b2749c3f8163748e2d",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457378849.jpg?k=39ce752f0ffe6fbea857186bc98d4ae80ee15e370e39027a655f550fc536b7fc&o=",
+          "name": "Image 4",
+          "position": 3
+        },
+        {
+          "_id": "6a4536b2749c3f81ce748e2e",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457378862.jpg?k=20a68abfd1613da8b95c0bdf3f0f34761820f2971f581fb26bd8eb94b7b68823&o=",
+          "name": "Image 5",
+          "position": 4
+        }
+      ],
+      "bookingPeriodType": "date-time-selection",
+      "serviceCategoryId": "6a4536afc7b9373d55c1e7e4",
+      "payment": {
+        "amount": 2900,
+        "description": ""
+      },
+      "intermission": [],
+      "variantName": "Regular",
+      "isVariantsEnabled": false,
+      "productId": "6a4536b2176770942fd4a3f2",
+      "teamMembers": [],
+      "isServiceAvailable": false
+    },
+    {
+      "kind": "service",
+      "industryType": "rental",
+      "serviceDuration": 30,
+      "serviceDurationUnit": "day",
+      "countAvailableDaysOnly": false,
+      "_id": "6a4536b22b5dc69394aaf09f",
+      "isActive": true,
+      "isPrivate": false,
+      "name": "Duplex Diplomatic Three-Bedroom Suite",
+      "slug": "duplex-diplomatic-three-bedroom-suite",
+      "description": "<div style=\"max-width:760px;font-family:-apple-system,Segoe UI,Roboto,sans-serif;color:#0d1b2a\">\n  <div style=\"font:600 13px/1 -apple-system;letter-spacing:.14em;text-transform:uppercase;color:#b8912f;margin-bottom:6px\">Burj Al Arab Jumeirah &middot; Dubai, United Arab Emirates</div>\n  <p style=\"font-size:17px;line-height:1.6;margin:0 0 14px\"><b style=\"color:#0a2a5e\">A 670 m² private residence with its own kitchen.</b> Three king/twin bedrooms, four bathrooms, a full kitchen and a dining hall — the suite heads of state actually book.</p>\n  <div style=\"margin:0 0 20px\"><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">📐 670 m² · 7.212 ft²</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">👥 Sleeps 8</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛏️ 3 bedrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛁 4 bathrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🌊 Arabian Gulf view</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🧑‍✈️ 24/7 butler</span></div>\n\n  <div style=\"background:linear-gradient(135deg,#0a2a5e,#b8912f);border-radius:18px;padding:22px 24px;color:#fff;box-shadow:0 14px 34px rgba(10,42,94,.28);margin:0 0 22px\">\n    <div style=\"font:700 18px/1.2 -apple-system;margin-bottom:12px\">Why book this suite</div>\n    <div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>670 m² duplex residence — sleeps up to 8</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Three bedrooms, four bathrooms, private kitchen</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Formal dining hall and grand double-height lounge</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Hermès amenities and a 24-hour personal butler</span></div>\n  </div>\n\n  <div style=\"font:700 17px/1 -apple-system;color:#0a2a5e;margin:0 0 10px\">What’s included</div>\n  <div style=\"margin:0 0 22px\"><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Luxurious <b>Hermès</b> bathroom amenities</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>World-class <b>24-hour butler</b> service</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Chauffeur-driven <b>Rolls-Royce</b> house fleet</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Exclusive access to <b>Sal</b> &amp; <b>Summersalt Beach Club</b></div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Full access to <b>Talise Spa</b> &amp; private beach</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Professional wardrobe packing &amp; shoeshine</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Signature welcome drink &amp; amenity on arrival</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary buggy service between resorts</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Access to Madinat Jumeirah kids’ club</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary high-speed Wi-Fi</div></div>\n\n  <div style=\"background:#0d1b2a;border-radius:16px;padding:20px 24px;text-align:center;color:#fff\">\n    <div style=\"font:700 19px/1.3 -apple-system;color:#e6c463\">Duplex Diplomatic Three-Bedroom Suite</div>\n    <div style=\"font-size:14px;opacity:.85;margin-top:5px\">670 m² of duplex luxury &middot; from <b>$9.500</b> / night &middot; 5★ &middot; 9.3/10 Wonderful (1.424 reviews)</div>\n  </div>\n</div>",
+      "coverImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457376583.jpg?k=4f1243a3db3940d6f2b2ffdf08107e9fe0bdcc3e5f1f1b0b0e0eff34a0b90ce0&o=",
+      "bookingUnit": "day",
+      "quantity": 4,
+      "maxQuantity": 4,
+      "hasQuantityEnabled": true,
+      "images": [
+        {
+          "_id": "6a4536b22b5dc67c3caaf0a0",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457376583.jpg?k=4f1243a3db3940d6f2b2ffdf08107e9fe0bdcc3e5f1f1b0b0e0eff34a0b90ce0&o=",
+          "name": "Image 1",
+          "position": 0
+        },
+        {
+          "_id": "6a4536b22b5dc683cfaaf0a1",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457376645.jpg?k=3c4450a8f87605f180624229ed4d1622c667179a452648ca7f4e2518826e558d&o=",
+          "name": "Image 2",
+          "position": 1
+        },
+        {
+          "_id": "6a4536b22b5dc6a97baaf0a2",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457376605.jpg?k=cb7b0b4f13ccd1fadaf93a8b5f3fd0e77ae54fc9c28859b37a765f0aef23f376&o=",
+          "name": "Image 3",
+          "position": 2
+        },
+        {
+          "_id": "6a4536b22b5dc6ae51aaf0a3",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457377719.jpg?k=edb9c9846f4e2685cc3876f245eb7ccfaf14eb4ca8f528340b4bb099ec52ca84&o=",
+          "name": "Image 4",
+          "position": 3
+        },
+        {
+          "_id": "6a4536b22b5dc6556aaaf0a4",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457376693.jpg?k=707e59e00dd09c3b6a7dd4a2a3bf5388f8c4cd17c1008358d965a935c7a449f6&o=",
+          "name": "Image 5",
+          "position": 4
+        },
+        {
+          "_id": "6a4536b22b5dc64fbdaaf0a5",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457364096.jpg?k=4c361eada7cd3ddb522dea99bac0c6a69438b2b8f1c286b27b3d237f8dc59b8c&o=",
+          "name": "Image 6",
+          "position": 5
+        },
+        {
+          "_id": "6a4536b22b5dc67597aaf0a6",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/200179789.jpg?k=b7d5d08d4523a8fbce65cf35e6965222a4a331739ced0d11cdb215d4ee456e7a&o=",
+          "name": "Image 7",
+          "position": 6
+        },
+        {
+          "_id": "6a4536b22b5dc64ca3aaf0a7",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/200179782.jpg?k=ab5193bbe12e230a9a5f8cea8efe7b8588c8323cb324a6d051e8965df36f9aea&o=",
+          "name": "Image 8",
+          "position": 7
+        }
+      ],
+      "bookingPeriodType": "date-time-selection",
+      "serviceCategoryId": "6a4536afe1334017ae6f50cd",
+      "payment": {
+        "amount": 9500,
+        "description": ""
+      },
+      "intermission": [],
+      "variantName": "Regular",
+      "isVariantsEnabled": false,
+      "productId": "6a4536b2c8e4bb4f5767757a",
+      "teamMembers": [],
+      "isServiceAvailable": false
+    },
+    {
+      "kind": "service",
+      "industryType": "rental",
+      "serviceDuration": 30,
+      "serviceDurationUnit": "day",
+      "countAvailableDaysOnly": false,
+      "_id": "6a4536b12840343243eee32e",
+      "isActive": true,
+      "isPrivate": false,
+      "name": "Duplex Sky Two-Bedroom Suite — High Floor",
+      "slug": "duplex-sky-two-bedroom-suite-high-floor",
+      "description": "<div style=\"max-width:760px;font-family:-apple-system,Segoe UI,Roboto,sans-serif;color:#0d1b2a\">\n  <div style=\"font:600 13px/1 -apple-system;letter-spacing:.14em;text-transform:uppercase;color:#b8912f;margin-bottom:6px\">Burj Al Arab Jumeirah &middot; Dubai, United Arab Emirates</div>\n  <p style=\"font-size:17px;line-height:1.6;margin:0 0 14px\"><b style=\"color:#0a2a5e\">Two bedrooms at the very top of the sail.</b> The 335 m² two-bedroom duplex on the hotel’s highest floors — the most coveted family address in Dubai.</p>\n  <div style=\"margin:0 0 20px\"><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">📐 335 m² · 3.606 ft²</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">👥 Sleeps 6</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛏️ 2 bedrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛁 3 bathrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🌊 Arabian Gulf view</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🧑‍✈️ 24/7 butler</span></div>\n\n  <div style=\"background:linear-gradient(135deg,#0a2a5e,#b8912f);border-radius:18px;padding:22px 24px;color:#fff;box-shadow:0 14px 34px rgba(10,42,94,.28);margin:0 0 22px\">\n    <div style=\"font:700 18px/1.2 -apple-system;margin-bottom:12px\">Why book this suite</div>\n    <div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>High-floor 335 m² duplex — sleeps up to 6</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>King master + twin bedroom + expansive lounge</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Three spa-tub bathrooms and executive lounge access</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Hermès amenities and a 24-hour personal butler</span></div>\n  </div>\n\n  <div style=\"font:700 17px/1 -apple-system;color:#0a2a5e;margin:0 0 10px\">What’s included</div>\n  <div style=\"margin:0 0 22px\"><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Luxurious <b>Hermès</b> bathroom amenities</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>World-class <b>24-hour butler</b> service</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Chauffeur-driven <b>Rolls-Royce</b> house fleet</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Exclusive access to <b>Sal</b> &amp; <b>Summersalt Beach Club</b></div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Full access to <b>Talise Spa</b> &amp; private beach</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Professional wardrobe packing &amp; shoeshine</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Signature welcome drink &amp; amenity on arrival</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary buggy service between resorts</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Access to Madinat Jumeirah kids’ club</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary high-speed Wi-Fi</div></div>\n\n  <div style=\"background:#0d1b2a;border-radius:16px;padding:20px 24px;text-align:center;color:#fff\">\n    <div style=\"font:700 19px/1.3 -apple-system;color:#e6c463\">Duplex Sky Two-Bedroom Suite — High Floor</div>\n    <div style=\"font-size:14px;opacity:.85;margin-top:5px\">335 m² of duplex luxury &middot; from <b>$3.950</b> / night &middot; 5★ &middot; 9.3/10 Wonderful (1.424 reviews)</div>\n  </div>\n</div>",
+      "coverImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457373786.jpg?k=412cff27e6e02e3a541e7bed43f178100e77e3c73f6e7bae8117a484b909fe75&o=",
+      "bookingUnit": "day",
+      "quantity": 18,
+      "maxQuantity": 18,
+      "hasQuantityEnabled": true,
+      "images": [
+        {
+          "_id": "6a4536b12840341880eee32f",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457373786.jpg?k=412cff27e6e02e3a541e7bed43f178100e77e3c73f6e7bae8117a484b909fe75&o=",
+          "name": "Image 1",
+          "position": 0
+        },
+        {
+          "_id": "6a4536b1284034c140eee330",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457380363.jpg?k=0733f690805107b77eb2272974780a18e70bedf65da72315339a094a39b9acae&o=",
+          "name": "Image 2",
+          "position": 1
+        },
+        {
+          "_id": "6a4536b1284034d361eee331",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457373656.jpg?k=1a2252a1ffdf0e05746c7d38606d01d985f6c692791afaedb7422779d8066d38&o=",
+          "name": "Image 3",
+          "position": 2
+        },
+        {
+          "_id": "6a4536b1284034ed3deee332",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457374277.jpg?k=4ef3557833bbcdfdbe0989ecf06ed80ec95541e1a3fd23da6bc85e378a5860e7&o=",
+          "name": "Image 4",
+          "position": 3
+        },
+        {
+          "_id": "6a4536b1284034f989eee333",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457374280.jpg?k=1f3f6e74c997008943f9ef6ae9a6bd130ff98aa112bbac63f3a3481735d2ca37&o=",
+          "name": "Image 5",
+          "position": 4
+        },
+        {
+          "_id": "6a4536b1284034b838eee334",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457373813.jpg?k=761463d270755e198183d577615b86937b67ed0765b5ba1da56cd6605be1b741&o=",
+          "name": "Image 6",
+          "position": 5
+        },
+        {
+          "_id": "6a4536b12840343b63eee335",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/200740570.jpg?k=501b9a561ff0dab6fb9935ffc36d011d029fda8db8983843138690548382acc5&o=",
+          "name": "Image 7",
+          "position": 6
+        }
+      ],
+      "bookingPeriodType": "date-time-selection",
+      "serviceCategoryId": "6a4536afe1334017ae6f50cd",
+      "payment": {
+        "amount": 3950,
+        "description": ""
+      },
+      "intermission": [],
+      "variantName": "Regular",
+      "isVariantsEnabled": false,
+      "productId": "6a4536b2c03e35c9bb4f220c",
+      "teamMembers": [],
+      "isServiceAvailable": false
+    },
+    {
+      "kind": "service",
+      "industryType": "rental",
+      "serviceDuration": 30,
+      "serviceDurationUnit": "day",
+      "countAvailableDaysOnly": false,
+      "_id": "6a4536b1a2b21f8da7dfc154",
+      "isActive": true,
+      "isPrivate": false,
+      "name": "Duplex Two-Bedroom Suite",
+      "slug": "duplex-two-bedroom-suite",
+      "description": "<div style=\"max-width:760px;font-family:-apple-system,Segoe UI,Roboto,sans-serif;color:#0d1b2a\">\n  <div style=\"font:600 13px/1 -apple-system;letter-spacing:.14em;text-transform:uppercase;color:#b8912f;margin-bottom:6px\">Burj Al Arab Jumeirah &middot; Dubai, United Arab Emirates</div>\n  <p style=\"font-size:17px;line-height:1.6;margin:0 0 14px\"><b style=\"color:#0a2a5e\">A duplex apartment in the sky for the whole family.</b> A king master, a twin second bedroom and a grand living room — 335 m² of space with three marble bathrooms and endless sea.</p>\n  <div style=\"margin:0 0 20px\"><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">📐 335 m² · 3.606 ft²</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">👥 Sleeps 6</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛏️ 2 bedrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛁 3 bathrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🌊 Arabian Gulf view</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🧑‍✈️ 24/7 butler</span></div>\n\n  <div style=\"background:linear-gradient(135deg,#0a2a5e,#b8912f);border-radius:18px;padding:22px 24px;color:#fff;box-shadow:0 14px 34px rgba(10,42,94,.28);margin:0 0 22px\">\n    <div style=\"font:700 18px/1.2 -apple-system;margin-bottom:12px\">Why book this suite</div>\n    <div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>335 m² duplex — sleeps up to 6 guests</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>King master + twin bedroom + living room with sofa bed</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Three private bathrooms, each with a spa tub</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Hermès amenities and a 24-hour personal butler</span></div>\n  </div>\n\n  <div style=\"font:700 17px/1 -apple-system;color:#0a2a5e;margin:0 0 10px\">What’s included</div>\n  <div style=\"margin:0 0 22px\"><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Luxurious <b>Hermès</b> bathroom amenities</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>World-class <b>24-hour butler</b> service</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Chauffeur-driven <b>Rolls-Royce</b> house fleet</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Exclusive access to <b>Sal</b> &amp; <b>Summersalt Beach Club</b></div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Full access to <b>Talise Spa</b> &amp; private beach</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Professional wardrobe packing &amp; shoeshine</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Signature welcome drink &amp; amenity on arrival</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary buggy service between resorts</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Access to Madinat Jumeirah kids’ club</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary high-speed Wi-Fi</div></div>\n\n  <div style=\"background:#0d1b2a;border-radius:16px;padding:20px 24px;text-align:center;color:#fff\">\n    <div style=\"font:700 19px/1.3 -apple-system;color:#e6c463\">Duplex Two-Bedroom Suite</div>\n    <div style=\"font-size:14px;opacity:.85;margin-top:5px\">335 m² of duplex luxury &middot; from <b>$3.600</b> / night &middot; 5★ &middot; 9.3/10 Wonderful (1.424 reviews)</div>\n  </div>\n</div>",
+      "coverImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457365369.jpg?k=9b913cdd7692ffabe11c35c36692cc4f932d9128b2b26a7f5787129efb75a1c3&o=",
+      "bookingUnit": "day",
+      "quantity": 24,
+      "maxQuantity": 24,
+      "hasQuantityEnabled": true,
+      "images": [
+        {
+          "_id": "6a4536b1a2b21f87e2dfc155",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457365369.jpg?k=9b913cdd7692ffabe11c35c36692cc4f932d9128b2b26a7f5787129efb75a1c3&o=",
+          "name": "Image 1",
+          "position": 0
+        },
+        {
+          "_id": "6a4536b1a2b21f6eacdfc156",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457365422.jpg?k=dee7f429c4bde1acb797a1c7b1a4783d5851d6e1b303f378f7810c3cd3d2c3ac&o=",
+          "name": "Image 2",
+          "position": 1
+        },
+        {
+          "_id": "6a4536b1a2b21f608bdfc157",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457365657.jpg?k=e1ca25173f161d9cbbf33f67b16ea6d3fb23bd98e4cdcd2763061f91899cd9c3&o=",
+          "name": "Image 3",
+          "position": 2
+        },
+        {
+          "_id": "6a4536b1a2b21f7ae9dfc158",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/305857162.jpg?k=df1a4d675e4bee2a8d4d5cc5986a1b26b4cca17814e182a5f7fbf1a6decbd1da&o=",
+          "name": "Image 4",
+          "position": 3
+        },
+        {
+          "_id": "6a4536b1a2b21f1a93dfc159",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/200740576.jpg?k=9b580edd4f5e0aa3d4ce1f40c311e8dcca8e4ab9fd4ef5dcf0b9f3d452751f21&o=",
+          "name": "Image 5",
+          "position": 4
+        },
+        {
+          "_id": "6a4536b1a2b21ff02bdfc15a",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457367944.jpg?k=0314481763fd24137ed7e2aa0c1bcf1d31af0f575083008ebdd8600bb8026e63&o=",
+          "name": "Image 6",
+          "position": 5
+        }
+      ],
+      "bookingPeriodType": "date-time-selection",
+      "serviceCategoryId": "6a4536afe1334017ae6f50cd",
+      "payment": {
+        "amount": 3600,
+        "description": ""
+      },
+      "intermission": [],
+      "variantName": "Regular",
+      "isVariantsEnabled": false,
+      "productId": "6a4536b289b4144ebbaab95d",
+      "teamMembers": [],
+      "isServiceAvailable": false
+    },
+    {
+      "kind": "service",
+      "industryType": "rental",
+      "serviceDuration": 30,
+      "serviceDurationUnit": "day",
+      "countAvailableDaysOnly": false,
+      "_id": "6a4536b09c17a9812d2e6390",
+      "isActive": true,
+      "isPrivate": false,
+      "name": "Duplex Sky One-Bedroom Suite — High Floor",
+      "slug": "duplex-sky-one-bedroom-suite-high-floor",
+      "description": "<div style=\"max-width:760px;font-family:-apple-system,Segoe UI,Roboto,sans-serif;color:#0d1b2a\">\n  <div style=\"font:600 13px/1 -apple-system;letter-spacing:.14em;text-transform:uppercase;color:#b8912f;margin-bottom:6px\">Burj Al Arab Jumeirah &middot; Dubai, United Arab Emirates</div>\n  <p style=\"font-size:17px;line-height:1.6;margin:0 0 14px\"><b style=\"color:#0a2a5e\">The one-bedroom duplex, lifted to the highest floors.</b> The same 170 m² layout with the most dramatic altitude in the hotel — the Gulf stretches to the horizon from every window.</p>\n  <div style=\"margin:0 0 20px\"><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">📐 170 m² · 1.830 ft²</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">👥 Sleeps 4</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛏️ 1 bedroom</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛁 1 bathroom</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🌊 Arabian Gulf view</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🧑‍✈️ 24/7 butler</span></div>\n\n  <div style=\"background:linear-gradient(135deg,#0a2a5e,#b8912f);border-radius:18px;padding:22px 24px;color:#fff;box-shadow:0 14px 34px rgba(10,42,94,.28);margin:0 0 22px\">\n    <div style=\"font:700 18px/1.2 -apple-system;margin-bottom:12px\">Why book this suite</div>\n    <div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>High-floor 170 m² duplex with the best sightlines</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>King bedroom + living room with sofa bed</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Soundproofed, spa tub, coffee machine, minibar</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Hermès amenities and a 24-hour personal butler</span></div>\n  </div>\n\n  <div style=\"font:700 17px/1 -apple-system;color:#0a2a5e;margin:0 0 10px\">What’s included</div>\n  <div style=\"margin:0 0 22px\"><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Luxurious <b>Hermès</b> bathroom amenities</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>World-class <b>24-hour butler</b> service</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Chauffeur-driven <b>Rolls-Royce</b> house fleet</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Exclusive access to <b>Sal</b> &amp; <b>Summersalt Beach Club</b></div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Full access to <b>Talise Spa</b> &amp; private beach</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Professional wardrobe packing &amp; shoeshine</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Signature welcome drink &amp; amenity on arrival</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary buggy service between resorts</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Access to Madinat Jumeirah kids’ club</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary high-speed Wi-Fi</div></div>\n\n  <div style=\"background:#0d1b2a;border-radius:16px;padding:20px 24px;text-align:center;color:#fff\">\n    <div style=\"font:700 19px/1.3 -apple-system;color:#e6c463\">Duplex Sky One-Bedroom Suite — High Floor</div>\n    <div style=\"font-size:14px;opacity:.85;margin-top:5px\">170 m² of duplex luxury &middot; from <b>$1.950</b> / night &middot; 5★ &middot; 9.3/10 Wonderful (1.424 reviews)</div>\n  </div>\n</div>",
+      "coverImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457367869.jpg?k=28007ad48104e36993b8e530b33baad2e3647fcaa8a604c0a8829857359d337c&o=",
+      "bookingUnit": "day",
+      "quantity": 24,
+      "maxQuantity": 24,
+      "hasQuantityEnabled": true,
+      "images": [
+        {
+          "_id": "6a4536b09c17a99d822e6391",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457367869.jpg?k=28007ad48104e36993b8e530b33baad2e3647fcaa8a604c0a8829857359d337c&o=",
+          "name": "Image 1",
+          "position": 0
+        },
+        {
+          "_id": "6a4536b09c17a989272e6392",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457367737.jpg?k=4527c1f17abf0b5d3bb777e987078d984558cbe31e9e8ac2f4ffb03d3c3e95ba&o=",
+          "name": "Image 2",
+          "position": 1
+        },
+        {
+          "_id": "6a4536b09c17a9d2ac2e6393",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457367944.jpg?k=0314481763fd24137ed7e2aa0c1bcf1d31af0f575083008ebdd8600bb8026e63&o=",
+          "name": "Image 3",
+          "position": 2
+        },
+        {
+          "_id": "6a4536b09c17a95dbc2e6394",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457365485.jpg?k=bc5c52c5de0f93241b2d895ddf9d3dc45dc8e09d4b7eee8679a626a6311b2a95&o=",
+          "name": "Image 4",
+          "position": 3
+        }
+      ],
+      "bookingPeriodType": "date-time-selection",
+      "serviceCategoryId": "6a4536ae320c202e23dc22f0",
+      "payment": {
+        "amount": 1950,
+        "description": ""
+      },
+      "intermission": [],
+      "variantName": "Regular",
+      "isVariantsEnabled": false,
+      "productId": "6a4536b1acddc610d577bb00",
+      "teamMembers": [],
+      "isServiceAvailable": false
+    },
+    {
+      "kind": "service",
+      "industryType": "rental",
+      "serviceDuration": 30,
+      "serviceDurationUnit": "day",
+      "countAvailableDaysOnly": false,
+      "_id": "6a4536b05d1ada05e2d5612a",
+      "isActive": true,
+      "isPrivate": false,
+      "name": "Duplex Panoramic Suite",
+      "slug": "duplex-panoramic-suite",
+      "description": "<div style=\"max-width:760px;font-family:-apple-system,Segoe UI,Roboto,sans-serif;color:#0d1b2a\">\n  <div style=\"font:600 13px/1 -apple-system;letter-spacing:.14em;text-transform:uppercase;color:#b8912f;margin-bottom:6px\">Burj Al Arab Jumeirah &middot; Dubai, United Arab Emirates</div>\n  <p style=\"font-size:17px;line-height:1.6;margin:0 0 14px\"><b style=\"color:#0a2a5e\">Wrap-around panoramas of Dubai and the open sea.</b> A larger duplex with an expansive lounge, a statement staircase and uninterrupted Gulf-to-skyline views day and night.</p>\n  <div style=\"margin:0 0 20px\"><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">📐 225 m² · 2.422 ft²</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">👥 Sleeps 4</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛏️ 1 bedroom</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛁 2 bathrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🌊 Arabian Gulf view</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🧑‍✈️ 24/7 butler</span></div>\n\n  <div style=\"background:linear-gradient(135deg,#0a2a5e,#b8912f);border-radius:18px;padding:22px 24px;color:#fff;box-shadow:0 14px 34px rgba(10,42,94,.28);margin:0 0 22px\">\n    <div style=\"font:700 18px/1.2 -apple-system;margin-bottom:12px\">Why book this suite</div>\n    <div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>225 m² duplex with dual sea &amp; city panoramas</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Grand living room with dining area and sofa bed</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Spa tub, walk-in closet and executive lounge access</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Hermès amenities and a 24-hour personal butler</span></div>\n  </div>\n\n  <div style=\"font:700 17px/1 -apple-system;color:#0a2a5e;margin:0 0 10px\">What’s included</div>\n  <div style=\"margin:0 0 22px\"><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Luxurious <b>Hermès</b> bathroom amenities</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>World-class <b>24-hour butler</b> service</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Chauffeur-driven <b>Rolls-Royce</b> house fleet</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Exclusive access to <b>Sal</b> &amp; <b>Summersalt Beach Club</b></div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Full access to <b>Talise Spa</b> &amp; private beach</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Professional wardrobe packing &amp; shoeshine</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Signature welcome drink &amp; amenity on arrival</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary buggy service between resorts</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Access to Madinat Jumeirah kids’ club</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary high-speed Wi-Fi</div></div>\n\n  <div style=\"background:#0d1b2a;border-radius:16px;padding:20px 24px;text-align:center;color:#fff\">\n    <div style=\"font:700 19px/1.3 -apple-system;color:#e6c463\">Duplex Panoramic Suite</div>\n    <div style=\"font-size:14px;opacity:.85;margin-top:5px\">225 m² of duplex luxury &middot; from <b>$2.400</b> / night &middot; 5★ &middot; 9.3/10 Wonderful (1.424 reviews)</div>\n  </div>\n</div>",
+      "coverImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457364112.jpg?k=7b835859ccaedcb05c6d5576fa5d3c9c9f05a03f832ebdce3b515cd30b28083b&o=",
+      "bookingUnit": "day",
+      "quantity": 30,
+      "maxQuantity": 30,
+      "hasQuantityEnabled": true,
+      "images": [
+        {
+          "_id": "6a4536b05d1ada3bffd5612b",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457364112.jpg?k=7b835859ccaedcb05c6d5576fa5d3c9c9f05a03f832ebdce3b515cd30b28083b&o=",
+          "name": "Image 1",
+          "position": 0
+        },
+        {
+          "_id": "6a4536b05d1ada8225d5612c",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457364077.jpg?k=aeb12e8a920b95dd76985275461de5222094a02c6b46f38fdaf802fe565e7835&o=",
+          "name": "Image 2",
+          "position": 1
+        },
+        {
+          "_id": "6a4536b05d1ada4fa8d5612d",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457397347.jpg?k=a89c1f4f36ec66a4bb45b787df4566bd18fa98e7fdaba58df840a176076cf26d&o=",
+          "name": "Image 3",
+          "position": 2
+        },
+        {
+          "_id": "6a4536b05d1ada85cbd5612e",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457364109.jpg?k=6c5e41042aa6ede44986aeb0cecf8604b1bcb133a6ba2d0932813fddbd72e85a&o=",
+          "name": "Image 4",
+          "position": 3
+        },
+        {
+          "_id": "6a4536b05d1ada1012d5612f",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457364177.jpg?k=7cfcb0457b4700c4f41fb68a90015fc73b98a751f55993583e3106f1f7f47876&o=",
+          "name": "Image 5",
+          "position": 4
+        }
+      ],
+      "bookingPeriodType": "date-time-selection",
+      "serviceCategoryId": "6a4536ae320c202e23dc22f0",
+      "payment": {
+        "amount": 2400,
+        "description": ""
+      },
+      "intermission": [],
+      "variantName": "Regular",
+      "isVariantsEnabled": false,
+      "productId": "6a4536b07798e01c7df5422b",
+      "teamMembers": [],
+      "isServiceAvailable": false
+    },
+    {
+      "kind": "service",
+      "industryType": "rental",
+      "serviceDuration": 30,
+      "serviceDurationUnit": "day",
+      "countAvailableDaysOnly": false,
+      "_id": "6a4536b083394c4dd6dd2567",
+      "isActive": true,
+      "isPrivate": false,
+      "name": "Duplex One-Bedroom Suite",
+      "slug": "duplex-one-bedroom-suite",
+      "description": "<div style=\"max-width:760px;font-family:-apple-system,Segoe UI,Roboto,sans-serif;color:#0d1b2a\">\n  <div style=\"font:600 13px/1 -apple-system;letter-spacing:.14em;text-transform:uppercase;color:#b8912f;margin-bottom:6px\">Burj Al Arab Jumeirah &middot; Dubai, United Arab Emirates</div>\n  <p style=\"font-size:17px;line-height:1.6;margin:0 0 14px\"><b style=\"color:#0a2a5e\">A soaring split-level suite over the Arabian Gulf.</b> Floor-to-ceiling windows, a private staircase, a marble bathroom with a spa tub, and a butler on call around the clock.</p>\n  <div style=\"margin:0 0 20px\"><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">📐 170 m² · 1.830 ft²</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">👥 Sleeps 4</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛏️ 1 bedroom</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🛁 2 bathrooms</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🌊 Arabian Gulf view</span><span style=\"display:inline-block;background:#faf6ec;border:1px solid #ecd9a6;color:#6b5518;font:600 13px/1 -apple-system,Segoe UI,Roboto,sans-serif;padding:9px 13px;border-radius:999px;margin:0 8px 8px 0;white-space:nowrap\">🧑‍✈️ 24/7 butler</span></div>\n\n  <div style=\"background:linear-gradient(135deg,#0a2a5e,#b8912f);border-radius:18px;padding:22px 24px;color:#fff;box-shadow:0 14px 34px rgba(10,42,94,.28);margin:0 0 22px\">\n    <div style=\"font:700 18px/1.2 -apple-system;margin-bottom:12px\">Why book this suite</div>\n    <div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>170 m² across two full floors with panoramic sea views</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>King bedroom upstairs + living room with sofa bed</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Reactor speaker, wireless charging &amp; interactive HD TV</span></div><div style=\"display:flex;gap:10px;font-size:15px;line-height:1.5;margin:7px 0;opacity:.97\"><span style=\"color:#e6c463\">◆</span><span>Hermès amenities and a 24-hour personal butler</span></div>\n  </div>\n\n  <div style=\"font:700 17px/1 -apple-system;color:#0a2a5e;margin:0 0 10px\">What’s included</div>\n  <div style=\"margin:0 0 22px\"><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Luxurious <b>Hermès</b> bathroom amenities</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>World-class <b>24-hour butler</b> service</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Chauffeur-driven <b>Rolls-Royce</b> house fleet</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Exclusive access to <b>Sal</b> &amp; <b>Summersalt Beach Club</b></div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Full access to <b>Talise Spa</b> &amp; private beach</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Professional wardrobe packing &amp; shoeshine</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Signature welcome drink &amp; amenity on arrival</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary buggy service between resorts</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Access to Madinat Jumeirah kids’ club</div><div style=\"display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f0eadb;font:400 15px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b\"><span style=\"color:#b8912f;font-weight:700\">✔</span>Complimentary high-speed Wi-Fi</div></div>\n\n  <div style=\"background:#0d1b2a;border-radius:16px;padding:20px 24px;text-align:center;color:#fff\">\n    <div style=\"font:700 19px/1.3 -apple-system;color:#e6c463\">Duplex One-Bedroom Suite</div>\n    <div style=\"font-size:14px;opacity:.85;margin-top:5px\">170 m² of duplex luxury &middot; from <b>$1.690</b> / night &middot; 5★ &middot; 9.3/10 Wonderful (1.424 reviews)</div>\n  </div>\n</div>",
+      "coverImage": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457363295.jpg?k=e6ce27d8ec047a09d65c61c2bd32d2c2334a09f3caf9c81b54f1dd0ad1feb0be&o=",
+      "bookingUnit": "day",
+      "quantity": 90,
+      "maxQuantity": 90,
+      "hasQuantityEnabled": true,
+      "images": [
+        {
+          "_id": "6a4536b083394c758cdd2568",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457363295.jpg?k=e6ce27d8ec047a09d65c61c2bd32d2c2334a09f3caf9c81b54f1dd0ad1feb0be&o=",
+          "name": "Image 1",
+          "position": 0
+        },
+        {
+          "_id": "6a4536b083394ca904dd2569",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457363334.jpg?k=a9595d71b2a13c677382c79e9df27655b4db283266e1a423f77f138f2eda7651&o=",
+          "name": "Image 2",
+          "position": 1
+        },
+        {
+          "_id": "6a4536b083394c2956dd256a",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457363364.jpg?k=16955816ee153a7a3f067be3a283c2c166ea0d93e56346daad2b363e3eaecbdc&o=",
+          "name": "Image 3",
+          "position": 2
+        },
+        {
+          "_id": "6a4536b083394cd423dd256b",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/457071334.jpg?k=d8a6a89042a7cf459ca4539913e40b1963a1a4c7c8e8a7709b8d3ff91c402ceb&o=",
+          "name": "Image 4",
+          "position": 3
+        },
+        {
+          "_id": "6a4536b083394c1857dd256c",
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/456967563.jpg?k=64af9d0b2c88f6d7f83c4e9d847349aeacbd89c6cd0ed7be690af5f319f951a0&o=",
+          "name": "Image 5",
+          "position": 4
+        }
+      ],
+      "bookingPeriodType": "date-time-selection",
+      "serviceCategoryId": "6a4536ae320c202e23dc22f0",
+      "payment": {
+        "amount": 1690,
+        "description": ""
+      },
+      "intermission": [],
+      "variantName": "Regular",
+      "isVariantsEnabled": false,
+      "productId": "6a4536b060ac045cf999d493",
+      "teamMembers": [],
+      "isServiceAvailable": false
+    },
+    {
+      "kind": "category",
+      "industryType": "service",
+      "_id": "6a456c3628273ca208c54220",
+      "locationId": "@@LOCATION_ID@@",
+      "isSystemGenerated": true,
+      "description": "Default",
+      "images": [],
+      "isActive": true,
+      "name": "Default",
+      "slug": "default-01g2nze6ozqb"
+    }
+  ]
+}

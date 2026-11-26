@@ -1,0 +1,1346 @@
+{
+  "source": "client-app-automation-workflows bundle",
+  "extracted": "2026-06-21",
+  "count": 72,
+  "withFieldSchema": 58,
+  "actions": [
+    {
+      "type": "add_to_affiliate_campaign",
+      "category": "affiliate",
+      "cat": "actions",
+      "nameKey": "add_to_affiliate_campaign",
+      "icon": "ic:outline-handshake",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "add_to_affiliate_manager",
+      "category": "affiliate",
+      "cat": "actions",
+      "nameKey": "add_to_affiliate_manager",
+      "icon": "ic:outline-handshake",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "remove_from_affiliate_campaign",
+      "category": "affiliate",
+      "cat": "actions",
+      "nameKey": "remove_from_affiliate_campaign",
+      "icon": "ic:outline-handshake",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "update_affiliate",
+      "category": "affiliate",
+      "cat": "actions",
+      "nameKey": "update_affiliate",
+      "icon": "ic:outline-handshake",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "affiliate_state": "active"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "update_appointment_status",
+      "category": "appointments",
+      "cat": "actions",
+      "nameKey": "update_appointment_status",
+      "icon": "bx:bxs-calendar-check",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "category": "appointment",
+        "type": "update_appointment_status"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "call",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "call",
+      "icon": "heroicons-solid:phone",
+      "color": "green",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "timeout": 60,
+        "whisper_message": "",
+        "disable_detect_voicemail": false,
+        "call_connect": true
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "conversation_ai",
+      "category": "communication",
+      "cat": "multi-path",
+      "nameKey": "conversation_ai",
+      "icon": "bx:bxs-bot",
+      "color": "green",
+      "beta": false,
+      "needsConfig": false,
+      "attributes": {
+        "name": "Conversation AI",
+        "cat": "multi-path",
+        "transitions": [
+          {
+            "id": "d3358d76-f579-460c-ba5e-bd8120ec56f3",
+            "name": "No Condition Met",
+            "condition": "No Condition Met",
+            "conditionType": "default",
+            "isPrimaryBranch": false,
+            "description": "",
+            "attributes": {}
+          },
+          {
+            "id": "6cd59521-15fa-482a-9ec5-49c3a8f5b61f",
+            "name": "Time Out",
+            "condition": "Bot times out",
+            "conditionType": "default",
+            "isPrimaryBranch": false,
+            "description": "",
+            "attributes": {}
+          }
+        ],
+        "type": "conversation_ai",
+        "showAdvBotConfig": false,
+        "personality": "",
+        "intent": "",
+        "additionalInstructions": "",
+        "channel": {
+          "id": -1,
+          "name": ""
+        },
+        "timeout": {
+          "value": 1,
+          "type": "hours"
+        },
+        "skipAction": true,
+        "botResponsesLimit": 5,
+        "aiReplyWaitTime": 10
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "email",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "send_email",
+      "icon": "heroicons-solid:mail-open",
+      "color": "green",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "isCloned": false
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "fb_interactive_messenger",
+      "category": "communication",
+      "cat": "multi-path",
+      "nameKey": "fb_interactive_messenger",
+      "icon": "bx:bxl-messenger",
+      "color": "green",
+      "beta": false,
+      "needsConfig": false,
+      "attributes": {
+        "name": "Facebook interactive messenger",
+        "cat": "multi-path",
+        "transitions": [
+          {
+            "id": "73c8e047-92ef-4b71-b778-ae3a13097b87",
+            "name": "Default Timeout",
+            "condition": "default",
+            "conditionType": "default",
+            "currentStepEnd": false
+          }
+        ],
+        "nonBranchingTransitions": [],
+        "timeout": 1,
+        "replyType": "comment_reply",
+        "actionType": "buttons"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "gmb",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "gmb_messaging",
+      "icon": "mdi:google-my-business",
+      "color": "green",
+      "beta": false,
+      "needsConfig": false,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "ig_interactive_messenger",
+      "category": "communication",
+      "cat": "multi-path",
+      "nameKey": "ig_interactive_messenger",
+      "icon": "bx:bxl-instagram",
+      "color": "green",
+      "beta": false,
+      "needsConfig": false,
+      "attributes": {
+        "name": "Instagram interactive messenger",
+        "cat": "multi-path",
+        "transitions": [
+          {
+            "id": "6f0e13d3-dca8-4809-a1f0-b28a1424c0b7",
+            "name": "Default Timeout",
+            "condition": "default",
+            "conditionType": "default",
+            "currentStepEnd": false
+          }
+        ],
+        "nonBranchingTransitions": [],
+        "timeout": 1,
+        "replyType": "comment_reply",
+        "actionType": "buttons"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "instagram-dm",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "instagram_dm",
+      "icon": "bx:bxl-instagram",
+      "color": "green",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "body": ""
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "internal_notification",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "send_internal_notification",
+      "icon": "ic:baseline-notifications-active",
+      "color": "green",
+      "beta": false,
+      "needsConfig": true,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "manual-call",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "manual_call",
+      "icon": "whh:circlecalloutgoing",
+      "color": "green",
+      "beta": false,
+      "needsConfig": false,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "manual-sms",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "manual_sms",
+      "icon": "bx:bxs-message-edit",
+      "color": "green",
+      "beta": false,
+      "needsConfig": false,
+      "attributes": {
+        "body": ""
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "messenger",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "messenger",
+      "icon": "bx:bxl-messenger",
+      "color": "green",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "body": ""
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "respond_on_comment",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "reply_in_comments",
+      "icon": "ep:comment",
+      "color": "green",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "commentResponse": [
+          ""
+        ],
+        "likeComment": false
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "review_request",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "send_review_request",
+      "icon": "carbon:star-review",
+      "color": "green",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "review_request",
+        "overrideReviewLink": "default"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "slack_message",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "slack",
+      "icon": "mdi:slack",
+      "color": "green",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "action": {
+          "id": "",
+          "name": ""
+        },
+        "integration": {
+          "id": "",
+          "name": "",
+          "idType": "altId"
+        },
+        "channel": {
+          "id": "",
+          "name": ""
+        },
+        "text": "",
+        "type": "slack_message"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "sms",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "send_sms",
+      "icon": "heroicons-solid:chat-alt",
+      "color": "green",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "body": ""
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "voicemail",
+      "category": "communication",
+      "cat": "actions",
+      "nameKey": "voicemail",
+      "icon": "uil:voicemail-rectangle",
+      "color": "green",
+      "beta": false,
+      "needsConfig": true,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "add_contact_tag",
+      "category": "contact",
+      "cat": "actions",
+      "nameKey": "add_contact_tag",
+      "icon": "heroicons-solid:tag",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "tags": []
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "add_notes",
+      "category": "contact",
+      "cat": "actions",
+      "nameKey": "add_to_notes",
+      "icon": "ic:round-sticky-note-2",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "html": "",
+        "color": "#FEF0C7",
+        "type": "add_notes"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "assign_user",
+      "category": "contact",
+      "cat": "actions",
+      "nameKey": "assign_to_user",
+      "icon": "clarity:assign-user-solid",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "only_unassigned_contact": false,
+        "total_index": 0,
+        "traffic_split": "equally",
+        "traffic_weightage": {},
+        "traffic_index": [],
+        "user_list": [],
+        "type": "assign_user"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "copy_contact_to_subaccount",
+      "category": "contact",
+      "cat": "actions",
+      "nameKey": "workflow.asideSection.copyContactToSubaccount",
+      "icon": "ri:user-shared-line",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "copy_contact_to_subaccount",
+        "newLocations": [],
+        "withTags": false,
+        "withCustomFields": false,
+        "tags": [],
+        "updateIfExists": false
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "create_update_contact",
+      "category": "contact",
+      "cat": "actions",
+      "nameKey": "workflow.asideSection.createUpdateContact",
+      "icon": "ri:contacts-line",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "create_update_contact",
+        "fields": []
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "dnd_contact",
+      "category": "contact",
+      "cat": "actions",
+      "nameKey": "set_contact_dnd",
+      "icon": "carbon:notification-off-filled",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "dnd_contact"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "find_contact",
+      "category": "contact",
+      "cat": "multi-path",
+      "nameKey": "workflow.asideSection.findContact",
+      "icon": "ri:user-search-line",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "find_contact",
+        "fields": [],
+        "convertToMultipath": true,
+        "name": "Find contact",
+        "cat": "multi-path"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "remove_assigned_user",
+      "category": "contact",
+      "cat": "actions",
+      "nameKey": "remove_assigned_user",
+      "icon": "mdi:account-remove",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "remove_assigned_user"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "remove_contact_tag",
+      "category": "contact",
+      "cat": "actions",
+      "nameKey": "remove_contact_tag",
+      "icon": "mdi:tag-remove",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "tags": []
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "update_contact_field",
+      "category": "contact",
+      "cat": "actions",
+      "nameKey": "update_contact_field",
+      "icon": "ri:contacts-fill",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "update_contact_field",
+        "actionType": "update_field_data",
+        "fields": []
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "clear_custom_object_fields",
+      "category": "custom_objects",
+      "cat": "actions",
+      "nameKey": "clear_object_fields",
+      "icon": "f7:clear",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": false,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "create_custom_object",
+      "category": "custom_objects",
+      "cat": "actions",
+      "nameKey": "create_object",
+      "icon": "gridicons:create",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": false,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "update_custom_object",
+      "category": "custom_objects",
+      "cat": "actions",
+      "nameKey": "update_object",
+      "icon": "mingcute:edit-line",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": false,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "add_appointment_booking_ai_bot",
+      "category": "eliza",
+      "cat": "actions",
+      "nameKey": "ai_appointment_booking_bot",
+      "icon": "bx:bxs-bot",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "send_first_message": true,
+        "type": "add_appointment_booking_ai_bot",
+        "no_confirmation_message": false,
+        "send_success_message": false,
+        "first_message": "Do you want to book an appointment?",
+        "success_message": ""
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "send_to_eliza",
+      "category": "eliza",
+      "cat": "actions",
+      "nameKey": "send_to_eliza_agent_platform",
+      "icon": "ic:sharp-message",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "sendToSpecificUser": false
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "chatgpt",
+      "category": "external_ai_models",
+      "cat": "actions",
+      "nameKey": "gpt_by_open_ai",
+      "icon": "ri:openai-fill",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "chatgpt",
+        "apiKey": "",
+        "event": "simple-prompt",
+        "model": "gpt-5-mini",
+        "temperature": "0.2",
+        "promptText": "",
+        "actionType": "custom",
+        "actionParams": {
+          "message": "",
+          "categories": [],
+          "length": "",
+          "from": "",
+          "to": "",
+          "memoryKeyToggle": false,
+          "memoryKeyType": "action",
+          "memoryKeyCustom": ""
+        },
+        "memoryKey": "",
+        "excludeFromHistory": false,
+        "excludeInstructionsFromHistory": false
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "add_to_workflow",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "add_to_workflow",
+      "icon": "entypo:add-to-list",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "input_trigger_params": false,
+        "type": "add_to_workflow"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "array_functions",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "array_functions",
+      "icon": "mdi:code-array",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "array_functions"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "custom_code",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "custom_code",
+      "icon": "mdi:code-block-braces",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "code": "// This is wrapped in an async function\n// You can use await throughout the function\nconst sum = inputData.number1 + inputData.number2\n\n// Note: Output should be a JavaScript Object or Array of Objects.\noutput = { result: sum }\n",
+        "inputData": {
+          "number1": "10",
+          "number2": "20"
+        },
+        "language": "javascript"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "datetime_formatter",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "workflow.asideSection.headerMeta.datetime_formatter",
+      "icon": "mdi:calendar",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "datetime_formatter"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "drip",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "drip",
+      "icon": "mdi:water",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "batchSize": 100,
+        "interval": {
+          "timeUnit": "minutes",
+          "value": 1
+        },
+        "type": "drip"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "event_start_date",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "set_event_start_date",
+      "icon": "mdi:calendar-range",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "event_start_date"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "goto",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "workflow.asideSection.headerMeta.goto",
+      "icon": "tabler:jump-rope",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "if_else",
+      "category": "internal",
+      "cat": "conditions",
+      "nameKey": "if_else",
+      "icon": "vaadin:road-split",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": false,
+      "attributes": {
+        "currentRecipeType": "CUSTOM",
+        "branches": [
+          {
+            "id": "7c178e67-f9d0-4f1d-87ef-da66dea3dff5",
+            "name": "Branch",
+            "segments": [
+              {
+                "__segmentId": "a5506127-2f0a-494a-aee8-dbd1561797b1",
+                "operator": "and",
+                "conditions": [
+                  {
+                    "__conditionId": "a37fcaec-fb39-45e9-96d4-ea9624ed8e4e",
+                    "ifElseNodeId": "",
+                    "__customFieldType__": "standard",
+                    "isWait": false,
+                    "nestedDropdownTypes": [
+                      "inboundWebhookRequest",
+                      "sheet",
+                      "datetime_formatter",
+                      "custom_webhook",
+                      "array_functions",
+                      "ivr_gather",
+                      "ivr_connect_call",
+                      "custom_code",
+                      "ai_agent",
+                      "task-notification"
+                    ],
+                    "allowIsOperatorTypes": [
+                      "contact_reply",
+                      "inboundWebhookRequest",
+                      "custom_webhook",
+                      "custom_code",
+                      "ai_agent",
+                      "contact_detail",
+                      "array_functions",
+                      "appointment",
+                      "service_booking",
+                      "rental_booking"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "operator": "and",
+            "showErrors": false,
+            "branchNameError": "Branch name cannot be empty!"
+          }
+        ],
+        "operator": "and",
+        "if": true,
+        "conditionName": "Condition",
+        "version": 2,
+        "noneBranchName": "None"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "math_operation",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "math_operation",
+      "icon": "bx:math",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "selectField": "",
+        "selectFieldtype": "",
+        "sourceCustomValueId": "",
+        "updateField": "",
+        "targetCustomValueId": "",
+        "operators": [
+          {
+            "operator": "add",
+            "value": 0,
+            "__id": "da4ab882-7cc2-4e0c-b1c8-35102d87d277"
+          }
+        ]
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "number_formatter",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "number_formatter",
+      "icon": "mdi:123",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "number_formatter",
+        "format": {
+          "fromField": ""
+        }
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "remove_from_workflow",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "remove_from_workflow",
+      "icon": "mdi:timeline-remove",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "remove_from_workflow"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "text_formatter",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "text_formatter",
+      "icon": "mdi:alpha-t-box-outline",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "update_custom_value",
+      "category": "internal",
+      "cat": "actions",
+      "nameKey": "update_custom_value",
+      "icon": "ph:note-pencil-bold",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "hasFieldSchema": false
+    },
+    {
+      "type": "wait",
+      "category": "internal",
+      "cat": "multi-path",
+      "nameKey": "wait",
+      "icon": "ant-design:clock-circle-filled",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "time",
+        "startAfter": {
+          "type": "minutes",
+          "value": 0,
+          "when": "after"
+        },
+        "name": "Wait",
+        "cat": "multi-path",
+        "timePeriodInputMode": "standard",
+        "unitInputMode": "standard",
+        "specificDateInputMode": "standard"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "workflow_goal",
+      "category": "internal",
+      "cat": "conditions",
+      "nameKey": "workflow.asideSection.headerMeta.workflowGoal",
+      "icon": "bxs:flag-checkered",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "op": "or",
+        "segments": [
+          {
+            "op": "or",
+            "conditions": [
+              {
+                "goal_condition": "email_event",
+                "extras": {
+                  "stepIds": [],
+                  "event_types": []
+                },
+                "id": "e66683ab-5732-4b61-92d3-29a064320e99"
+              }
+            ]
+          }
+        ],
+        "type": "workflow_goal",
+        "action": "exit"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "workflow_split",
+      "category": "internal",
+      "cat": "multi-path",
+      "nameKey": "workflow.asideSection.headerMeta.workflowSplit",
+      "icon": "bx:git-branch",
+      "color": "purple",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "name": "Split",
+        "cat": "multi-path",
+        "transitions": [
+          {
+            "id": "901f5aa4-5a20-4c2d-ab60-276e9fcac619",
+            "name": "Path A",
+            "condition": "Path A",
+            "conditionType": "default",
+            "isPrimaryBranch": false,
+            "description": "",
+            "attributes": {}
+          },
+          {
+            "id": "ffad32dc-66b5-4442-ad62-33673b4312ba",
+            "name": "Path B",
+            "condition": "Path B",
+            "conditionType": "default",
+            "isPrimaryBranch": false,
+            "description": "",
+            "attributes": {}
+          }
+        ],
+        "type": "workflow_split",
+        "paths": [
+          {
+            "name": "Path A",
+            "id": "901f5aa4-5a20-4c2d-ab60-276e9fcac619"
+          },
+          {
+            "name": "Path B",
+            "id": "ffad32dc-66b5-4442-ad62-33673b4312ba"
+          }
+        ],
+        "condition": "random-split",
+        "extras": {
+          "weightDistribution": {
+            "901f5aa4-5a20-4c2d-ab60-276e9fcac619": 50,
+            "ffad32dc-66b5-4442-ad62-33673b4312ba": 50
+          }
+        }
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "ivr_collect_voicemail",
+      "category": "ivr",
+      "cat": "actions",
+      "nameKey": "record_voicemail",
+      "icon": "whh:circlecalloutgoing",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "timeout": 5,
+        "maxLength": 3600,
+        "playBeep": true,
+        "isSayPlayOn": false,
+        "sayPlayAttributes": {
+          "loop": 1,
+          "widgetType": "say",
+          "message": "Please record your message after the beep."
+        }
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "ivr_connect_call",
+      "category": "ivr",
+      "cat": "actions",
+      "nameKey": "connect_to_call",
+      "icon": "whh:circlecalloutgoing",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "timeout": 10,
+        "timeLimit": 3600,
+        "userId": "",
+        "users": [],
+        "detectVoicemail": false,
+        "isSayPlayOn": false,
+        "sayPlayAttributes": {
+          "loop": 1,
+          "widgetType": "say",
+          "message": "This is an automated call from workflows",
+          "language": "en-US",
+          "voice": "woman",
+          "type": "ivr_say"
+        },
+        "customNumbers": []
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "ivr_gather",
+      "category": "ivr",
+      "cat": "multi-path",
+      "nameKey": "gather_input_on_call",
+      "icon": "whh:circlecalloutgoing",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "loop": 1,
+        "timeout": 5,
+        "numDigits": 1,
+        "enableFinishOnKey": false,
+        "widgetType": "say",
+        "convertToMultipath": false,
+        "name": "Gather input on call",
+        "cat": "multi-path",
+        "transitions": []
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "ivr_hangup",
+      "category": "ivr",
+      "cat": "actions",
+      "nameKey": "end_call",
+      "icon": "ic:round-call-end",
+      "color": "red",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "isSayPlayOn": false,
+        "sayPlayAttributes": {
+          "loop": 1,
+          "widgetType": "say",
+          "message": "This is an automated message."
+        }
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "ivr_say",
+      "category": "ivr",
+      "cat": "actions",
+      "nameKey": "say_or_play_message",
+      "icon": "whh:circlecalloutgoing",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "widgetType": "say",
+        "language": "en-US",
+        "voice": "woman",
+        "message": "Hello, this is an automated message",
+        "loop": 1
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "facebook_add_to_custom_audience",
+      "category": "marketing",
+      "cat": "actions",
+      "nameKey": "facebook_add_to_custom_audience",
+      "icon": "cib:facebook",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "facebook_add_to_custom_audience",
+        "facebook_account_id": "",
+        "facebook_custom_audience_id": ""
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "facebook_conversion_api",
+      "category": "marketing",
+      "cat": "actions",
+      "nameKey": "facebook_conversion_api",
+      "icon": "cib:facebook",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "facebook_conversion_api",
+        "event_type": "funnel_event",
+        "access_token": "",
+        "event_name": "Lead",
+        "pixel_id": "",
+        "currency": "USD",
+        "connection_type": "INTEGRATION"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "facebook_remove_from_custom_audience",
+      "category": "marketing",
+      "cat": "actions",
+      "nameKey": "facebook_remove_from_custom_audience",
+      "icon": "cib:facebook",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "facebook_remove_from_custom_audience",
+        "facebook_custom_audience_id": "",
+        "facebook_account_id": ""
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "google_adword",
+      "category": "marketing",
+      "cat": "actions",
+      "nameKey": "add_to_google_ads",
+      "icon": "cib:google-ads",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "google_adword",
+        "currency": "USD",
+        "conversion_value": "1"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "google_analytics",
+      "category": "marketing",
+      "cat": "actions",
+      "nameKey": "add_to_google_analytics",
+      "icon": "cib:google-analytics",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "google_analytics",
+        "action_type": "google_analytics_4"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "membership_grant_offer",
+      "category": "membership",
+      "cat": "actions",
+      "nameKey": "course_grant_offer",
+      "icon": "bx:bxs-offer",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "membership_grant_offer"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "membership_revoke_offer",
+      "category": "membership",
+      "cat": "actions",
+      "nameKey": "course_revoke_offer",
+      "icon": "subway:remove-playlist",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "membership_revoke_offer"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "create_opportunity",
+      "category": "opportunity",
+      "cat": "actions",
+      "nameKey": "create_update_opportunity",
+      "icon": "ant-design:dollar-circle-filled",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "fields": [],
+        "type": "create_opportunity"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "remove_opportunity",
+      "category": "opportunity",
+      "cat": "actions",
+      "nameKey": "remove_opportunity",
+      "icon": "ic:sharp-money-off",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "remove_opportunity"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "stripe_one_time_charge",
+      "category": "payments",
+      "cat": "actions",
+      "nameKey": "stripe_one_time_charge",
+      "icon": "ic:round-payment",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "stripe_one_time_charge"
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "custom_webhook",
+      "category": "send_data",
+      "cat": "actions",
+      "nameKey": "custom_webhook",
+      "icon": "tabler:file-rss",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "event": "CUSTOM",
+        "method": "POST",
+        "url": "",
+        "body": {
+          "contentType": "application/json",
+          "rawData": "{\n  \"id\": \"{{contact.id}}\",\n  \"name\": \"{{contact.name}}\",\n  \"email\": \"{{contact.email}}\",\n  \"phone\": \"{{contact.phone}}\"\n}",
+          "keyValueData": []
+        },
+        "headers": [],
+        "parameters": [],
+        "authorization": {
+          "type": "NONE",
+          "data": null
+        },
+        "saveResponse": false,
+        "webhookResponse": {
+          "selectedContact": ""
+        }
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "google_sheets",
+      "category": "send_data",
+      "cat": "actions",
+      "nameKey": "google_sheets",
+      "icon": "mdi:google-spreadsheet",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "type": "google_sheets",
+        "action": {
+          "id": "",
+          "name": ""
+        },
+        "account": {
+          "id": "",
+          "name": ""
+        },
+        "drive": {
+          "id": "",
+          "name": ""
+        },
+        "spreadsheet": {
+          "id": "",
+          "name": ""
+        },
+        "sheet": {
+          "id": "",
+          "name": ""
+        },
+        "columnRange": [
+          "",
+          ""
+        ],
+        "values": []
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "webhook",
+      "category": "send_data",
+      "cat": "actions",
+      "nameKey": "webhook",
+      "icon": "heroicons-solid:rss",
+      "color": "primary",
+      "beta": false,
+      "needsConfig": true,
+      "attributes": {
+        "method": "POST",
+        "url": "",
+        "customData": [],
+        "headers": []
+      },
+      "hasFieldSchema": true
+    },
+    {
+      "type": "ai_agent",
+      "category": "workflow_ai",
+      "cat": "actions",
+      "nameKey": "ai_agent",
+      "icon": "lucide-bot",
+      "color": "purple",
+      "beta": true,
+      "needsConfig": false,
+      "hasFieldSchema": false
+    }
+  ]
+}
