@@ -3199,7 +3199,8 @@ async function callTool(
 function installStderrFilter(argv: string[]): void {
   const verbose = argv.includes('--verbose') || process.env.GHL_DEBUG === '1';
   if (verbose) return;
-  const NOISE = /^\[(GHL API|WorkflowBuilderTools)\]/;
+  // Also drops upstream "Error executing <x> tool ..." stack dumps; the CLI prints its own short error.
+  const NOISE = /^(\[(GHL API|WorkflowBuilderTools)\]|Error executing [\w-]+ tool)/;
   const original = process.stderr.write.bind(process.stderr);
   process.stderr.write = (chunk: string | Uint8Array, ...rest: unknown[]): boolean => {
     const text = typeof chunk === 'string' ? chunk : chunk.toString();
