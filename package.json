@@ -1,6 +1,6 @@
 {
   "name": "rlu-ghl",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Rocket Launcher MCP — the 3-tier GoHighLevel control system (public v2 API + internal API + Playwright) exposed as an MCP server, a CLI (rlu-ghl), and a Claude Code skill. Free & open-source.",
   "main": "dist/main.js",
   "bin": {

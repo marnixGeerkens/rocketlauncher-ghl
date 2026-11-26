@@ -116,7 +116,7 @@ export function buildProgram(): Command {
   program
     .name('rlu-ghl')
     .description('Rocket Launcher MCP — 3-tier GoHighLevel control (CLI surface)')
-    .version('0.1.0')
+    .version('1.0.0')
     .option('--json', 'emit raw JSON instead of formatted output')
     .option('--dry-run', 'preview writes without executing them')
     .option('--yes', 'confirm and execute a write/destructive tool (safe-mode bypass)')
