@@ -20,7 +20,7 @@ function Run($exe, [string[]]$a) { & $exe @a; if ($LASTEXITCODE -ne 0) { Die "'$
 
 # --- prerequisites -----------------------------------------------------------
 if (-not (Get-Command node -ErrorAction SilentlyContinue)) { Die 'Node.js 20+ is required. Download the LTS installer: https://nodejs.org/en/download' }
-$major = [int](node -p 'process.versions.node.split(".")[0]')
+$major = [int]((node -v).TrimStart('v').Split('.')[0])
 if ($major -lt 20) { Die "Node.js 20+ required (found $(node -v)). Download: https://nodejs.org/en/download" }
 if (-not (Get-Command git -ErrorAction SilentlyContinue)) { Die 'git is required. Download: https://git-scm.com/downloads' }
 Ok "Node $(node -v) and git found"
