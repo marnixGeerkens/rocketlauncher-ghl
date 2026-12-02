@@ -11743,11 +11743,28 @@
         "v3": true
       },
       {
+        "key": "DELETE /locations/{}/custom-values/{}",
+        "method": "DELETE",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
+        "app": "locations",
+        "operationId": "deleteCustomValue",
+        "summary": "Delete Custom Value",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "locations/customValues.write"
+        ],
+        "sourceFile": "live-docs:v3/locations/delete-custom-value-v-3",
+        "v3": true
+      },
+      {
         "key": "DELETE /notes/{}",
         "method": "DELETE",
         "path": "/notes/{id}",
         "normalizedPath": "/notes/{}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "deleteNote",
         "summary": "Delete Note",
         "versions": [
@@ -11756,7 +11773,7 @@
         "scopes": [
           "notes.write"
         ],
-        "sourceFile": "live-docs:v3/objects/delete-note",
+        "sourceFile": "live-docs:v3/notes/delete-note",
         "v3": true
       },
       {
@@ -12967,6 +12984,40 @@
         "v3": true
       },
       {
+        "key": "GET /locations/{}/custom-values",
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values",
+        "normalizedPath": "/locations/{}/custom-values",
+        "app": "locations",
+        "operationId": "getCustomValues",
+        "summary": "Get Custom Values",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "locations/customValues.readonly"
+        ],
+        "sourceFile": "live-docs:v3/locations/get-custom-values-v-3",
+        "v3": true
+      },
+      {
+        "key": "GET /locations/{}/custom-values/{}",
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
+        "app": "locations",
+        "operationId": "getCustomValue",
+        "summary": "Get Custom Value",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "locations/customValues.readonly"
+        ],
+        "sourceFile": "live-docs:v3/locations/get-custom-value-v-3",
+        "v3": true
+      },
+      {
         "key": "GET /locations/{}/features",
         "method": "GET",
         "path": "/locations/{locationId}/features",
@@ -12988,7 +13039,7 @@
         "method": "GET",
         "path": "/notes/{id}",
         "normalizedPath": "/notes/{}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "getNote",
         "summary": "Get Note",
         "versions": [
@@ -12997,7 +13048,7 @@
         "scopes": [
           "notes.readonly"
         ],
-        "sourceFile": "live-docs:v3/objects/get-note",
+        "sourceFile": "live-docs:v3/notes/get-note",
         "v3": true
       },
       {
@@ -14718,11 +14769,28 @@
         "v3": true
       },
       {
+        "key": "POST /locations/{}/custom-values",
+        "method": "POST",
+        "path": "/locations/{locationId}/custom-values",
+        "normalizedPath": "/locations/{}/custom-values",
+        "app": "locations",
+        "operationId": "createCustomValue",
+        "summary": "Create Custom Value",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "locations/customValues.write"
+        ],
+        "sourceFile": "live-docs:v3/locations/create-custom-value-v-3",
+        "v3": true
+      },
+      {
         "key": "POST /notes",
         "method": "POST",
         "path": "/notes/",
         "normalizedPath": "/notes",
-        "app": "objects",
+        "app": "notes",
         "operationId": "createNote",
         "summary": "Create Note",
         "versions": [
@@ -14731,7 +14799,7 @@
         "scopes": [
           "notes.write"
         ],
-        "sourceFile": "live-docs:v3/objects/create-note",
+        "sourceFile": "live-docs:v3/notes/create-note",
         "v3": true
       },
       {
@@ -14739,7 +14807,7 @@
         "method": "POST",
         "path": "/notes/search",
         "normalizedPath": "/notes/search",
-        "app": "objects",
+        "app": "notes",
         "operationId": "searchNotes",
         "summary": "Search Notes",
         "versions": [
@@ -14748,7 +14816,7 @@
         "scopes": [
           "notes.readonly"
         ],
-        "sourceFile": "live-docs:v3/objects/search-notes",
+        "sourceFile": "live-docs:v3/notes/search-notes",
         "v3": true
       },
       {
@@ -15500,6 +15568,23 @@
         "v3": true
       },
       {
+        "key": "PUT /locations/{}/custom-values/{}",
+        "method": "PUT",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
+        "app": "locations",
+        "operationId": "updateCustomValue",
+        "summary": "Update Custom Value",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "locations/customValues.write"
+        ],
+        "sourceFile": "live-docs:v3/locations/update-custom-value-v-3",
+        "v3": true
+      },
+      {
         "key": "PUT /locations/{}/features",
         "method": "PUT",
         "path": "/locations/{locationId}/features",
@@ -15521,7 +15606,7 @@
         "method": "PUT",
         "path": "/notes/{id}",
         "normalizedPath": "/notes/{}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "updateNote",
         "summary": "Update Note",
         "versions": [
@@ -15530,7 +15615,7 @@
         "scopes": [
           "notes.write"
         ],
-        "sourceFile": "live-docs:v3/objects/update-note",
+        "sourceFile": "live-docs:v3/notes/update-note",
         "v3": true
       },
       {
@@ -15538,7 +15623,7 @@
         "method": "PUT",
         "path": "/notes/{id}/relations",
         "normalizedPath": "/notes/{}/relations",
-        "app": "objects",
+        "app": "notes",
         "operationId": "updateNoteRelations",
         "summary": "Update Note Relations",
         "versions": [
@@ -15547,7 +15632,7 @@
         "scopes": [
           "notes.write"
         ],
-        "sourceFile": "live-docs:v3/objects/update-note-relations",
+        "sourceFile": "live-docs:v3/notes/update-note-relations",
         "v3": true
       },
       {
@@ -18804,66 +18889,58 @@
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels",
+        "key": "GET /funnels/funnel/list",
         "method": "GET",
-        "path": "/funnels/",
-        "normalizedPath": "/funnels",
+        "path": "/funnels/funnel/list",
+        "normalizedPath": "/funnels/funnel/list",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels/{}",
+        "key": "GET /funnels/page",
         "method": "GET",
-        "path": "/funnels/{param}",
-        "normalizedPath": "/funnels/{}",
+        "path": "/funnels/page",
+        "normalizedPath": "/funnels/page",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels/{}/pages",
+        "key": "GET /funnels/page/count",
         "method": "GET",
-        "path": "/funnels/{param}/pages",
-        "normalizedPath": "/funnels/{}/pages",
+        "path": "/funnels/page/count",
+        "normalizedPath": "/funnels/page/count",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels/{}/pages/count",
-        "method": "GET",
-        "path": "/funnels/{param}/pages/count",
-        "normalizedPath": "/funnels/{}/pages/count",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /funnels/{}/redirect",
+        "key": "POST /funnels/lookup/redirect",
         "method": "POST",
-        "path": "/funnels/{param}/redirect",
-        "normalizedPath": "/funnels/{}/redirect",
+        "path": "/funnels/lookup/redirect",
+        "normalizedPath": "/funnels/lookup/redirect",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "PATCH /funnels/{}/redirect/{}",
+        "key": "PATCH /funnels/lookup/redirect/{}",
         "method": "PATCH",
-        "path": "/funnels/{param}/redirect/{param}",
-        "normalizedPath": "/funnels/{}/redirect/{}",
+        "path": "/funnels/lookup/redirect/{param}",
+        "normalizedPath": "/funnels/lookup/redirect/{}",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "DELETE /funnels/{}/redirect/{}",
+        "key": "DELETE /funnels/lookup/redirect/{}",
         "method": "DELETE",
-        "path": "/funnels/{param}/redirect/{param}",
-        "normalizedPath": "/funnels/{}/redirect/{}",
+        "path": "/funnels/lookup/redirect/{param}",
+        "normalizedPath": "/funnels/lookup/redirect/{}",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels/{}/redirect",
+        "key": "GET /funnels/lookup/redirect/list",
         "method": "GET",
-        "path": "/funnels/{param}/redirect",
-        "normalizedPath": "/funnels/{}/redirect",
+        "path": "/funnels/lookup/redirect/list",
+        "normalizedPath": "/funnels/lookup/redirect/list",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
@@ -19732,98 +19809,98 @@
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/locations",
+        "key": "GET /saas/locations",
         "method": "GET",
-        "path": "/saas-api/public-api/locations",
-        "normalizedPath": "/saas-api/public-api/locations",
+        "path": "/saas/locations",
+        "normalizedPath": "/saas/locations",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/locations/{}",
+        "key": "GET /saas/saas-locations/{}",
         "method": "GET",
-        "path": "/saas-api/public-api/locations/{param}",
-        "normalizedPath": "/saas-api/public-api/locations/{}",
+        "path": "/saas/saas-locations/{param}",
+        "normalizedPath": "/saas/saas-locations/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "PUT /saas-api/public-api/locations/{}/subscription",
+        "key": "PUT /saas/update-saas-subscription/{}",
         "method": "PUT",
-        "path": "/saas-api/public-api/locations/{param}/subscription",
-        "normalizedPath": "/saas-api/public-api/locations/{}/subscription",
+        "path": "/saas/update-saas-subscription/{param}",
+        "normalizedPath": "/saas/update-saas-subscription/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "POST /saas-api/public-api/locations/{}/pause",
+        "key": "POST /saas/pause/{}",
         "method": "POST",
-        "path": "/saas-api/public-api/locations/{param}/pause",
-        "normalizedPath": "/saas-api/public-api/locations/{}/pause",
+        "path": "/saas/pause/{param}",
+        "normalizedPath": "/saas/pause/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "POST /saas-api/public-api/locations/{}/enable",
+        "key": "POST /saas/enable-saas/{}",
         "method": "POST",
-        "path": "/saas-api/public-api/locations/{param}/enable",
-        "normalizedPath": "/saas-api/public-api/locations/{}/enable",
+        "path": "/saas/enable-saas/{param}",
+        "normalizedPath": "/saas/enable-saas/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "PUT /saas-api/public-api/rebilling",
-        "method": "PUT",
-        "path": "/saas-api/public-api/rebilling",
-        "normalizedPath": "/saas-api/public-api/rebilling",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/plans",
-        "method": "GET",
-        "path": "/saas-api/public-api/plans",
-        "normalizedPath": "/saas-api/public-api/plans",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /saas-api/public-api/locations/bulk-disable",
+        "key": "POST /saas/update-rebilling/{}",
         "method": "POST",
-        "path": "/saas-api/public-api/locations/bulk-disable",
-        "normalizedPath": "/saas-api/public-api/locations/bulk-disable",
+        "path": "/saas/update-rebilling/{param}",
+        "normalizedPath": "/saas/update-rebilling/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "POST /saas-api/public-api/locations/bulk-enable",
+        "key": "GET /saas/agency-plans/{}",
+        "method": "GET",
+        "path": "/saas/agency-plans/{param}",
+        "normalizedPath": "/saas/agency-plans/{}",
+        "sourceFile": "src/tools/saas-tools.ts",
+        "caller": "makeRequest"
+      },
+      {
+        "key": "POST /saas/bulk-disable-saas/{}",
         "method": "POST",
-        "path": "/saas-api/public-api/locations/bulk-enable",
-        "normalizedPath": "/saas-api/public-api/locations/bulk-enable",
+        "path": "/saas/bulk-disable-saas/{param}",
+        "normalizedPath": "/saas/bulk-disable-saas/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/locations/{}/subscription",
-        "method": "GET",
-        "path": "/saas-api/public-api/locations/{param}/subscription",
-        "normalizedPath": "/saas-api/public-api/locations/{}/subscription",
+        "key": "POST /saas/bulk-enable-saas/{}",
+        "method": "POST",
+        "path": "/saas/bulk-enable-saas/{param}",
+        "normalizedPath": "/saas/bulk-enable-saas/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/locations/by-company",
+        "key": "GET /saas/get-saas-subscription/{}",
         "method": "GET",
-        "path": "/saas-api/public-api/locations/by-company",
-        "normalizedPath": "/saas-api/public-api/locations/by-company",
+        "path": "/saas/get-saas-subscription/{param}",
+        "normalizedPath": "/saas/get-saas-subscription/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/plans/{}",
+        "key": "GET /saas/saas-locations/{}",
         "method": "GET",
-        "path": "/saas-api/public-api/plans/{param}",
-        "normalizedPath": "/saas-api/public-api/plans/{}",
+        "path": "/saas/saas-locations/{param}",
+        "normalizedPath": "/saas/saas-locations/{}",
+        "sourceFile": "src/tools/saas-tools.ts",
+        "caller": "makeRequest"
+      },
+      {
+        "key": "GET /saas/saas-plan/{}",
+        "method": "GET",
+        "path": "/saas/saas-plan/{param}",
+        "normalizedPath": "/saas/saas-plan/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
@@ -20249,6 +20326,14 @@
         "path": "/triggers/{param}/duplicate",
         "normalizedPath": "/triggers/{}/duplicate",
         "sourceFile": "src/tools/triggers-tools.ts",
+        "caller": "makeRequest"
+      },
+      {
+        "key": "GET /users",
+        "method": "GET",
+        "path": "/users/",
+        "normalizedPath": "/users",
+        "sourceFile": "src/tools/users-tools.ts",
         "caller": "makeRequest"
       },
       {
@@ -21740,62 +21825,6 @@
         "caller": "official-spec-generated"
       },
       {
-        "key": "POST /funnels/lookup/redirect",
-        "method": "POST",
-        "path": "/funnels/lookup/redirect",
-        "normalizedPath": "/funnels/lookup/redirect",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "PATCH /funnels/lookup/redirect/{}",
-        "method": "PATCH",
-        "path": "/funnels/lookup/redirect/{id}",
-        "normalizedPath": "/funnels/lookup/redirect/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "DELETE /funnels/lookup/redirect/{}",
-        "method": "DELETE",
-        "path": "/funnels/lookup/redirect/{id}",
-        "normalizedPath": "/funnels/lookup/redirect/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /funnels/lookup/redirect/list",
-        "method": "GET",
-        "path": "/funnels/lookup/redirect/list",
-        "normalizedPath": "/funnels/lookup/redirect/list",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /funnels/funnel/list",
-        "method": "GET",
-        "path": "/funnels/funnel/list",
-        "normalizedPath": "/funnels/funnel/list",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /funnels/page",
-        "method": "GET",
-        "path": "/funnels/page",
-        "normalizedPath": "/funnels/page",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /funnels/page/count",
-        "method": "GET",
-        "path": "/funnels/page/count",
-        "normalizedPath": "/funnels/page/count",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
         "key": "GET /invoices/settings",
         "method": "GET",
         "path": "/invoices/settings",
@@ -22036,6 +22065,14 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "GET /saas-api/public-api/locations",
+        "method": "GET",
+        "path": "/saas-api/public-api/locations",
+        "normalizedPath": "/saas-api/public-api/locations",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "PUT /saas-api/public-api/update-saas-subscription/{}",
         "method": "PUT",
         "path": "/saas-api/public-api/update-saas-subscription/{locationId}",
@@ -22112,94 +22149,6 @@
         "method": "GET",
         "path": "/saas-api/public-api/saas-plan/{planId}",
         "normalizedPath": "/saas-api/public-api/saas-plan/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /saas/locations",
-        "method": "GET",
-        "path": "/saas/locations",
-        "normalizedPath": "/saas/locations",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "PUT /saas/update-saas-subscription/{}",
-        "method": "PUT",
-        "path": "/saas/update-saas-subscription/{locationId}",
-        "normalizedPath": "/saas/update-saas-subscription/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "POST /saas/bulk-disable-saas/{}",
-        "method": "POST",
-        "path": "/saas/bulk-disable-saas/{companyId}",
-        "normalizedPath": "/saas/bulk-disable-saas/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "POST /saas/enable-saas/{}",
-        "method": "POST",
-        "path": "/saas/enable-saas/{locationId}",
-        "normalizedPath": "/saas/enable-saas/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "POST /saas/pause/{}",
-        "method": "POST",
-        "path": "/saas/pause/{locationId}",
-        "normalizedPath": "/saas/pause/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "POST /saas/update-rebilling/{}",
-        "method": "POST",
-        "path": "/saas/update-rebilling/{companyId}",
-        "normalizedPath": "/saas/update-rebilling/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /saas/agency-plans/{}",
-        "method": "GET",
-        "path": "/saas/agency-plans/{companyId}",
-        "normalizedPath": "/saas/agency-plans/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /saas/get-saas-subscription/{}",
-        "method": "GET",
-        "path": "/saas/get-saas-subscription/{locationId}",
-        "normalizedPath": "/saas/get-saas-subscription/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "POST /saas/bulk-enable-saas/{}",
-        "method": "POST",
-        "path": "/saas/bulk-enable-saas/{companyId}",
-        "normalizedPath": "/saas/bulk-enable-saas/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /saas/saas-locations/{}",
-        "method": "GET",
-        "path": "/saas/saas-locations/{companyId}",
-        "normalizedPath": "/saas/saas-locations/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /saas/saas-plan/{}",
-        "method": "GET",
-        "path": "/saas/saas-plan/{planId}",
-        "normalizedPath": "/saas/saas-plan/{}",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -22416,14 +22365,6 @@
         "method": "GET",
         "path": "/surveys/submissions",
         "normalizedPath": "/surveys/submissions",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /users",
-        "method": "GET",
-        "path": "/users/",
-        "normalizedPath": "/users",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -23300,6 +23241,14 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "DELETE /locations/{}/custom-values/{}",
+        "method": "DELETE",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "DELETE /opportunities/lost-reason/{}",
         "method": "DELETE",
         "path": "/opportunities/lost-reason/{lostReasonId}",
@@ -23856,6 +23805,22 @@
         "method": "GET",
         "path": "/knowledge-bases/files/{fileId}",
         "normalizedPath": "/knowledge-bases/files/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /locations/{}/custom-values",
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values",
+        "normalizedPath": "/locations/{}/custom-values",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /locations/{}/custom-values/{}",
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -24676,6 +24641,14 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "POST /locations/{}/custom-values",
+        "method": "POST",
+        "path": "/locations/{locationId}/custom-values",
+        "normalizedPath": "/locations/{}/custom-values",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "POST /opportunities/lost-reason",
         "method": "POST",
         "path": "/opportunities/lost-reason",
@@ -25028,6 +25001,14 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "PUT /locations/{}/custom-values/{}",
+        "method": "PUT",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "PUT /locations/{}/features",
         "method": "PUT",
         "path": "/locations/{locationId}/features",
@@ -25108,12 +25089,12 @@
         "caller": "official-spec-generated"
       }
     ],
-    "filesScanned": 115
+    "filesScanned": 143
   },
   "comparison": {
-    "coveredCount": 925,
-    "officialUniqueCount": 925,
-    "localUniqueCount": 1171,
+    "coveredCount": 930,
+    "officialUniqueCount": 930,
+    "localUniqueCount": 1157,
     "coveragePercent": 100,
     "missingOfficial": [],
     "localOnly": [
@@ -25243,14 +25224,6 @@
         "path": "/email-isv/domains/{param}",
         "normalizedPath": "/email-isv/domains/{}",
         "sourceFile": "src/tools/email-isv-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "DELETE /funnels/{}/redirect/{}",
-        "method": "DELETE",
-        "path": "/funnels/{param}/redirect/{param}",
-        "normalizedPath": "/funnels/{}/redirect/{}",
-        "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
@@ -25702,46 +25675,6 @@
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels",
-        "method": "GET",
-        "path": "/funnels/",
-        "normalizedPath": "/funnels",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /funnels/{}",
-        "method": "GET",
-        "path": "/funnels/{param}",
-        "normalizedPath": "/funnels/{}",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /funnels/{}/pages",
-        "method": "GET",
-        "path": "/funnels/{param}/pages",
-        "normalizedPath": "/funnels/{}/pages",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /funnels/{}/pages/count",
-        "method": "GET",
-        "path": "/funnels/{param}/pages/count",
-        "normalizedPath": "/funnels/{}/pages/count",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /funnels/{}/redirect",
-        "method": "GET",
-        "path": "/funnels/{param}/redirect",
-        "normalizedPath": "/funnels/{}/redirect",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
         "key": "GET /integrations/connected",
         "method": "GET",
         "path": "/integrations/connected",
@@ -26110,46 +26043,6 @@
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/locations/by-company",
-        "method": "GET",
-        "path": "/saas-api/public-api/locations/by-company",
-        "normalizedPath": "/saas-api/public-api/locations/by-company",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/locations/{}",
-        "method": "GET",
-        "path": "/saas-api/public-api/locations/{param}",
-        "normalizedPath": "/saas-api/public-api/locations/{}",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/locations/{}/subscription",
-        "method": "GET",
-        "path": "/saas-api/public-api/locations/{param}/subscription",
-        "normalizedPath": "/saas-api/public-api/locations/{}/subscription",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/plans",
-        "method": "GET",
-        "path": "/saas-api/public-api/plans",
-        "normalizedPath": "/saas-api/public-api/plans",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/plans/{}",
-        "method": "GET",
-        "path": "/saas-api/public-api/plans/{param}",
-        "normalizedPath": "/saas-api/public-api/plans/{}",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
         "key": "GET /snapshots/{}",
         "method": "GET",
         "path": "/snapshots/{param}",
@@ -26347,14 +26240,6 @@
         "path": "/email-isv/providers/default",
         "normalizedPath": "/email-isv/providers/default",
         "sourceFile": "src/tools/email-isv-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "PATCH /funnels/{}/redirect/{}",
-        "method": "PATCH",
-        "path": "/funnels/{param}/redirect/{param}",
-        "normalizedPath": "/funnels/{}/redirect/{}",
-        "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
@@ -26622,14 +26507,6 @@
         "caller": "makeRequest"
       },
       {
-        "key": "POST /funnels/{}/redirect",
-        "method": "POST",
-        "path": "/funnels/{param}/redirect",
-        "normalizedPath": "/funnels/{}/redirect",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
         "key": "POST /notes/{}/restore",
         "method": "POST",
         "path": "/notes/{param}/restore",
@@ -26715,38 +26592,6 @@
         "path": "/reputation/reviews/{param}/reply",
         "normalizedPath": "/reputation/reviews/{}/reply",
         "sourceFile": "src/tools/reputation-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /saas-api/public-api/locations/bulk-disable",
-        "method": "POST",
-        "path": "/saas-api/public-api/locations/bulk-disable",
-        "normalizedPath": "/saas-api/public-api/locations/bulk-disable",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /saas-api/public-api/locations/bulk-enable",
-        "method": "POST",
-        "path": "/saas-api/public-api/locations/bulk-enable",
-        "normalizedPath": "/saas-api/public-api/locations/bulk-enable",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /saas-api/public-api/locations/{}/enable",
-        "method": "POST",
-        "path": "/saas-api/public-api/locations/{param}/enable",
-        "normalizedPath": "/saas-api/public-api/locations/{}/enable",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /saas-api/public-api/locations/{}/pause",
-        "method": "POST",
-        "path": "/saas-api/public-api/locations/{param}/pause",
-        "normalizedPath": "/saas-api/public-api/locations/{}/pause",
-        "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
@@ -27030,22 +26875,6 @@
         "caller": "makeRequest"
       },
       {
-        "key": "PUT /saas-api/public-api/locations/{}/subscription",
-        "method": "PUT",
-        "path": "/saas-api/public-api/locations/{param}/subscription",
-        "normalizedPath": "/saas-api/public-api/locations/{}/subscription",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "PUT /saas-api/public-api/rebilling",
-        "method": "PUT",
-        "path": "/saas-api/public-api/rebilling",
-        "normalizedPath": "/saas-api/public-api/rebilling",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
         "key": "PUT /surveys/{}",
         "method": "PUT",
         "path": "/surveys/{param}",
@@ -27203,8 +27032,8 @@
         "missing": 0
       },
       "locations": {
-        "official": 35,
-        "covered": 35,
+        "official": 40,
+        "covered": 40,
         "missing": 0
       },
       "marketplace": {
@@ -27223,8 +27052,8 @@
         "missing": 0
       },
       "objects": {
-        "official": 15,
-        "covered": 15,
+        "official": 9,
+        "covered": 9,
         "missing": 0
       },
       "opportunities": {
@@ -27308,6 +27137,11 @@
         "missing": 0
       },
       "countdown-timer": {
+        "official": 6,
+        "covered": 6,
+        "missing": 0
+      },
+      "notes": {
         "official": 6,
         "covered": 6,
         "missing": 0

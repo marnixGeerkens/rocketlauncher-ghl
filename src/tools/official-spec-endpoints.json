@@ -5565,293 +5565,6 @@
     ]
   },
   {
-    "name": "official_funnels_create_redirect",
-    "method": "POST",
-    "path": "/funnels/lookup/redirect",
-    "app": "funnels",
-    "summary": "Create Redirect",
-    "operationId": "create-redirect",
-    "versions": [
-      "2021-07-28",
-      "v3"
-    ],
-    "scopes": [
-      "funnels/redirect.write"
-    ],
-    "sourceFile": "apps/funnels.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [],
-    "queryParams": [],
-    "requestBodySchema": {
-      "$ref": "#/components/schemas/CreateRedirectParams"
-    }
-  },
-  {
-    "name": "official_funnels_update_redirect_by_id",
-    "method": "PATCH",
-    "path": "/funnels/lookup/redirect/{id}",
-    "app": "funnels",
-    "summary": "Update Redirect By Id",
-    "operationId": "update-redirect-by-id",
-    "versions": [
-      "2021-07-28",
-      "v3"
-    ],
-    "scopes": [
-      "funnels/redirect.write"
-    ],
-    "sourceFile": "apps/funnels.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "id"
-    ],
-    "queryParams": [],
-    "requestBodySchema": {
-      "$ref": "#/components/schemas/UpdateRedirectParams"
-    }
-  },
-  {
-    "name": "official_funnels_delete_redirect_by_id",
-    "method": "DELETE",
-    "path": "/funnels/lookup/redirect/{id}",
-    "app": "funnels",
-    "summary": "Delete Redirect By Id",
-    "operationId": "delete-redirect-by-id",
-    "versions": [
-      "2021-07-28",
-      "v3"
-    ],
-    "scopes": [
-      "funnels/redirect.write"
-    ],
-    "sourceFile": "apps/funnels.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "id"
-    ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      }
-    ]
-  },
-  {
-    "name": "official_funnels_fetch_redirects_list",
-    "method": "GET",
-    "path": "/funnels/lookup/redirect/list",
-    "app": "funnels",
-    "summary": "Fetch List of Redirects",
-    "operationId": "fetch-redirects-list",
-    "versions": [
-      "2021-07-28",
-      "v3"
-    ],
-    "scopes": [
-      "funnels/redirect.readonly"
-    ],
-    "sourceFile": "apps/funnels.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "limit",
-        "required": true,
-        "schema": {
-          "type": "number"
-        }
-      },
-      {
-        "name": "offset",
-        "required": true,
-        "schema": {
-          "type": "number"
-        }
-      },
-      {
-        "name": "search",
-        "required": false,
-        "schema": {
-          "type": "string"
-        }
-      }
-    ]
-  },
-  {
-    "name": "official_funnels_getfunnels",
-    "method": "GET",
-    "path": "/funnels/funnel/list",
-    "app": "funnels",
-    "summary": "Fetch List of Funnels",
-    "operationId": "getFunnels",
-    "versions": [],
-    "scopes": [],
-    "sourceFile": "apps/funnels.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "type",
-        "required": false,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "category",
-        "required": false,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "offset",
-        "required": false,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "limit",
-        "required": false,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "parentId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "name",
-        "required": false,
-        "schema": {
-          "type": "string"
-        }
-      }
-    ]
-  },
-  {
-    "name": "official_funnels_getpagesbyfunnelid",
-    "method": "GET",
-    "path": "/funnels/page",
-    "app": "funnels",
-    "summary": "Fetch list of funnel pages",
-    "operationId": "getPagesByFunnelId",
-    "versions": [],
-    "scopes": [],
-    "sourceFile": "apps/funnels.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "funnelId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "name",
-        "required": false,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "limit",
-        "required": true,
-        "schema": {
-          "type": "number"
-        }
-      },
-      {
-        "name": "offset",
-        "required": true,
-        "schema": {
-          "type": "number"
-        }
-      }
-    ]
-  },
-  {
-    "name": "official_funnels_getpagescountbyfunnelid",
-    "method": "GET",
-    "path": "/funnels/page/count",
-    "app": "funnels",
-    "summary": "Fetch count of funnel pages",
-    "operationId": "getPagesCountByFunnelId",
-    "versions": [],
-    "scopes": [],
-    "sourceFile": "apps/funnels.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "funnelId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "name",
-        "required": false,
-        "schema": {
-          "type": "string"
-        }
-      }
-    ]
-  },
-  {
     "name": "official_invoices_get_invoice_settings",
     "method": "GET",
     "path": "/invoices/settings",
@@ -6853,6 +6566,50 @@
     }
   },
   {
+    "name": "official_saas_api_locations_deprecated",
+    "method": "GET",
+    "path": "/saas-api/public-api/locations",
+    "app": "saas-api",
+    "summary": "Get locations by stripeId with companyId",
+    "operationId": "locations-deprecated",
+    "versions": [
+      "2021-04-15",
+      "v3"
+    ],
+    "scopes": [],
+    "sourceFile": "apps/saas-api.json",
+    "source": "official-ghl-openapi",
+    "stability": "official",
+    "deprecated": false,
+    "pathParams": [],
+    "queryParams": [
+      {
+        "name": "customerId",
+        "required": false,
+        "schema": {
+          "type": "string"
+        },
+        "description": "Stripe customer ID to find locations for"
+      },
+      {
+        "name": "subscriptionId",
+        "required": false,
+        "schema": {
+          "type": "string"
+        },
+        "description": "Stripe subscription ID to find locations for"
+      },
+      {
+        "name": "companyId",
+        "required": true,
+        "schema": {
+          "type": "string"
+        },
+        "description": "Company ID to filter locations"
+      }
+    ]
+  },
+  {
     "name": "official_saas_api_update_saas_subscription_deprecated",
     "method": "PUT",
     "path": "/saas-api/public-api/update-saas-subscription/{locationId}",
@@ -7104,299 +6861,6 @@
           "type": "string"
         },
         "description": "Company ID to filter SaaS plan"
-      }
-    ]
-  },
-  {
-    "name": "official_saas_api_locations",
-    "method": "GET",
-    "path": "/saas/locations",
-    "app": "saas-api",
-    "summary": "Get locations by stripeId with companyId",
-    "operationId": "locations",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [],
-    "queryParams": [
-      {
-        "name": "customerId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "subscriptionId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      },
-      {
-        "name": "companyId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      }
-    ]
-  },
-  {
-    "name": "official_saas_api_generate_payment_link",
-    "method": "PUT",
-    "path": "/saas/update-saas-subscription/{locationId}",
-    "app": "saas-api",
-    "summary": "Update SaaS subscription",
-    "operationId": "generate-payment-link",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "locationId"
-    ],
-    "queryParams": [],
-    "requestBodySchema": {
-      "$ref": "#/components/schemas/UpdateSubscriptionDto"
-    }
-  },
-  {
-    "name": "official_saas_api_bulk_disable_saas",
-    "method": "POST",
-    "path": "/saas/bulk-disable-saas/{companyId}",
-    "app": "saas-api",
-    "summary": "Disable SaaS for locations",
-    "operationId": "bulk-disable-saas",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "companyId"
-    ],
-    "queryParams": [],
-    "requestBodySchema": {
-      "$ref": "#/components/schemas/BulkDisableSaasDto"
-    }
-  },
-  {
-    "name": "official_saas_api_enable_saas_location",
-    "method": "POST",
-    "path": "/saas/enable-saas/{locationId}",
-    "app": "saas-api",
-    "summary": "Enable SaaS for Sub-Account (Formerly Location)",
-    "operationId": "enable-saas-location",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "locationId"
-    ],
-    "queryParams": [],
-    "requestBodySchema": {
-      "$ref": "#/components/schemas/EnableSaasDto"
-    }
-  },
-  {
-    "name": "official_saas_api_pause_location",
-    "method": "POST",
-    "path": "/saas/pause/{locationId}",
-    "app": "saas-api",
-    "summary": "Pause location",
-    "operationId": "pause-location",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "locationId"
-    ],
-    "queryParams": [],
-    "requestBodySchema": {
-      "$ref": "#/components/schemas/PauseLocationDto"
-    }
-  },
-  {
-    "name": "official_saas_api_update_rebilling",
-    "method": "POST",
-    "path": "/saas/update-rebilling/{companyId}",
-    "app": "saas-api",
-    "summary": "Update Rebilling",
-    "operationId": "update-rebilling",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "companyId"
-    ],
-    "queryParams": [],
-    "requestBodySchema": {
-      "$ref": "#/components/schemas/UpdateRebillingDto"
-    }
-  },
-  {
-    "name": "official_saas_api_get_agency_plans",
-    "method": "GET",
-    "path": "/saas/agency-plans/{companyId}",
-    "app": "saas-api",
-    "summary": "Get Agency Plans",
-    "operationId": "get-agency-plans",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "companyId"
-    ],
-    "queryParams": []
-  },
-  {
-    "name": "official_saas_api_get_location_subscription",
-    "method": "GET",
-    "path": "/saas/get-saas-subscription/{locationId}",
-    "app": "saas-api",
-    "summary": "Get Location Subscription Details",
-    "operationId": "get-location-subscription",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "locationId"
-    ],
-    "queryParams": [
-      {
-        "name": "companyId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
-      }
-    ]
-  },
-  {
-    "name": "official_saas_api_bulk_enable_saas",
-    "method": "POST",
-    "path": "/saas/bulk-enable-saas/{companyId}",
-    "app": "saas-api",
-    "summary": "Bulk Enable SaaS",
-    "operationId": "bulk-enable-saas",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "companyId"
-    ],
-    "queryParams": [],
-    "requestBodySchema": {
-      "$ref": "#/components/schemas/BulkEnableSaasRequestDto"
-    }
-  },
-  {
-    "name": "official_saas_api_get_saas_locations",
-    "method": "GET",
-    "path": "/saas/saas-locations/{companyId}",
-    "app": "saas-api",
-    "summary": "Get SaaS Locations",
-    "operationId": "get-saas-locations",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "companyId"
-    ],
-    "queryParams": [
-      {
-        "name": "page",
-        "required": true,
-        "schema": {
-          "type": "number"
-        }
-      }
-    ]
-  },
-  {
-    "name": "official_saas_api_get_saas_plan",
-    "method": "GET",
-    "path": "/saas/saas-plan/{planId}",
-    "app": "saas-api",
-    "summary": "Get SaaS Plan",
-    "operationId": "get-saas-plan",
-    "versions": [
-      "2021-04-15",
-      "v3"
-    ],
-    "scopes": [],
-    "sourceFile": "apps/saas-api.json",
-    "source": "official-ghl-openapi",
-    "stability": "official",
-    "deprecated": false,
-    "pathParams": [
-      "planId"
-    ],
-    "queryParams": [
-      {
-        "name": "companyId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
       }
     ]
   },
@@ -8362,34 +7826,6 @@
           "type": "string"
         },
         "description": "Get submission by ending of this date. By default it will be current date(YYYY-MM-DD)."
-      }
-    ]
-  },
-  {
-    "name": "official_users_get_user_by_location",
-    "method": "GET",
-    "path": "/users/",
-    "app": "users",
-    "summary": "Get User by Location",
-    "operationId": "get-user-by-location",
-    "versions": [
-      "2021-07-28"
-    ],
-    "scopes": [
-      "users.readonly"
-    ],
-    "sourceFile": "apps/users.json",
-    "source": "official-ghl-openapi",
-    "stability": "deprecated",
-    "deprecated": true,
-    "pathParams": [],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": true,
-        "schema": {
-          "type": "string"
-        }
       }
     ]
   },
@@ -11726,6 +11162,29 @@
     "queryParams": []
   },
   {
+    "name": "official_locations_deletecustomvalue",
+    "method": "DELETE",
+    "path": "/locations/{locationId}/custom-values/{id}",
+    "app": "locations",
+    "summary": "Delete Custom Value",
+    "operationId": "deleteCustomValue",
+    "versions": [
+      "v3"
+    ],
+    "scopes": [
+      "locations/customValues.write"
+    ],
+    "sourceFile": "live-docs:v3/locations/delete-custom-value-v-3",
+    "source": "live-ghl-docs",
+    "stability": "live-docs-supplemental",
+    "deprecated": false,
+    "pathParams": [
+      "locationId",
+      "id"
+    ],
+    "queryParams": []
+  },
+  {
     "name": "official_opportunities_deletelostreason",
     "method": "DELETE",
     "path": "/opportunities/lost-reason/{lostReasonId}",
@@ -11811,16 +11270,7 @@
     "pathParams": [
       "folderId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_revokefoldermember",
@@ -11843,16 +11293,7 @@
       "folderId",
       "userId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_deletelist",
@@ -11874,16 +11315,7 @@
     "pathParams": [
       "listId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_removeataskfromadditionallist",
@@ -11906,16 +11338,7 @@
       "listId",
       "taskId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_revokelistmember",
@@ -11938,16 +11361,7 @@
       "listId",
       "userId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_deleterecurringtask",
@@ -11969,16 +11383,7 @@
     "pathParams": [
       "id"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_deletespace",
@@ -12000,16 +11405,7 @@
     "pathParams": [
       "spaceId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_revokespacemember",
@@ -12032,16 +11428,7 @@
       "spaceId",
       "userId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_deleteataskorsubtask",
@@ -12063,16 +11450,7 @@
     "pathParams": [
       "taskId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_deleteacomment",
@@ -12095,16 +11473,7 @@
       "taskId",
       "commentId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_social_planner_deleteawatermarktemplatebyid",
@@ -13225,7 +12594,7 @@
         "schema": {
           "type": "string"
         },
-        "description": "Exact email to look up (case-insensitive), mutually exclusive with `phone`."
+        "description": "Required when `phone` is not sent. Exact email to look up (case-insensitive). Send `email` or `phone`, not both: a request with both, or with neither, returns 400."
       },
       {
         "name": "phone",
@@ -13233,7 +12602,7 @@
         "schema": {
           "type": "string"
         },
-        "description": "Exact phone number to look up, in E.164 format, mutually exclusive with `email`."
+        "description": "Required when `email` is not sent. Phone number to look up. Send it in E.164 format, for example `+14155550123`. A number without a country code is read as a number in the location's country (US if the location has no country). Matches the primary phone and additional phone numbers. Send `phone` ..."
       },
       {
         "name": "nextCursor",
@@ -14352,6 +13721,51 @@
     "queryParams": []
   },
   {
+    "name": "official_locations_getcustomvalues",
+    "method": "GET",
+    "path": "/locations/{locationId}/custom-values",
+    "app": "locations",
+    "summary": "Get Custom Values",
+    "operationId": "getCustomValues",
+    "versions": [
+      "v3"
+    ],
+    "scopes": [
+      "locations/customValues.readonly"
+    ],
+    "sourceFile": "live-docs:v3/locations/get-custom-values-v-3",
+    "source": "live-ghl-docs",
+    "stability": "live-docs-supplemental",
+    "deprecated": false,
+    "pathParams": [
+      "locationId"
+    ],
+    "queryParams": []
+  },
+  {
+    "name": "official_locations_getcustomvalue",
+    "method": "GET",
+    "path": "/locations/{locationId}/custom-values/{id}",
+    "app": "locations",
+    "summary": "Get Custom Value",
+    "operationId": "getCustomValue",
+    "versions": [
+      "v3"
+    ],
+    "scopes": [
+      "locations/customValues.readonly"
+    ],
+    "sourceFile": "live-docs:v3/locations/get-custom-value-v-3",
+    "source": "live-ghl-docs",
+    "stability": "live-docs-supplemental",
+    "deprecated": false,
+    "pathParams": [
+      "locationId",
+      "id"
+    ],
+    "queryParams": []
+  },
+  {
     "name": "official_locations_getsubaccountfeatures",
     "method": "GET",
     "path": "/locations/{locationId}/features",
@@ -14526,16 +13940,7 @@
     "pathParams": [
       "folderId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_getlistsinfolder",
@@ -14628,14 +14033,6 @@
           "type": "number"
         },
         "description": "Page size for the unified `users` list. Defaults to 50; capped server-side at 50."
-      },
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
       }
     ]
   },
@@ -14659,16 +14056,7 @@
     "pathParams": [
       "listId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_getliststatuses",
@@ -14690,16 +14078,7 @@
     "pathParams": [
       "listId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_gettasks",
@@ -14734,20 +14113,12 @@
         "description": "Maximum number of tasks per page. Defaults to 50."
       },
       {
-        "name": "searchAfter",
+        "name": "cursor",
         "required": false,
         "schema": {
           "type": "string"
         },
-        "description": "Opaque searchAfter from the previous response `searchAfter` (base64url-encoded JSON array). Pass the string back verbatim. Legacy JSON array strings (e.g. `[1738683828372,\"taskId\"]`) are also accepted."
-      },
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
+        "description": "Opaque cursor from the previous response `nextCursor`, JSON-encoded as a string. `nextCursor` is an array (typically `[sortValue, taskId]`); pass `JSON.stringify(nextCursor)` here. Example: `[1738683828372,\"taskId\"]`."
       }
     ]
   },
@@ -14792,14 +14163,6 @@
           "type": "number"
         },
         "description": "Page size for the unified `users` list. Defaults to 50; capped server-side at 50."
-      },
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
       }
     ]
   },
@@ -14823,16 +14186,7 @@
     "pathParams": [
       "id"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_getallspaces",
@@ -14852,16 +14206,7 @@
     "stability": "live-docs-supplemental",
     "deprecated": false,
     "pathParams": [],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_getspace",
@@ -14883,16 +14228,7 @@
     "pathParams": [
       "spaceId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_getfolders",
@@ -15014,16 +14350,7 @@
     "pathParams": [
       "spaceId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_getuserswithspaceaccess",
@@ -15066,14 +14393,6 @@
           "type": "number"
         },
         "description": "Page size for the unified `users` list. Defaults to 50; capped server-side at 50."
-      },
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
       }
     ]
   },
@@ -15097,16 +14416,7 @@
     "pathParams": [
       "taskId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_gettaskcomments",
@@ -15149,14 +14459,6 @@
           "type": "number"
         },
         "description": "Items per page. Defaults to 50."
-      },
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
       }
     ]
   },
@@ -15180,16 +14482,7 @@
     "pathParams": [
       "taskId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_saas_api_getlocationwalletbalance_2",
@@ -16611,16 +15904,7 @@
     "pathParams": [
       "folderId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -16684,16 +15968,7 @@
     "pathParams": [
       "listId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -16757,16 +16032,7 @@
     "pathParams": [
       "spaceId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -16830,16 +16096,7 @@
     "pathParams": [
       "taskId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -16945,16 +16202,7 @@
       "taskId",
       "commentId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -18936,7 +18184,7 @@
               },
               "operator": {
                 "type": "string",
-                "description": "Operator (filter item), e.g. `eq`, `not_eq`, `contains`, `not_contains`, `exists`, `not_exists`, `range`, `gt`, `gte`, `lt`, `lte`. See the Filters reference for the operators each field supports."
+                "description": "Operator (filter item), e.g. `eq`, `not_eq`, `contains`, `not_contains`, `exists`, `not_exists`, `range`. See the filters reference on Search Contacts for the operators each field supports."
               },
               "value": {
                 "description": "Value to compare with (filter item). Not sent for `exists` / `not_exists`; `{ gte, lte, gt, lt }` for `range`.",
@@ -21390,6 +20638,44 @@
     "queryParams": []
   },
   {
+    "name": "official_locations_createcustomvalue",
+    "method": "POST",
+    "path": "/locations/{locationId}/custom-values",
+    "app": "locations",
+    "summary": "Create Custom Value",
+    "operationId": "createCustomValue",
+    "versions": [
+      "v3"
+    ],
+    "scopes": [
+      "locations/customValues.write"
+    ],
+    "sourceFile": "live-docs:v3/locations/create-custom-value-v-3",
+    "source": "live-ghl-docs",
+    "stability": "live-docs-supplemental",
+    "deprecated": false,
+    "pathParams": [
+      "locationId"
+    ],
+    "queryParams": [],
+    "requestBodySchema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name/label of the custom value. Leading and trailing spaces are removed. On create, the merge key (`fieldKey`) is built from it: runs of whitespace (spaces, tabs, new lines) become `_`, every character other than a-z, A-Z, 0-9 and `_` is removed (accented letters included), and the result is lowe..."
+        },
+        "value": {
+          "type": "string",
+          "description": "The value to store for this custom value. Optional: a custom value can be created without one. Leading and trailing spaces are removed. There is no length limit."
+        }
+      },
+      "required": [
+        "name"
+      ]
+    }
+  },
+  {
     "name": "official_opportunities_createlostreason",
     "method": "POST",
     "path": "/opportunities/lost-reason",
@@ -21689,16 +20975,7 @@
     "pathParams": [
       "folderId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -21765,16 +21042,7 @@
     "pathParams": [
       "listId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -21884,16 +21152,7 @@
       "listId",
       "taskId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ]
+    "queryParams": []
   },
   {
     "name": "official_projects_createrecurringtask",
@@ -21913,16 +21172,7 @@
     "stability": "live-docs-supplemental",
     "deprecated": false,
     "pathParams": [],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -22009,6 +21259,15 @@
                 "dueAfterSeconds": {
                   "type": "number",
                   "description": "Due after seconds"
+                },
+                "repeatBasedOn": {
+                  "type": "string",
+                  "enum": [
+                    "dueDate",
+                    "startDate",
+                    "dateAdded"
+                  ],
+                  "description": "What date recurrence is based on. dueDate = ClickUp-like On schedule (fire on due, next due = due+interval). startDate = fire on start. dateAdded / omit = legacy (fire from create/startDate, due = spawn+dueAfterSeconds). Allowed: `dueDate`, `startDate`, `dateAdded`."
                 }
               },
               "required": [
@@ -22050,16 +21309,7 @@
     "stability": "live-docs-supplemental",
     "deprecated": false,
     "pathParams": [],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -22126,16 +21376,7 @@
     "pathParams": [
       "spaceId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -22202,16 +21443,7 @@
     "pathParams": [
       "spaceId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -22278,16 +21510,7 @@
     "pathParams": [
       "taskId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -22332,16 +21555,7 @@
     "stability": "live-docs-supplemental",
     "deprecated": false,
     "pathParams": [],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -22378,16 +21592,7 @@
     "stability": "live-docs-supplemental",
     "deprecated": false,
     "pathParams": [],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -22397,12 +21602,22 @@
           "minimum": 1,
           "maximum": 100
         },
-        "searchAfter": {
-          "description": "Opaque searchAfter from the previous response `searchAfter` (base64url-encoded JSON array). Pass the string back verbatim. A legacy decoded JSON array is also accepted.",
+        "cursor": {
+          "description": "Opaque cursor from the previous response `nextCursor`. Pass the array directly (do not JSON-stringify).",
           "allOf": [
             {
-              "type": "string",
-              "description": "Opaque searchAfter (base64url-encoded JSON array, typically `[sortValue, taskId]`). Pass back verbatim as Get Tasks query `searchAfter` or Search Tasks body `searchAfter`.",
+              "type": "array",
+              "description": "Opaque search-after cursor tuple (typically `[sortValue, taskId]`). Pass back as Search Tasks `cursor` (array) or `JSON.stringify` it for Get Tasks query `cursor`.",
+              "items": {
+                "oneOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "string"
+                  }
+                ]
+              },
               "title": "ProjectsTaskCursor"
             }
           ]
@@ -22536,7 +21751,7 @@
             "properties": {
               "field": {
                 "type": "string",
-                "description": "Field to sort by. Allowed: `dueDate`, `startDate`, `createdAt`, `updatedAt`. These tie-break safely with the `[sortValue, taskId]` searchAfter tuple.",
+                "description": "Field to sort by. Allowed: `dueDate`, `startDate`, `createdAt`, `updatedAt`. These tie-break safely with the `[sortValue, taskId]` cursor.",
                 "enum": [
                   "dueDate",
                   "startDate",
@@ -25863,6 +25078,45 @@
     }
   },
   {
+    "name": "official_locations_updatecustomvalue",
+    "method": "PUT",
+    "path": "/locations/{locationId}/custom-values/{id}",
+    "app": "locations",
+    "summary": "Update Custom Value",
+    "operationId": "updateCustomValue",
+    "versions": [
+      "v3"
+    ],
+    "scopes": [
+      "locations/customValues.write"
+    ],
+    "sourceFile": "live-docs:v3/locations/update-custom-value-v-3",
+    "source": "live-ghl-docs",
+    "stability": "live-docs-supplemental",
+    "deprecated": false,
+    "pathParams": [
+      "locationId",
+      "id"
+    ],
+    "queryParams": [],
+    "requestBodySchema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name/label of the custom value. Leading and trailing spaces are removed. On create, the merge key (`fieldKey`) is built from it: runs of whitespace (spaces, tabs, new lines) become `_`, every character other than a-z, A-Z, 0-9 and `_` is removed (accented letters included), and the result is lowe..."
+        },
+        "value": {
+          "type": "string",
+          "description": "The value to store for this custom value. Optional: a custom value can be created without one. Leading and trailing spaces are removed. There is no length limit."
+        }
+      },
+      "required": [
+        "name"
+      ]
+    }
+  },
+  {
     "name": "official_locations_updatesubaccountfeatures",
     "method": "PUT",
     "path": "/locations/{locationId}/features",
@@ -26164,16 +25418,7 @@
     "pathParams": [
       "id"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
@@ -26260,6 +25505,15 @@
                 "dueAfterSeconds": {
                   "type": "number",
                   "description": "Due after seconds"
+                },
+                "repeatBasedOn": {
+                  "type": "string",
+                  "enum": [
+                    "dueDate",
+                    "startDate",
+                    "dateAdded"
+                  ],
+                  "description": "What date recurrence is based on. dueDate = ClickUp-like On schedule (fire on due, next due = due+interval). startDate = fire on start. dateAdded / omit = legacy (fire from create/startDate, due = spawn+dueAfterSeconds). Allowed: `dueDate`, `startDate`, `dateAdded`."
                 }
               },
               "required": [
@@ -26299,28 +25553,25 @@
     "pathParams": [
       "spaceId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {
         "groups": {
-          "description": "Complete status groups for the space (full replace — not a partial merge). Tasks that still reference a removed status key keep that key until updated; clients should migrate those tasks before removing keys.",
+          "description": "Full status-groups configuration for the space (replace-all). Must include exactly the 4 fixed system groups (to_do, doing, done, closed). Existing group/status keys cannot be removed; labels/colors/positions may change; new status keys may be added. Status keys must be unique across all groups.",
           "type": "array",
           "items": {
             "type": "object",
             "properties": {
               "key": {
                 "type": "string",
-                "description": "Unique key for the group. Letters, digits, and underscores only (no spaces or special characters).",
+                "description": "Fixed group key. Must be one of the system groups (to_do, doing, done, closed). Letters, digits, and underscores only. Allowed: `to_do`, `doing`, `done`, `closed`.",
+                "enum": [
+                  "to_do",
+                  "doing",
+                  "done",
+                  "closed"
+                ],
                 "pattern": "^[A-Za-z0-9_]+$"
               },
               "label": {
@@ -26406,16 +25657,7 @@
     "pathParams": [
       "taskId"
     ],
-    "queryParams": [
-      {
-        "name": "locationId",
-        "required": false,
-        "schema": {
-          "type": "string"
-        },
-        "description": "Location id. **Required for `channel: APP`.** Ignored for OAuth/PIT — those use the location on the auth token. Do not send in path, body, or headers."
-      }
-    ],
+    "queryParams": [],
     "requestBodySchema": {
       "type": "object",
       "properties": {

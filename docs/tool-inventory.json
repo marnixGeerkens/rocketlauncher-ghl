@@ -5400,7 +5400,7 @@
     {
       "name": "get_funnel",
       "module": "funnels",
-      "description": "Get a specific funnel by ID with all its pages",
+      "description": "Get a specific funnel by ID. The public API has no single-funnel endpoint, so this lists funnels for the location and filters client-side by funnelId.",
       "category": "funnels",
       "access": "read",
       "destructive": false,
@@ -5448,14 +5448,15 @@
     {
       "name": "create_funnel_redirect",
       "module": "funnels",
-      "description": "Create a URL redirect for a funnel",
+      "description": "Create a URL redirect (domain + path to target) for the location",
       "category": "funnels",
       "access": "write",
       "destructive": false,
       "readOnly": false,
       "idempotent": false,
       "required": [
-        "funnelId",
+        "domain",
+        "path",
         "target",
         "action"
       ],
@@ -5466,15 +5467,16 @@
     {
       "name": "update_funnel_redirect",
       "module": "funnels",
-      "description": "Update an existing funnel redirect",
+      "description": "Update an existing redirect (target + action)",
       "category": "funnels",
       "access": "write",
       "destructive": false,
       "readOnly": false,
       "idempotent": true,
       "required": [
-        "funnelId",
-        "redirectId"
+        "redirectId",
+        "target",
+        "action"
       ],
       "scopes": [],
       "source": "local-tool-module",
@@ -5483,14 +5485,13 @@
     {
       "name": "delete_funnel_redirect",
       "module": "funnels",
-      "description": "Delete a funnel redirect",
+      "description": "Delete a redirect",
       "category": "funnels",
       "access": "delete",
       "destructive": true,
       "readOnly": false,
       "idempotent": true,
       "required": [
-        "funnelId",
         "redirectId"
       ],
       "scopes": [],
@@ -5500,15 +5501,13 @@
     {
       "name": "get_funnel_redirects",
       "module": "funnels",
-      "description": "List all redirects for a funnel",
+      "description": "List redirects for the location (redirects are location-scoped, not per funnel)",
       "category": "funnels",
       "access": "read",
       "destructive": false,
       "readOnly": true,
       "idempotent": true,
-      "required": [
-        "funnelId"
-      ],
+      "required": [],
       "scopes": [],
       "source": "local-tool-module",
       "stability": "legacy-compatible"
@@ -7045,14 +7044,15 @@
     {
       "name": "get_saas_locations",
       "module": "saas",
-      "description": "Get all sub-accounts/locations for a SaaS agency. Requires agency-level access.",
+      "description": "Get SaaS locations by Stripe customer ID and subscription ID for a company. Requires agency-level access.",
       "category": "saas",
       "access": "read",
       "destructive": false,
       "readOnly": true,
       "idempotent": true,
       "required": [
-        "companyId"
+        "customerId",
+        "subscriptionId"
       ],
       "scopes": [],
       "source": "local-tool-module",
@@ -7061,14 +7061,13 @@
     {
       "name": "get_saas_location",
       "module": "saas",
-      "description": "Get a specific sub-account/location by ID at the agency level",
+      "description": "Get a specific SaaS location by ID. No direct V2 endpoint exists: lists /saas/saas-locations/{companyId} (page 1 by default) and filters client-side by location ID.",
       "category": "saas",
       "access": "read",
       "destructive": false,
       "readOnly": true,
       "idempotent": true,
       "required": [
-        "companyId",
         "locationId"
       ],
       "scopes": [],
@@ -7078,15 +7077,16 @@
     {
       "name": "update_saas_subscription",
       "module": "saas",
-      "description": "Update SaaS subscription settings for a location",
+      "description": "Update the Stripe subscription linked to a SaaS location",
       "category": "saas",
       "access": "write",
       "destructive": false,
       "readOnly": false,
       "idempotent": true,
       "required": [
-        "companyId",
-        "locationId"
+        "locationId",
+        "subscriptionId",
+        "customerId"
       ],
       "scopes": [],
       "source": "local-tool-module",
@@ -7095,14 +7095,13 @@
     {
       "name": "pause_saas_location",
       "module": "saas",
-      "description": "Pause a SaaS sub-account/location",
+      "description": "Pause or unpause a SaaS sub-account/location",
       "category": "saas",
-      "access": "read",
+      "access": "write",
       "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
+      "readOnly": false,
+      "idempotent": false,
       "required": [
-        "companyId",
         "locationId",
         "paused"
       ],
@@ -7113,16 +7112,14 @@
     {
       "name": "enable_saas_location",
       "module": "saas",
-      "description": "Enable or disable SaaS features for a location",
+      "description": "Enable SaaS for a location. Extra args are passed through to the request body.",
       "category": "saas",
-      "access": "read",
+      "access": "write",
       "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
+      "readOnly": false,
+      "idempotent": false,
       "required": [
-        "companyId",
-        "locationId",
-        "enabled"
+        "locationId"
       ],
       "scopes": [],
       "source": "local-tool-module",
@@ -7131,14 +7128,16 @@
     {
       "name": "rebilling_update",
       "module": "saas",
-      "description": "Update rebilling configuration for agency",
+      "description": "Update rebilling configuration for a product across locations",
       "category": "saas",
       "access": "write",
       "destructive": false,
       "readOnly": false,
       "idempotent": false,
       "required": [
-        "companyId"
+        "product",
+        "locationIds",
+        "config"
       ],
       "scopes": [],
       "source": "local-tool-module",
@@ -7153,9 +7152,7 @@
       "destructive": false,
       "readOnly": true,
       "idempotent": true,
-      "required": [
-        "companyId"
-      ],
+      "required": [],
       "scopes": [],
       "source": "local-tool-module",
       "stability": "private-or-unstable"
@@ -7170,7 +7167,6 @@
       "readOnly": false,
       "idempotent": false,
       "required": [
-        "companyId",
         "locationIds"
       ],
       "scopes": [],
@@ -7187,8 +7183,8 @@
       "readOnly": false,
       "idempotent": false,
       "required": [
-        "companyId",
-        "locationIds"
+        "locationIds",
+        "saasPlanId"
       ],
       "scopes": [],
       "source": "local-tool-module",
@@ -7204,7 +7200,6 @@
       "readOnly": true,
       "idempotent": true,
       "required": [
-        "companyId",
         "locationId"
       ],
       "scopes": [],
@@ -7214,15 +7209,13 @@
     {
       "name": "list_saas_locations_by_company",
       "module": "saas",
-      "description": "List all SaaS-enabled locations under a company",
+      "description": "List all SaaS-enabled locations under a company (paginated)",
       "category": "saas",
       "access": "read",
       "destructive": false,
       "readOnly": true,
       "idempotent": true,
-      "required": [
-        "companyId"
-      ],
+      "required": [],
       "scopes": [],
       "source": "local-tool-module",
       "stability": "private-or-unstable"
@@ -7237,7 +7230,6 @@
       "readOnly": true,
       "idempotent": true,
       "required": [
-        "companyId",
         "planId"
       ],
       "scopes": [],
@@ -7478,7 +7470,7 @@
     {
       "name": "create_snapshot_share_link",
       "module": "snapshots",
-      "description": "Generate a shareable link for a snapshot so it can be distributed or imported by other agencies",
+      "description": "Generate a shareable link for a snapshot so it can be distributed or imported by other agencies. WARNING: GHL mints a NEW token every time this is called for the same snapshot (not idempotent) — whatever link was previously distributed goes dead. Call once, then never again for that snapshot; use `get_snapshot`/`get_snapshots` (read-only) to inspect it instead.",
       "category": "snapshots",
       "access": "write",
       "destructive": false,
@@ -10389,10 +10381,10 @@
       "module": "officialSpec",
       "description": "Get keyword ideas Official GHL API endpoint: POST /ad-publishing/google/keyword-ideas. Version: 2021-07-28. Scopes: adPublishing.readonly. Uses configured locationId when omitted.",
       "category": "official-ad-manager",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "adPublishing.readonly"
@@ -12245,146 +12237,6 @@
       "operationId": "get-custom-menus"
     },
     {
-      "name": "official_funnels_create_redirect",
-      "module": "officialSpec",
-      "description": "Create Redirect Official GHL API endpoint: POST /funnels/lookup/redirect. Version: 2021-07-28. Scopes: funnels/redirect.write.",
-      "category": "official-funnels",
-      "access": "write",
-      "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
-      "required": [],
-      "scopes": [
-        "funnels/redirect.write"
-      ],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "POST",
-      "path": "/funnels/lookup/redirect",
-      "operationId": "create-redirect"
-    },
-    {
-      "name": "official_funnels_update_redirect_by_id",
-      "module": "officialSpec",
-      "description": "Update Redirect By Id Official GHL API endpoint: PATCH /funnels/lookup/redirect/{id}. Version: 2021-07-28. Scopes: funnels/redirect.write.",
-      "category": "official-funnels",
-      "access": "write",
-      "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
-      "required": [
-        "id"
-      ],
-      "scopes": [
-        "funnels/redirect.write"
-      ],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "PATCH",
-      "path": "/funnels/lookup/redirect/{id}",
-      "operationId": "update-redirect-by-id"
-    },
-    {
-      "name": "official_funnels_delete_redirect_by_id",
-      "module": "officialSpec",
-      "description": "Delete Redirect By Id Official GHL API endpoint: DELETE /funnels/lookup/redirect/{id}. Version: 2021-07-28. Scopes: funnels/redirect.write. Uses configured locationId when omitted.",
-      "category": "official-funnels",
-      "access": "delete",
-      "destructive": true,
-      "readOnly": false,
-      "idempotent": true,
-      "required": [
-        "id"
-      ],
-      "scopes": [
-        "funnels/redirect.write"
-      ],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "DELETE",
-      "path": "/funnels/lookup/redirect/{id}",
-      "operationId": "delete-redirect-by-id"
-    },
-    {
-      "name": "official_funnels_fetch_redirects_list",
-      "module": "officialSpec",
-      "description": "Fetch List of Redirects Official GHL API endpoint: GET /funnels/lookup/redirect/list. Version: 2021-07-28. Scopes: funnels/redirect.readonly. Uses configured locationId when omitted.",
-      "category": "official-funnels",
-      "access": "read",
-      "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
-      "required": [
-        "limit",
-        "offset"
-      ],
-      "scopes": [
-        "funnels/redirect.readonly"
-      ],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "GET",
-      "path": "/funnels/lookup/redirect/list",
-      "operationId": "fetch-redirects-list"
-    },
-    {
-      "name": "official_funnels_getfunnels",
-      "module": "officialSpec",
-      "description": "Fetch List of Funnels Official GHL API endpoint: GET /funnels/funnel/list. Uses configured locationId when omitted.",
-      "category": "official-funnels",
-      "access": "read",
-      "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
-      "required": [],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "GET",
-      "path": "/funnels/funnel/list",
-      "operationId": "getFunnels"
-    },
-    {
-      "name": "official_funnels_getpagesbyfunnelid",
-      "module": "officialSpec",
-      "description": "Fetch list of funnel pages Official GHL API endpoint: GET /funnels/page. Uses configured locationId when omitted.",
-      "category": "official-funnels",
-      "access": "read",
-      "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
-      "required": [
-        "funnelId",
-        "limit",
-        "offset"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "GET",
-      "path": "/funnels/page",
-      "operationId": "getPagesByFunnelId"
-    },
-    {
-      "name": "official_funnels_getpagescountbyfunnelid",
-      "module": "officialSpec",
-      "description": "Fetch count of funnel pages Official GHL API endpoint: GET /funnels/page/count. Uses configured locationId when omitted.",
-      "category": "official-funnels",
-      "access": "read",
-      "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
-      "required": [
-        "funnelId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "GET",
-      "path": "/funnels/page/count",
-      "operationId": "getPagesCountByFunnelId"
-    },
-    {
       "name": "official_invoices_get_invoice_settings",
       "module": "officialSpec",
       "description": "Get Invoice Settings Official GHL API endpoint: GET /invoices/settings. Version: 2021-07-28. Scopes: invoices.readonly.",
@@ -12842,10 +12694,10 @@
       "module": "officialSpec",
       "description": "Search Opportunities Official GHL API endpoint: POST /opportunities/search. Version: 2021-07-28. Scopes: opportunities.readonly.",
       "category": "official-opportunities",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "opportunities.readonly"
@@ -12955,6 +12807,25 @@
       "method": "POST",
       "path": "/products/store/{storeId}/priority",
       "operationId": "update-display-priority"
+    },
+    {
+      "name": "official_saas_api_locations_deprecated",
+      "module": "officialSpec",
+      "description": "Get locations by stripeId with companyId Official GHL API endpoint: GET /saas-api/public-api/locations. Version: 2021-04-15.",
+      "category": "official-saas-api",
+      "access": "read",
+      "destructive": false,
+      "readOnly": true,
+      "idempotent": true,
+      "required": [
+        "companyId"
+      ],
+      "scopes": [],
+      "source": "official-ghl-openapi",
+      "stability": "official",
+      "method": "GET",
+      "path": "/saas-api/public-api/locations",
+      "operationId": "locations-deprecated"
     },
     {
       "name": "official_saas_api_update_saas_subscription_deprecated",
@@ -13147,220 +13018,6 @@
       "method": "GET",
       "path": "/saas-api/public-api/saas-plan/{planId}",
       "operationId": "get-saas-plan-deprecated"
-    },
-    {
-      "name": "official_saas_api_locations",
-      "module": "officialSpec",
-      "description": "Get locations by stripeId with companyId Official GHL API endpoint: GET /saas/locations. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "read",
-      "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
-      "required": [
-        "customerId",
-        "subscriptionId",
-        "companyId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "GET",
-      "path": "/saas/locations",
-      "operationId": "locations"
-    },
-    {
-      "name": "official_saas_api_generate_payment_link",
-      "module": "officialSpec",
-      "description": "Update SaaS subscription Official GHL API endpoint: PUT /saas/update-saas-subscription/{locationId}. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "write",
-      "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
-      "required": [
-        "locationId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "PUT",
-      "path": "/saas/update-saas-subscription/{locationId}",
-      "operationId": "generate-payment-link"
-    },
-    {
-      "name": "official_saas_api_bulk_disable_saas",
-      "module": "officialSpec",
-      "description": "Disable SaaS for locations Official GHL API endpoint: POST /saas/bulk-disable-saas/{companyId}. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "write",
-      "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
-      "required": [
-        "companyId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "POST",
-      "path": "/saas/bulk-disable-saas/{companyId}",
-      "operationId": "bulk-disable-saas"
-    },
-    {
-      "name": "official_saas_api_enable_saas_location",
-      "module": "officialSpec",
-      "description": "Enable SaaS for Sub-Account (Formerly Location) Official GHL API endpoint: POST /saas/enable-saas/{locationId}. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "write",
-      "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
-      "required": [
-        "locationId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "POST",
-      "path": "/saas/enable-saas/{locationId}",
-      "operationId": "enable-saas-location"
-    },
-    {
-      "name": "official_saas_api_pause_location",
-      "module": "officialSpec",
-      "description": "Pause location Official GHL API endpoint: POST /saas/pause/{locationId}. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "write",
-      "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
-      "required": [
-        "locationId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "POST",
-      "path": "/saas/pause/{locationId}",
-      "operationId": "pause-location"
-    },
-    {
-      "name": "official_saas_api_update_rebilling",
-      "module": "officialSpec",
-      "description": "Update Rebilling Official GHL API endpoint: POST /saas/update-rebilling/{companyId}. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "write",
-      "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
-      "required": [
-        "companyId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "POST",
-      "path": "/saas/update-rebilling/{companyId}",
-      "operationId": "update-rebilling"
-    },
-    {
-      "name": "official_saas_api_get_agency_plans",
-      "module": "officialSpec",
-      "description": "Get Agency Plans Official GHL API endpoint: GET /saas/agency-plans/{companyId}. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "read",
-      "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
-      "required": [
-        "companyId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "GET",
-      "path": "/saas/agency-plans/{companyId}",
-      "operationId": "get-agency-plans"
-    },
-    {
-      "name": "official_saas_api_get_location_subscription",
-      "module": "officialSpec",
-      "description": "Get Location Subscription Details Official GHL API endpoint: GET /saas/get-saas-subscription/{locationId}. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "read",
-      "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
-      "required": [
-        "locationId",
-        "companyId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "GET",
-      "path": "/saas/get-saas-subscription/{locationId}",
-      "operationId": "get-location-subscription"
-    },
-    {
-      "name": "official_saas_api_bulk_enable_saas",
-      "module": "officialSpec",
-      "description": "Bulk Enable SaaS Official GHL API endpoint: POST /saas/bulk-enable-saas/{companyId}. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "write",
-      "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
-      "required": [
-        "companyId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "POST",
-      "path": "/saas/bulk-enable-saas/{companyId}",
-      "operationId": "bulk-enable-saas"
-    },
-    {
-      "name": "official_saas_api_get_saas_locations",
-      "module": "officialSpec",
-      "description": "Get SaaS Locations Official GHL API endpoint: GET /saas/saas-locations/{companyId}. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "read",
-      "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
-      "required": [
-        "companyId",
-        "page"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "GET",
-      "path": "/saas/saas-locations/{companyId}",
-      "operationId": "get-saas-locations"
-    },
-    {
-      "name": "official_saas_api_get_saas_plan",
-      "module": "officialSpec",
-      "description": "Get SaaS Plan Official GHL API endpoint: GET /saas/saas-plan/{planId}. Version: 2021-04-15.",
-      "category": "official-saas-api",
-      "access": "read",
-      "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
-      "required": [
-        "planId",
-        "companyId"
-      ],
-      "scopes": [],
-      "source": "official-ghl-openapi",
-      "stability": "official",
-      "method": "GET",
-      "path": "/saas/saas-plan/{planId}",
-      "operationId": "get-saas-plan"
     },
     {
       "name": "official_snapshots_get_snapshot_push",
@@ -13907,26 +13564,6 @@
       "method": "GET",
       "path": "/surveys/submissions",
       "operationId": "get-surveys-submissions"
-    },
-    {
-      "name": "official_users_get_user_by_location",
-      "module": "officialSpec",
-      "description": "Deprecated compatibility endpoint. Get User by Location Official GHL API endpoint: GET /users/. Version: 2021-07-28. Scopes: users.readonly. Uses configured locationId when omitted.",
-      "category": "official-users",
-      "access": "read",
-      "destructive": false,
-      "readOnly": true,
-      "idempotent": true,
-      "required": [],
-      "scopes": [
-        "users.readonly"
-      ],
-      "source": "official-ghl-openapi",
-      "stability": "deprecated",
-      "method": "GET",
-      "path": "/users/",
-      "operationId": "get-user-by-location",
-      "deprecated": true
     },
     {
       "name": "official_ad_publishing_fb_upsert_ad",
@@ -15328,10 +14965,10 @@
       "module": "officialSpec",
       "description": "Fetch category queues for a location Official GHL API endpoint: POST /social-media-posting/category/queues/list. Version: v3. Scopes: socialplanner/category.readonly.",
       "category": "official-social-media-posting",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "socialplanner/category.readonly"
@@ -15389,10 +15026,10 @@
       "module": "officialSpec",
       "description": "Fetch items from a queue Official GHL API endpoint: POST /social-media-posting/category/queues/{queueId}/items. Version: v3. Scopes: socialplanner/category.readonly.",
       "category": "official-social-media-posting",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [
         "queueId"
       ],
@@ -15473,10 +15110,10 @@
       "module": "officialSpec",
       "description": "Fetch calendar view for an edit session Official GHL API endpoint: POST /social-media-posting/category/queues/{queueId}/edit/calendar. Version: v3. Scopes: socialplanner/category.readonly.",
       "category": "official-social-media-posting",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [
         "queueId"
       ],
@@ -15494,10 +15131,10 @@
       "module": "officialSpec",
       "description": "Fetch slot information for queue items Official GHL API endpoint: POST /social-media-posting/category/queues/{queueId}/slots. Version: v3. Scopes: socialplanner/category.readonly.",
       "category": "official-social-media-posting",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [
         "queueId"
       ],
@@ -15559,10 +15196,10 @@
       "module": "officialSpec",
       "description": "Get scheduled posts calendar view Official GHL API endpoint: POST /social-media-posting/category/queues/list/calendar. Version: v3. Scopes: socialplanner/category.readonly.",
       "category": "official-social-media-posting",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "socialplanner/category.readonly"
@@ -16199,6 +15836,28 @@
       "operationId": "deleteAFileFromKnowledgeBase"
     },
     {
+      "name": "official_locations_deletecustomvalue",
+      "module": "officialSpec",
+      "description": "Live-docs supplemental endpoint. Delete Custom Value Official GHL API endpoint: DELETE /locations/{locationId}/custom-values/{id}. Version: v3. Scopes: locations/customValues.write.",
+      "category": "official-locations",
+      "access": "delete",
+      "destructive": true,
+      "readOnly": false,
+      "idempotent": true,
+      "required": [
+        "locationId",
+        "id"
+      ],
+      "scopes": [
+        "locations/customValues.write"
+      ],
+      "source": "live-ghl-docs",
+      "stability": "live-docs-supplemental",
+      "method": "DELETE",
+      "path": "/locations/{locationId}/custom-values/{id}",
+      "operationId": "deleteCustomValue"
+    },
+    {
       "name": "official_opportunities_deletelostreason",
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Delete lost reason Official GHL API endpoint: DELETE /opportunities/lost-reason/{lostReasonId}. Version: v3. Scopes: opportunities.write.",
@@ -16264,7 +15923,7 @@
     {
       "name": "official_projects_deletefolder",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Delete Folder Official GHL API endpoint: DELETE /projects/folders/{folderId}. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Delete Folder Official GHL API endpoint: DELETE /projects/folders/{folderId}. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "delete",
       "destructive": true,
@@ -16285,7 +15944,7 @@
     {
       "name": "official_projects_revokefoldermember",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Revoke Folder Member Official GHL API endpoint: DELETE /projects/folders/{folderId}/users/{userId}. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Revoke Folder Member Official GHL API endpoint: DELETE /projects/folders/{folderId}/users/{userId}. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "delete",
       "destructive": true,
@@ -16307,7 +15966,7 @@
     {
       "name": "official_projects_deletelist",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Delete List Official GHL API endpoint: DELETE /projects/lists/{listId}. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Delete List Official GHL API endpoint: DELETE /projects/lists/{listId}. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "delete",
       "destructive": true,
@@ -16328,7 +15987,7 @@
     {
       "name": "official_projects_removeataskfromadditionallist",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Remove A Task From Additional List Official GHL API endpoint: DELETE /projects/lists/{listId}/tasks/{taskId}. Version: v3. Scopes: projects/tasks.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Remove A Task From Additional List Official GHL API endpoint: DELETE /projects/lists/{listId}/tasks/{taskId}. Version: v3. Scopes: projects/tasks.write.",
       "category": "official-projects",
       "access": "delete",
       "destructive": true,
@@ -16350,7 +16009,7 @@
     {
       "name": "official_projects_revokelistmember",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Revoke List Member Official GHL API endpoint: DELETE /projects/lists/{listId}/users/{userId}. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Revoke List Member Official GHL API endpoint: DELETE /projects/lists/{listId}/users/{userId}. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "delete",
       "destructive": true,
@@ -16372,7 +16031,7 @@
     {
       "name": "official_projects_deleterecurringtask",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Delete Recurring Task Official GHL API endpoint: DELETE /projects/recurring-tasks/{id}. Version: v3. Scopes: projects/tasks.recurring.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Delete Recurring Task Official GHL API endpoint: DELETE /projects/recurring-tasks/{id}. Version: v3. Scopes: projects/tasks.recurring.write.",
       "category": "official-projects",
       "access": "delete",
       "destructive": true,
@@ -16393,7 +16052,7 @@
     {
       "name": "official_projects_deletespace",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Delete Space Official GHL API endpoint: DELETE /projects/spaces/{spaceId}. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Delete Space Official GHL API endpoint: DELETE /projects/spaces/{spaceId}. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "delete",
       "destructive": true,
@@ -16414,7 +16073,7 @@
     {
       "name": "official_projects_revokespacemember",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Revoke Space Member Official GHL API endpoint: DELETE /projects/spaces/{spaceId}/users/{userId}. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Revoke Space Member Official GHL API endpoint: DELETE /projects/spaces/{spaceId}/users/{userId}. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "delete",
       "destructive": true,
@@ -16436,7 +16095,7 @@
     {
       "name": "official_projects_deleteataskorsubtask",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Delete A Task Or Subtask Official GHL API endpoint: DELETE /projects/tasks/{taskId}. Version: v3. Scopes: projects/tasks.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Delete A Task Or Subtask Official GHL API endpoint: DELETE /projects/tasks/{taskId}. Version: v3. Scopes: projects/tasks.write.",
       "category": "official-projects",
       "access": "delete",
       "destructive": true,
@@ -16457,7 +16116,7 @@
     {
       "name": "official_projects_deleteacomment",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Delete A Comment Official GHL API endpoint: DELETE /projects/tasks/{taskId}/comments/{commentId}. Version: v3. Scopes: projects/tasks.comments.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Delete A Comment Official GHL API endpoint: DELETE /projects/tasks/{taskId}/comments/{commentId}. Version: v3. Scopes: projects/tasks.comments.write.",
       "category": "official-projects",
       "access": "delete",
       "destructive": true,
@@ -17679,6 +17338,49 @@
       "operationId": "getFileById"
     },
     {
+      "name": "official_locations_getcustomvalues",
+      "module": "officialSpec",
+      "description": "Live-docs supplemental endpoint. Get Custom Values Official GHL API endpoint: GET /locations/{locationId}/custom-values. Version: v3. Scopes: locations/customValues.readonly.",
+      "category": "official-locations",
+      "access": "read",
+      "destructive": false,
+      "readOnly": true,
+      "idempotent": true,
+      "required": [
+        "locationId"
+      ],
+      "scopes": [
+        "locations/customValues.readonly"
+      ],
+      "source": "live-ghl-docs",
+      "stability": "live-docs-supplemental",
+      "method": "GET",
+      "path": "/locations/{locationId}/custom-values",
+      "operationId": "getCustomValues"
+    },
+    {
+      "name": "official_locations_getcustomvalue",
+      "module": "officialSpec",
+      "description": "Live-docs supplemental endpoint. Get Custom Value Official GHL API endpoint: GET /locations/{locationId}/custom-values/{id}. Version: v3. Scopes: locations/customValues.readonly.",
+      "category": "official-locations",
+      "access": "read",
+      "destructive": false,
+      "readOnly": true,
+      "idempotent": true,
+      "required": [
+        "locationId",
+        "id"
+      ],
+      "scopes": [
+        "locations/customValues.readonly"
+      ],
+      "source": "live-ghl-docs",
+      "stability": "live-docs-supplemental",
+      "method": "GET",
+      "path": "/locations/{locationId}/custom-values/{id}",
+      "operationId": "getCustomValue"
+    },
+    {
       "name": "official_locations_getsubaccountfeatures",
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Get Sub-Account features Official GHL API endpoint: GET /locations/{locationId}/features. Version: v3. Scopes: locations.features.read.",
@@ -17787,7 +17489,7 @@
     {
       "name": "official_projects_getfolder",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get Folder Official GHL API endpoint: GET /projects/folders/{folderId}. Version: v3. Scopes: projects/workspace.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get Folder Official GHL API endpoint: GET /projects/folders/{folderId}. Version: v3. Scopes: projects/workspace.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -17829,7 +17531,7 @@
     {
       "name": "official_projects_getuserswithfolderaccess",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get Users With Folder Access Official GHL API endpoint: GET /projects/folders/{folderId}/users. Version: v3. Scopes: projects/workspace.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get Users With Folder Access Official GHL API endpoint: GET /projects/folders/{folderId}/users. Version: v3. Scopes: projects/workspace.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -17850,7 +17552,7 @@
     {
       "name": "official_projects_getlist",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get List Official GHL API endpoint: GET /projects/lists/{listId}. Version: v3. Scopes: projects/workspace.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get List Official GHL API endpoint: GET /projects/lists/{listId}. Version: v3. Scopes: projects/workspace.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -17871,7 +17573,7 @@
     {
       "name": "official_projects_getliststatuses",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get List Statuses Official GHL API endpoint: GET /projects/lists/{listId}/statuses. Version: v3. Scopes: projects/workspace.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get List Statuses Official GHL API endpoint: GET /projects/lists/{listId}/statuses. Version: v3. Scopes: projects/workspace.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -17892,7 +17594,7 @@
     {
       "name": "official_projects_gettasks",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get Tasks Official GHL API endpoint: GET /projects/lists/{listId}/tasks. Version: v3. Scopes: projects/tasks.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get Tasks Official GHL API endpoint: GET /projects/lists/{listId}/tasks. Version: v3. Scopes: projects/tasks.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -17913,7 +17615,7 @@
     {
       "name": "official_projects_getuserswithlistaccess",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get Users With List Access Official GHL API endpoint: GET /projects/lists/{listId}/users. Version: v3. Scopes: projects/workspace.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get Users With List Access Official GHL API endpoint: GET /projects/lists/{listId}/users. Version: v3. Scopes: projects/workspace.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -17934,7 +17636,7 @@
     {
       "name": "official_projects_getrecurringtaskbyid",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get Recurring Task By Id Official GHL API endpoint: GET /projects/recurring-tasks/{id}. Version: v3. Scopes: projects/tasks.recurring.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get Recurring Task By Id Official GHL API endpoint: GET /projects/recurring-tasks/{id}. Version: v3. Scopes: projects/tasks.recurring.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -17955,7 +17657,7 @@
     {
       "name": "official_projects_getallspaces",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get All Spaces Official GHL API endpoint: GET /projects/spaces. Version: v3. Scopes: projects/workspace.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get All Spaces Official GHL API endpoint: GET /projects/spaces. Version: v3. Scopes: projects/workspace.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -17974,7 +17676,7 @@
     {
       "name": "official_projects_getspace",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get Space Official GHL API endpoint: GET /projects/spaces/{spaceId}. Version: v3. Scopes: projects/workspace.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get Space Official GHL API endpoint: GET /projects/spaces/{spaceId}. Version: v3. Scopes: projects/workspace.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -18037,7 +17739,7 @@
     {
       "name": "official_projects_getspacestatuses",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get Space Statuses Official GHL API endpoint: GET /projects/spaces/{spaceId}/statuses. Version: v3. Scopes: projects/workspace.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get Space Statuses Official GHL API endpoint: GET /projects/spaces/{spaceId}/statuses. Version: v3. Scopes: projects/workspace.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -18058,7 +17760,7 @@
     {
       "name": "official_projects_getuserswithspaceaccess",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get Users With Space Access Official GHL API endpoint: GET /projects/spaces/{spaceId}/users. Version: v3. Scopes: projects/workspace.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get Users With Space Access Official GHL API endpoint: GET /projects/spaces/{spaceId}/users. Version: v3. Scopes: projects/workspace.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -18079,7 +17781,7 @@
     {
       "name": "official_projects_getataskbyid",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get A Task By ID Official GHL API endpoint: GET /projects/tasks/{taskId}. Version: v3. Scopes: projects/tasks.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get A Task By ID Official GHL API endpoint: GET /projects/tasks/{taskId}. Version: v3. Scopes: projects/tasks.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -18100,7 +17802,7 @@
     {
       "name": "official_projects_gettaskcomments",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get Task Comments Official GHL API endpoint: GET /projects/tasks/{taskId}/comments. Version: v3. Scopes: projects/tasks.comments.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get Task Comments Official GHL API endpoint: GET /projects/tasks/{taskId}/comments. Version: v3. Scopes: projects/tasks.comments.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -18121,7 +17823,7 @@
     {
       "name": "official_projects_getlistsforatask",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Get Lists For A Task Official GHL API endpoint: GET /projects/tasks/{taskId}/lists. Version: v3. Scopes: projects/tasks.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Get Lists For A Task Official GHL API endpoint: GET /projects/tasks/{taskId}/lists. Version: v3. Scopes: projects/tasks.readonly.",
       "category": "official-projects",
       "access": "read",
       "destructive": false,
@@ -18601,7 +18303,7 @@
     {
       "name": "official_projects_updatefolder",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Update Folder Official GHL API endpoint: PATCH /projects/folders/{folderId}. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Update Folder Official GHL API endpoint: PATCH /projects/folders/{folderId}. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -18622,7 +18324,7 @@
     {
       "name": "official_projects_updatelist",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Update List Official GHL API endpoint: PATCH /projects/lists/{listId}. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Update List Official GHL API endpoint: PATCH /projects/lists/{listId}. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -18643,7 +18345,7 @@
     {
       "name": "official_projects_updatespace",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Update Space Official GHL API endpoint: PATCH /projects/spaces/{spaceId}. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Update Space Official GHL API endpoint: PATCH /projects/spaces/{spaceId}. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -18664,7 +18366,7 @@
     {
       "name": "official_projects_updateataskorsubtask",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Update A Task Or Subtask Official GHL API endpoint: PATCH /projects/tasks/{taskId}. Version: v3. Scopes: projects/tasks.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Update A Task Or Subtask Official GHL API endpoint: PATCH /projects/tasks/{taskId}. Version: v3. Scopes: projects/tasks.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -18685,7 +18387,7 @@
     {
       "name": "official_projects_updateacomment",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Update A Comment Official GHL API endpoint: PATCH /projects/tasks/{taskId}/comments/{commentId}. Version: v3. Scopes: projects/tasks.comments.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Update A Comment Official GHL API endpoint: PATCH /projects/tasks/{taskId}/comments/{commentId}. Version: v3. Scopes: projects/tasks.comments.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -18984,10 +18686,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Search the app's code for literal text. Official GHL API endpoint: POST /ai-builder-api/cli/projects/{projectId}/sandbox/search. Version: v3. Scopes: clientportal-ai.readonly.",
       "category": "official-clientportal-ai",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [
         "projectId"
       ],
@@ -19005,10 +18707,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Read a file in the app's sandbox, or list a folder. Official GHL API endpoint: POST /ai-builder-api/cli/projects/{projectId}/sandbox/view. Version: v3. Scopes: clientportal-ai.readonly.",
       "category": "official-clientportal-ai",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [
         "projectId"
       ],
@@ -19066,10 +18768,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Create a preview link token for a phone app. Official GHL API endpoint: POST /ai-builder-api/projects/{projectId}/app-config/mobile-preview-token. Version: v3. Scopes: clientportal-ai.readonly.",
       "category": "official-clientportal-ai",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [
         "projectId"
       ],
@@ -19279,10 +18981,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Count Contacts Official GHL API endpoint: POST /contacts/search/count. Version: v3. Scopes: contacts.readonly.",
       "category": "official-contacts",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "contacts.readonly"
@@ -19569,10 +19271,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Preview Email Campaign Official GHL API endpoint: POST /emails/locations/{locationId}/campaigns/emails/{campaignId}/preview. Version: v3. Scopes: emails/campaigns.readonly.",
       "category": "official-emails",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [
         "locationId",
         "campaignId"
@@ -19657,10 +19359,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Validate Email Campaign Before Sending Official GHL API endpoint: POST /emails/locations/{locationId}/campaigns/emails/{campaignId}/validate. Version: v3. Scopes: emails/campaigns.readonly.",
       "category": "official-emails",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [
         "locationId",
         "campaignId"
@@ -19702,10 +19404,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Estimate Recipients Official GHL API endpoint: POST /emails/locations/{locationId}/campaigns/recipients/estimate. Version: v3. Scopes: emails/campaigns.write.",
       "category": "official-emails",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [
         "locationId"
       ],
@@ -19745,10 +19447,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Preview Email Template Official GHL API endpoint: POST /emails/locations/{locationId}/templates/{templateId}/preview. Version: v3. Scopes: emails/templates.readonly.",
       "category": "official-emails",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [
         "locationId",
         "templateId"
@@ -19789,10 +19491,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Preview Sitemap URLs Official GHL API endpoint: POST /knowledge-bases/crawler/sitemap-preview. Version: v3. Scopes: knowledge-bases.readonly.",
       "category": "official-knowledge-base",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "knowledge-bases.readonly"
@@ -19821,6 +19523,27 @@
       "method": "POST",
       "path": "/knowledge-bases/files",
       "operationId": "uploadsAFileToKnowledgeBaseMaxFileSize10mb"
+    },
+    {
+      "name": "official_locations_createcustomvalue",
+      "module": "officialSpec",
+      "description": "Live-docs supplemental endpoint. Create Custom Value Official GHL API endpoint: POST /locations/{locationId}/custom-values. Version: v3. Scopes: locations/customValues.write.",
+      "category": "official-locations",
+      "access": "write",
+      "destructive": false,
+      "readOnly": false,
+      "idempotent": false,
+      "required": [
+        "locationId"
+      ],
+      "scopes": [
+        "locations/customValues.write"
+      ],
+      "source": "live-ghl-docs",
+      "stability": "live-docs-supplemental",
+      "method": "POST",
+      "path": "/locations/{locationId}/custom-values",
+      "operationId": "createCustomValue"
     },
     {
       "name": "official_opportunities_createlostreason",
@@ -19903,7 +19626,7 @@
     {
       "name": "official_projects_createlistinfolder",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Create List In Folder Official GHL API endpoint: POST /projects/folders/{folderId}/lists. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Create List In Folder Official GHL API endpoint: POST /projects/folders/{folderId}/lists. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -19924,7 +19647,7 @@
     {
       "name": "official_projects_createtask",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Create Task Official GHL API endpoint: POST /projects/lists/{listId}/tasks. Version: v3. Scopes: projects/tasks.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Create Task Official GHL API endpoint: POST /projects/lists/{listId}/tasks. Version: v3. Scopes: projects/tasks.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -19945,7 +19668,7 @@
     {
       "name": "official_projects_addatasktoanadditionallist",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Add A Task To An Additional List Official GHL API endpoint: POST /projects/lists/{listId}/tasks/{taskId}. Version: v3. Scopes: projects/tasks.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Add A Task To An Additional List Official GHL API endpoint: POST /projects/lists/{listId}/tasks/{taskId}. Version: v3. Scopes: projects/tasks.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -19967,7 +19690,7 @@
     {
       "name": "official_projects_createrecurringtask",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Create Recurring Task Official GHL API endpoint: POST /projects/recurring-tasks. Version: v3. Scopes: projects/tasks.recurring.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Create Recurring Task Official GHL API endpoint: POST /projects/recurring-tasks. Version: v3. Scopes: projects/tasks.recurring.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -19986,7 +19709,7 @@
     {
       "name": "official_projects_createspace",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Create Space Official GHL API endpoint: POST /projects/spaces. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Create Space Official GHL API endpoint: POST /projects/spaces. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -20005,7 +19728,7 @@
     {
       "name": "official_projects_createfolder",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Create Folder Official GHL API endpoint: POST /projects/spaces/{spaceId}/folders. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Create Folder Official GHL API endpoint: POST /projects/spaces/{spaceId}/folders. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -20026,7 +19749,7 @@
     {
       "name": "official_projects_createlistinspace",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Create List In Space Official GHL API endpoint: POST /projects/spaces/{spaceId}/lists. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Create List In Space Official GHL API endpoint: POST /projects/spaces/{spaceId}/lists. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -20047,7 +19770,7 @@
     {
       "name": "official_projects_createcomment",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Create Comment Official GHL API endpoint: POST /projects/tasks/{taskId}/comments. Version: v3. Scopes: projects/tasks.comments.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Create Comment Official GHL API endpoint: POST /projects/tasks/{taskId}/comments. Version: v3. Scopes: projects/tasks.comments.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -20068,12 +19791,12 @@
     {
       "name": "official_projects_fetchtasksbyids",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Fetch Tasks By IDs Official GHL API endpoint: POST /projects/tasks/batch. Version: v3. Scopes: projects/tasks.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Fetch Tasks By IDs Official GHL API endpoint: POST /projects/tasks/batch. Version: v3. Scopes: projects/tasks.readonly.",
       "category": "official-projects",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "projects/tasks.readonly"
@@ -20087,12 +19810,12 @@
     {
       "name": "official_projects_searchtasks",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Search Tasks Official GHL API endpoint: POST /projects/tasks/search. Version: v3. Scopes: projects/tasks.readonly. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Search Tasks Official GHL API endpoint: POST /projects/tasks/search. Version: v3. Scopes: projects/tasks.readonly.",
       "category": "official-projects",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "projects/tasks.readonly"
@@ -20254,10 +19977,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. List wallet transactions Official GHL API endpoint: POST /wallet/transactions. Version: v3. Scopes: wallet.readonly.",
       "category": "official-wallet",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "wallet.readonly"
@@ -20292,10 +20015,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Validate Workflow Definition Official GHL API endpoint: POST /workflows/definition/validate. Version: v3. Scopes: workflows.write. Uses configured locationId when omitted.",
       "category": "official-workflows",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "workflows.write"
@@ -20311,10 +20034,10 @@
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Search Workflows Official GHL API endpoint: POST /workflows/search. Version: v3. Scopes: workflows.readonly. Uses configured locationId when omitted.",
       "category": "official-workflows",
-      "access": "write",
+      "access": "read",
       "destructive": false,
-      "readOnly": false,
-      "idempotent": false,
+      "readOnly": true,
+      "idempotent": true,
       "required": [],
       "scopes": [
         "workflows.readonly"
@@ -20742,6 +20465,28 @@
       "operationId": "replaceQuizQuestions"
     },
     {
+      "name": "official_locations_updatecustomvalue",
+      "module": "officialSpec",
+      "description": "Live-docs supplemental endpoint. Update Custom Value Official GHL API endpoint: PUT /locations/{locationId}/custom-values/{id}. Version: v3. Scopes: locations/customValues.write.",
+      "category": "official-locations",
+      "access": "write",
+      "destructive": false,
+      "readOnly": false,
+      "idempotent": false,
+      "required": [
+        "locationId",
+        "id"
+      ],
+      "scopes": [
+        "locations/customValues.write"
+      ],
+      "source": "live-ghl-docs",
+      "stability": "live-docs-supplemental",
+      "method": "PUT",
+      "path": "/locations/{locationId}/custom-values/{id}",
+      "operationId": "updateCustomValue"
+    },
+    {
       "name": "official_locations_updatesubaccountfeatures",
       "module": "officialSpec",
       "description": "Live-docs supplemental endpoint. Update Sub-Account features Official GHL API endpoint: PUT /locations/{locationId}/features. Version: v3. Scopes: locations.features.write.",
@@ -20828,7 +20573,7 @@
     {
       "name": "official_projects_updaterecurringtask",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Update Recurring Task Official GHL API endpoint: PUT /projects/recurring-tasks/{id}. Version: v3. Scopes: projects/tasks.recurring.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Update Recurring Task Official GHL API endpoint: PUT /projects/recurring-tasks/{id}. Version: v3. Scopes: projects/tasks.recurring.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -20849,7 +20594,7 @@
     {
       "name": "official_projects_updatestatuses",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Update Statuses Official GHL API endpoint: PUT /projects/spaces/{spaceId}/statuses. Version: v3. Scopes: projects/workspace.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Update Statuses Official GHL API endpoint: PUT /projects/spaces/{spaceId}/statuses. Version: v3. Scopes: projects/workspace.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,
@@ -20870,7 +20615,7 @@
     {
       "name": "official_projects_movetask",
       "module": "officialSpec",
-      "description": "Live-docs supplemental endpoint. Move Task Official GHL API endpoint: PUT /projects/tasks/{taskId}/home-list. Version: v3. Scopes: projects/tasks.write. Uses configured locationId when omitted.",
+      "description": "Live-docs supplemental endpoint. Move Task Official GHL API endpoint: PUT /projects/tasks/{taskId}/home-list. Version: v3. Scopes: projects/tasks.write.",
       "category": "official-projects",
       "access": "write",
       "destructive": false,

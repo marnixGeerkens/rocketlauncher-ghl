@@ -7,11 +7,11 @@
     "branch": "main",
     "commit": "0af86a4cbd48c66a4071c7e509d1079f9f10ed17",
     "tag": "0af86a4",
-    "expectedEndpointReferences": 925,
-    "expectedUniqueEndpoints": 925
+    "expectedEndpointReferences": 930,
+    "expectedUniqueEndpoints": 930
   },
   "liveDocsSupplemental": {
-    "expectedEndpointReferences": 262,
+    "expectedEndpointReferences": 267,
     "endpoints": [
       {
         "method": "DELETE",
@@ -168,10 +168,19 @@
       },
       {
         "method": "DELETE",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "app": "locations",
+        "operationId": "deleteCustomValue",
+        "source": "live-docs:v3/locations/delete-custom-value-v-3",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
         "path": "/notes/{id}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "deleteNote",
-        "source": "live-docs:v3/objects/delete-note",
+        "source": "live-docs:v3/notes/delete-note",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -861,6 +870,24 @@
       },
       {
         "method": "GET",
+        "path": "/locations/{locationId}/custom-values",
+        "app": "locations",
+        "operationId": "getCustomValues",
+        "source": "live-docs:v3/locations/get-custom-values-v-3",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "app": "locations",
+        "operationId": "getCustomValue",
+        "source": "live-docs:v3/locations/get-custom-value-v-3",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
         "path": "/locations/{locationId}/features",
         "app": "locations",
         "operationId": "getSubaccountFeatures",
@@ -871,9 +898,9 @@
       {
         "method": "GET",
         "path": "/notes/{id}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "getNote",
-        "source": "live-docs:v3/objects/get-note",
+        "source": "live-docs:v3/notes/get-note",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -1851,19 +1878,28 @@
       },
       {
         "method": "POST",
+        "path": "/locations/{locationId}/custom-values",
+        "app": "locations",
+        "operationId": "createCustomValue",
+        "source": "live-docs:v3/locations/create-custom-value-v-3",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
         "path": "/notes/",
-        "app": "objects",
+        "app": "notes",
         "operationId": "createNote",
-        "source": "live-docs:v3/objects/create-note",
+        "source": "live-docs:v3/notes/create-note",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
       {
         "method": "POST",
         "path": "/notes/search",
-        "app": "objects",
+        "app": "notes",
         "operationId": "searchNotes",
-        "source": "live-docs:v3/objects/search-notes",
+        "source": "live-docs:v3/notes/search-notes",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -2265,6 +2301,15 @@
       },
       {
         "method": "PUT",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "app": "locations",
+        "operationId": "updateCustomValue",
+        "source": "live-docs:v3/locations/update-custom-value-v-3",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
         "path": "/locations/{locationId}/features",
         "app": "locations",
         "operationId": "updateSubaccountFeatures",
@@ -2275,18 +2320,18 @@
       {
         "method": "PUT",
         "path": "/notes/{id}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "updateNote",
-        "source": "live-docs:v3/objects/update-note",
+        "source": "live-docs:v3/notes/update-note",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
       {
         "method": "PUT",
         "path": "/notes/{id}/relations",
-        "app": "objects",
+        "app": "notes",
         "operationId": "updateNoteRelations",
-        "source": "live-docs:v3/objects/update-note-relations",
+        "source": "live-docs:v3/notes/update-note-relations",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },

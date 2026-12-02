@@ -6,11 +6,11 @@ Every local-only endpoint is classified into one of the implementation-plan cate
 
 ## Summary
 
-- Total local-only endpoint references: 246
+- Total local-only endpoint references: 227
 - Official but scanner-missed candidates: 24
 - Live-docs supplemental candidates: 0
-- Legacy but still useful: 134
-- Private/internal and unstable: 61
+- Legacy but still useful: 126
+- Private/internal and unstable: 50
 - Deprecated or compatibility aliases: 17
 - Needs manual review: 10
 
@@ -62,7 +62,6 @@ These should remain available for compatibility, but their descriptions should m
 - `DELETE /courses/{param}` (src/tools/courses-tools.ts)
 - `DELETE /courses/{param}/enrollments/{param}` (src/tools/courses-tools.ts)
 - `DELETE /courses/{param}/posts/{param}` (src/tools/courses-tools.ts)
-- `DELETE /funnels/{param}/redirect/{param}` (src/tools/funnels-tools.ts)
 - `DELETE /reputation/platforms/{param}` (src/tools/reputation-tools.ts)
 - `DELETE /reputation/reviews/{param}/reply` (src/tools/reputation-tools.ts)
 - `DELETE /templates/sms/{param}` (src/tools/templates-tools.ts)
@@ -93,11 +92,6 @@ These should remain available for compatibility, but their descriptions should m
 - `GET /courses/{param}/posts/{param}` (src/tools/courses-tools.ts)
 - `GET /courses/{param}/progress/{param}` (src/tools/courses-tools.ts)
 - `GET /forms/{param}` (src/tools/forms-tools.ts)
-- `GET /funnels/` (src/tools/funnels-tools.ts)
-- `GET /funnels/{param}` (src/tools/funnels-tools.ts)
-- `GET /funnels/{param}/pages` (src/tools/funnels-tools.ts)
-- `GET /funnels/{param}/pages/count` (src/tools/funnels-tools.ts)
-- `GET /funnels/{param}/redirect` (src/tools/funnels-tools.ts)
 - `GET /links/{param}` (src/tools/links-tools.ts)
 - `GET /reporting/ads` (src/tools/reporting-tools.ts)
 - `GET /reporting/agents` (src/tools/reporting-tools.ts)
@@ -135,7 +129,6 @@ These should remain available for compatibility, but their descriptions should m
 - `GET /workflows/${qs ` (src/tools/workflow-tools.ts)
 - `GET /workflows/{param}` (src/tools/workflow-tools.ts)
 - `GET /workflows/{param}/executions${qs ` (src/tools/workflow-tools.ts)
-- `PATCH /funnels/{param}/redirect/{param}` (src/tools/funnels-tools.ts)
 - `PATCH /notes/{param}/attachments` (src/tools/notes-tools.ts)
 - `PATCH /workflows/{param}` (src/tools/workflow-tools.ts)
 - `POST /affiliates/` (src/tools/affiliates-tools.ts)
@@ -153,7 +146,6 @@ These should remain available for compatibility, but their descriptions should m
 - `POST /courses/{param}/instructors` (src/tools/courses-tools.ts)
 - `POST /courses/{param}/posts` (src/tools/courses-tools.ts)
 - `POST /courses/{param}/posts/{param}/completion` (src/tools/courses-tools.ts)
-- `POST /funnels/{param}/redirect` (src/tools/funnels-tools.ts)
 - `POST /notes/{param}/restore` (src/tools/notes-tools.ts)
 - `POST /reputation/platforms/google/connect` (src/tools/reputation-tools.ts)
 - `POST /reputation/review-requests` (src/tools/reputation-tools.ts)
@@ -224,11 +216,6 @@ These should remain opt-in or clearly labeled because they appear private, inter
 - `GET /phone-system/recordings${qs ` (src/tools/phone-system-tools.ts)
 - `GET /phone-system/recordings/{param}` (src/tools/phone-system-tools.ts)
 - `GET /phone-system/voicemail${qs ` (src/tools/phone-system-tools.ts)
-- `GET /saas-api/public-api/locations/by-company` (src/tools/saas-tools.ts)
-- `GET /saas-api/public-api/locations/{param}` (src/tools/saas-tools.ts)
-- `GET /saas-api/public-api/locations/{param}/subscription` (src/tools/saas-tools.ts)
-- `GET /saas-api/public-api/plans` (src/tools/saas-tools.ts)
-- `GET /saas-api/public-api/plans/{param}` (src/tools/saas-tools.ts)
 - `GET /snapshots/{param}` (src/tools/snapshots-tools.ts)
 - `GET /snapshots/{param}/push` (src/tools/snapshots-tools.ts)
 - `GET /snapshots/{param}/push/{param}` (src/tools/snapshots-tools.ts)
@@ -241,18 +228,12 @@ These should remain opt-in or clearly labeled because they appear private, inter
 - `POST /phone-numbers/ivr` (src/tools/phone-tools.ts)
 - `POST /phone-system/byoc/trunks` (src/tools/phone-system-tools.ts)
 - `POST /phone-system/numbers/buy` (src/tools/phone-system-tools.ts)
-- `POST /saas-api/public-api/locations/bulk-disable` (src/tools/saas-tools.ts)
-- `POST /saas-api/public-api/locations/bulk-enable` (src/tools/saas-tools.ts)
-- `POST /saas-api/public-api/locations/{param}/enable` (src/tools/saas-tools.ts)
-- `POST /saas-api/public-api/locations/{param}/pause` (src/tools/saas-tools.ts)
 - `POST /snapshots/` (src/tools/snapshots-tools.ts)
 - `POST /snapshots/{param}/push` (src/tools/snapshots-tools.ts)
 - `PUT /phone-numbers/ivr/{param}` (src/tools/phone-tools.ts)
 - `PUT /phone-numbers/voicemail/settings` (src/tools/phone-tools.ts)
 - `PUT /phone-numbers/{param}` (src/tools/phone-tools.ts)
 - `PUT /phone-numbers/{param}/forwarding` (src/tools/phone-tools.ts)
-- `PUT /saas-api/public-api/locations/{param}/subscription` (src/tools/saas-tools.ts)
-- `PUT /saas-api/public-api/rebilling` (src/tools/saas-tools.ts)
 
 ## Deprecated Or Compatibility Aliases
 

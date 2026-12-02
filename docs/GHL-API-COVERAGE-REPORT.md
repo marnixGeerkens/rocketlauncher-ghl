@@ -8,18 +8,18 @@ Generated from official GHL docs commit: 0af86a4
 - Docs checkout: `tmp/highlevel-api-docs`
 - Docs commit: `0af86a4cbd48c66a4071c7e509d1079f9f10ed17`
 - Docs tag/description: `0af86a4`
-- Official endpoint references parsed: 925
-- Local endpoint references parsed: 1175
-- Local TypeScript files scanned: 115
+- Official endpoint references parsed: 930
+- Local endpoint references parsed: 1162
+- Local TypeScript files scanned: 143
 
 ## Coverage Summary
 
-- Unique official endpoints: 925
-- Unique local endpoints: 1171
-- Official endpoints with an exact method/path match locally: 925
+- Unique official endpoints: 930
+- Unique local endpoints: 1157
+- Official endpoints with an exact method/path match locally: 930
 - Exact-match coverage: 100%
 - Likely missing official endpoints: 0
-- Potential local-only/deprecated/private endpoints: 246
+- Potential local-only/deprecated/private endpoints: 227
 
 Exact matching is intentionally conservative. Dynamic path generation, aliases, and compatibility wrappers may create false positives, but this gives us a repeatable first-pass map.
 
@@ -41,8 +41,8 @@ Exact matching is intentionally conservative. Dynamic path generation, aliases, 
 | projects | 45 | 45 | 0 |
 | courses | 42 | 42 | 0 |
 | invoices | 42 | 42 | 0 |
+| locations | 40 | 40 | 0 |
 | contacts | 35 | 35 | 0 |
-| locations | 35 | 35 | 0 |
 | affiliate-manager | 32 | 32 | 0 |
 | conversations | 30 | 30 | 0 |
 | saas-api | 29 | 29 | 0 |
@@ -55,11 +55,11 @@ Exact matching is intentionally conservative. Dynamic path generation, aliases, 
 | store | 18 | 18 | 0 |
 | brand-boards | 17 | 17 | 0 |
 | conversation-ai | 17 | 17 | 0 |
-| objects | 15 | 15 | 0 |
 | voice-ai | 11 | 11 | 0 |
 | workflows | 11 | 11 | 0 |
 | associations | 10 | 10 | 0 |
 | marketplace | 9 | 9 | 0 |
+| objects | 9 | 9 | 0 |
 | wallet | 9 | 9 | 0 |
 | blogs | 8 | 8 | 0 |
 | custom-fields | 8 | 8 | 0 |
@@ -70,6 +70,7 @@ Exact matching is intentionally conservative. Dynamic path generation, aliases, 
 | users | 7 | 7 | 0 |
 | links | 6 | 6 | 0 |
 | countdown-timer | 6 | 6 | 0 |
+| notes | 6 | 6 | 0 |
 | businesses | 5 | 5 | 0 |
 | custom-menus | 5 | 5 | 0 |
 | oauth | 5 | 5 | 0 |
