@@ -6,22 +6,22 @@ Generated from official GHL docs commit: 0af86a4
 
 - Official GHL docs source: https://github.com/GoHighLevel/highlevel-api-docs.git
 - Official docs commit: 0af86a4
-- Official endpoints parsed: 925
-- Official endpoints covered: 925
+- Official endpoints parsed: 1018
+- Official endpoints covered: 1018
 - Coverage: 100%
-- MCP tools in registry: 1224
-- Read tools: 561
-- Write tools: 511
-- Delete/destructive tools: 152
-- Local-only endpoint references tracked: 246
+- MCP tools in registry: 1297
+- Read tools: 605
+- Write tools: 527
+- Delete/destructive tools: 165
+- Local-only endpoint references tracked: 225
 
 ## Stability Tiers
 
-- Official OpenAPI tools: 325
-- Live-docs supplemental tools: 255
+- Official OpenAPI tools: 308
+- Live-docs supplemental tools: 346
 - Legacy-compatible tools: 532
 - Private/internal unstable tools: 88
-- Deprecated/compatibility tools: 24
+- Deprecated/compatibility tools: 23
 
 ## Largest Tool Categories
 
@@ -29,6 +29,7 @@ Generated from official GHL docs commit: 0af86a4
 | --- | ---: |
 | official-ad-manager | 94 |
 | official-social-media-posting | 49 |
+| official-events-management | 45 |
 | official-projects | 45 |
 | agent-workspace | 43 |
 | official-courses | 42 |
@@ -38,15 +39,14 @@ Generated from official GHL docs commit: 0af86a4
 | official-calendars | 33 |
 | official-affiliate-manager | 32 |
 | contacts | 31 |
+| official-opportunities | 29 |
 | official-clientportal-ai | 29 |
-| official-saas-api | 28 |
 | locations | 27 |
 | payments | 22 |
 | conversations | 20 |
 | phone-numbers | 20 |
 | social-media | 19 |
 | official-knowledge-base | 19 |
-| invoices | 18 |
 
 ## Maintenance Commands
 

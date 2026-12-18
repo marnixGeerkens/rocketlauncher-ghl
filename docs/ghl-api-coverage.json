@@ -11726,6 +11726,125 @@
         "v3": true
       },
       {
+        "key": "DELETE /events-management/events/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}",
+        "normalizedPath": "/events-management/events/{}",
+        "app": "events-management",
+        "operationId": "deleteAnEvent",
+        "summary": "Delete an event",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/delete-event",
+        "v3": true
+      },
+      {
+        "key": "DELETE /events-management/events/{}/exhibitors/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}",
+        "app": "events-management",
+        "operationId": "deleteAnExhibitor",
+        "summary": "Delete an exhibitor",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/exhibitors.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/delete-exhibitor",
+        "v3": true
+      },
+      {
+        "key": "DELETE /events-management/events/{}/exhibitors/{}/members/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members/{memberId}",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}/members/{}",
+        "app": "events-management",
+        "operationId": "removeABoothMember",
+        "summary": "Remove a booth member",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/exhibitors.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/delete-exhibitor-member",
+        "v3": true
+      },
+      {
+        "key": "DELETE /events-management/events/{}/schedule-sessions/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/schedule-sessions/{scheduleSessionId}",
+        "normalizedPath": "/events-management/events/{}/schedule-sessions/{}",
+        "app": "events-management",
+        "operationId": "deleteAScheduleSession",
+        "summary": "Delete a schedule session",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/delete-schedule-session",
+        "v3": true
+      },
+      {
+        "key": "DELETE /events-management/events/{}/speakers/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/speakers/{speakerId}",
+        "normalizedPath": "/events-management/events/{}/speakers/{}",
+        "app": "events-management",
+        "operationId": "deleteASpeaker",
+        "summary": "Delete a speaker",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/delete-speaker",
+        "v3": true
+      },
+      {
+        "key": "DELETE /events-management/events/{}/sponsor-tiers/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/sponsor-tiers/{sponsorTierId}",
+        "normalizedPath": "/events-management/events/{}/sponsor-tiers/{}",
+        "app": "events-management",
+        "operationId": "deleteASponsorTier",
+        "summary": "Delete a sponsor tier",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/delete-sponsor-tier",
+        "v3": true
+      },
+      {
+        "key": "DELETE /events-management/events/{}/tickets/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/tickets/{ticketId}",
+        "normalizedPath": "/events-management/events/{}/tickets/{}",
+        "app": "events-management",
+        "operationId": "deleteATicket",
+        "summary": "Delete a ticket",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/tickets.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/delete-ticket",
+        "v3": true
+      },
+      {
         "key": "DELETE /knowledge-bases/files/{}",
         "method": "DELETE",
         "path": "/knowledge-bases/files/{fileId}",
@@ -11743,11 +11862,45 @@
         "v3": true
       },
       {
+        "key": "DELETE /links/folders/{}",
+        "method": "DELETE",
+        "path": "/links/folders/{folderId}",
+        "normalizedPath": "/links/folders/{}",
+        "app": "links",
+        "operationId": "deleteTriggerLinkFolder",
+        "summary": "Delete Trigger Link Folder",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "links.write"
+        ],
+        "sourceFile": "live-docs:v3/links/delete-trigger-link-folder",
+        "v3": true
+      },
+      {
+        "key": "DELETE /locations/{}/custom-values/{}",
+        "method": "DELETE",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
+        "app": "locations",
+        "operationId": "deleteCustomValue",
+        "summary": "Delete Custom Value",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "locations/customValues.write"
+        ],
+        "sourceFile": "live-docs:v3/locations/delete-custom-value-v-3",
+        "v3": true
+      },
+      {
         "key": "DELETE /notes/{}",
         "method": "DELETE",
         "path": "/notes/{id}",
         "normalizedPath": "/notes/{}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "deleteNote",
         "summary": "Delete Note",
         "versions": [
@@ -11756,7 +11909,7 @@
         "scopes": [
           "notes.write"
         ],
-        "sourceFile": "live-docs:v3/objects/delete-note",
+        "sourceFile": "live-docs:v3/notes/delete-note",
         "v3": true
       },
       {
@@ -11791,6 +11944,23 @@
           "pipelines.write"
         ],
         "sourceFile": "live-docs:v3/opportunities/delete-pipeline",
+        "v3": true
+      },
+      {
+        "key": "DELETE /opportunities/pipelines/{}/permissions",
+        "method": "DELETE",
+        "path": "/opportunities/pipelines/{pipelineId}/permissions",
+        "normalizedPath": "/opportunities/pipelines/{}/permissions",
+        "app": "opportunities",
+        "operationId": "deletePipelinePermissions",
+        "summary": "Delete Pipeline Permissions",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "pipeline-permissions.write"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/delete-pipeline-permissions",
         "v3": true
       },
       {
@@ -11995,6 +12165,74 @@
           "socialplanner/watermarks.write"
         ],
         "sourceFile": "live-docs:v3/social-planner/delete-watermark",
+        "v3": true
+      },
+      {
+        "key": "DELETE /ticketing/categories/{}",
+        "method": "DELETE",
+        "path": "/ticketing/categories/{id}",
+        "normalizedPath": "/ticketing/categories/{}",
+        "app": "ticketing",
+        "operationId": "deleteTicketCategory",
+        "summary": "Delete ticket category",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/delete-ticket-category",
+        "v3": true
+      },
+      {
+        "key": "DELETE /ticketing/priorities/{}",
+        "method": "DELETE",
+        "path": "/ticketing/priorities/{id}",
+        "normalizedPath": "/ticketing/priorities/{}",
+        "app": "ticketing",
+        "operationId": "deleteTicketPriority",
+        "summary": "Delete ticket priority",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/delete-ticket-priority",
+        "v3": true
+      },
+      {
+        "key": "DELETE /ticketing/statuses/{}",
+        "method": "DELETE",
+        "path": "/ticketing/statuses/{id}",
+        "normalizedPath": "/ticketing/statuses/{}",
+        "app": "ticketing",
+        "operationId": "deleteTicketStatus",
+        "summary": "Delete ticket status",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/delete-ticket-status",
+        "v3": true
+      },
+      {
+        "key": "DELETE /ticketing/tickets/{}",
+        "method": "DELETE",
+        "path": "/ticketing/tickets/{ticketId}",
+        "normalizedPath": "/ticketing/tickets/{}",
+        "app": "ticketing",
+        "operationId": "deleteTicket",
+        "summary": "Delete ticket",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/tickets.delete"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/delete-ticket",
         "v3": true
       },
       {
@@ -12916,6 +13154,346 @@
         "v3": true
       },
       {
+        "key": "GET /events-management/contacts/{}/attendees",
+        "method": "GET",
+        "path": "/events-management/contacts/{contactId}/attendees",
+        "normalizedPath": "/events-management/contacts/{}/attendees",
+        "app": "events-management",
+        "operationId": "listAttendeesOfAContact",
+        "summary": "List attendees of a contact",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/attendees.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/list-contact-attendees",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events",
+        "method": "GET",
+        "path": "/events-management/events",
+        "normalizedPath": "/events-management/events",
+        "app": "events-management",
+        "operationId": "listEvents",
+        "summary": "List events",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/list-events",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}",
+        "normalizedPath": "/events-management/events/{}",
+        "app": "events-management",
+        "operationId": "getAnEvent",
+        "summary": "Get an event",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/get-event",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/attendees",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/attendees",
+        "normalizedPath": "/events-management/events/{}/attendees",
+        "app": "events-management",
+        "operationId": "listAttendeesOfAnEvent",
+        "summary": "List attendees of an event",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/attendees.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/list-event-attendees",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/attendees/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/attendees/{attendeeId}",
+        "normalizedPath": "/events-management/events/{}/attendees/{}",
+        "app": "events-management",
+        "operationId": "getAnAttendee",
+        "summary": "Get an attendee",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/attendees.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/get-attendee",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/exhibitor-tiers",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitor-tiers",
+        "normalizedPath": "/events-management/events/{}/exhibitor-tiers",
+        "app": "events-management",
+        "operationId": "listExhibitorTiers",
+        "summary": "List exhibitor tiers",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/exhibitors.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/list-exhibitor-tiers",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/exhibitors",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitors",
+        "normalizedPath": "/events-management/events/{}/exhibitors",
+        "app": "events-management",
+        "operationId": "listExhibitors",
+        "summary": "List exhibitors",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/exhibitors.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/list-exhibitors",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/exhibitors/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}",
+        "app": "events-management",
+        "operationId": "getAnExhibitor",
+        "summary": "Get an exhibitor",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/exhibitors.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/get-exhibitor",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/exhibitors/{}/members",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}/members",
+        "app": "events-management",
+        "operationId": "listBoothMembers",
+        "summary": "List booth members",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/exhibitors.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/list-exhibitor-members",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/registration-stats",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/registration-stats",
+        "normalizedPath": "/events-management/events/{}/registration-stats",
+        "app": "events-management",
+        "operationId": "getRegistrationCountsForAnEvent",
+        "summary": "Get registration counts for an event",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/attendees.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/get-event-registration-stats",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/revenue",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/revenue",
+        "normalizedPath": "/events-management/events/{}/revenue",
+        "app": "events-management",
+        "operationId": "getRevenueForAnEvent",
+        "summary": "Get revenue for an event",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/attendees.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/get-event-revenue",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/schedule-sessions",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/schedule-sessions",
+        "normalizedPath": "/events-management/events/{}/schedule-sessions",
+        "app": "events-management",
+        "operationId": "listScheduleSessions",
+        "summary": "List schedule sessions",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/list-schedule-sessions",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/schedule-sessions/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/schedule-sessions/{scheduleSessionId}",
+        "normalizedPath": "/events-management/events/{}/schedule-sessions/{}",
+        "app": "events-management",
+        "operationId": "getAScheduleSession",
+        "summary": "Get a schedule session",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/get-schedule-session",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/speakers",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/speakers",
+        "normalizedPath": "/events-management/events/{}/speakers",
+        "app": "events-management",
+        "operationId": "listSpeakers",
+        "summary": "List speakers",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/list-speakers",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/speakers/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/speakers/{speakerId}",
+        "normalizedPath": "/events-management/events/{}/speakers/{}",
+        "app": "events-management",
+        "operationId": "getASpeaker",
+        "summary": "Get a speaker",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/get-speaker",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/sponsor-tiers",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/sponsor-tiers",
+        "normalizedPath": "/events-management/events/{}/sponsor-tiers",
+        "app": "events-management",
+        "operationId": "listSponsorTiersWithSponsors",
+        "summary": "List sponsor tiers with sponsors",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/list-sponsor-tiers",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/sponsor-tiers/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/sponsor-tiers/{sponsorTierId}",
+        "normalizedPath": "/events-management/events/{}/sponsor-tiers/{}",
+        "app": "events-management",
+        "operationId": "getASponsorTier",
+        "summary": "Get a sponsor tier",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/get-sponsor-tier",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/tickets",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/tickets",
+        "normalizedPath": "/events-management/events/{}/tickets",
+        "app": "events-management",
+        "operationId": "listTickets",
+        "summary": "List tickets",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/tickets.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/list-tickets",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/tickets/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/tickets/{ticketId}",
+        "normalizedPath": "/events-management/events/{}/tickets/{}",
+        "app": "events-management",
+        "operationId": "getATicket",
+        "summary": "Get a ticket",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/tickets.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/get-ticket",
+        "v3": true
+      },
+      {
+        "key": "GET /events-management/events/{}/unpublish-eligibility",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/unpublish-eligibility",
+        "normalizedPath": "/events-management/events/{}/unpublish-eligibility",
+        "app": "events-management",
+        "operationId": "checkWhetherAnEventCanBeUnpublished",
+        "summary": "Check whether an event can be unpublished",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/events-management/get-event-unpublish-eligibility",
+        "v3": true
+      },
+      {
         "key": "GET /files/d/{}",
         "method": "GET",
         "path": "/files/d/{slug}",
@@ -12967,6 +13545,57 @@
         "v3": true
       },
       {
+        "key": "GET /links/folders/list",
+        "method": "GET",
+        "path": "/links/folders/list",
+        "normalizedPath": "/links/folders/list",
+        "app": "links",
+        "operationId": "listTriggerLinkFolders",
+        "summary": "List Trigger Link Folders",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "links.readonly"
+        ],
+        "sourceFile": "live-docs:v3/links/list-trigger-link-folders",
+        "v3": true
+      },
+      {
+        "key": "GET /locations/{}/custom-values",
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values",
+        "normalizedPath": "/locations/{}/custom-values",
+        "app": "locations",
+        "operationId": "getCustomValues",
+        "summary": "Get Custom Values",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "locations/customValues.readonly"
+        ],
+        "sourceFile": "live-docs:v3/locations/get-custom-values-v-3",
+        "v3": true
+      },
+      {
+        "key": "GET /locations/{}/custom-values/{}",
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
+        "app": "locations",
+        "operationId": "getCustomValue",
+        "summary": "Get Custom Value",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "locations/customValues.readonly"
+        ],
+        "sourceFile": "live-docs:v3/locations/get-custom-value-v-3",
+        "v3": true
+      },
+      {
         "key": "GET /locations/{}/features",
         "method": "GET",
         "path": "/locations/{locationId}/features",
@@ -12984,11 +13613,26 @@
         "v3": true
       },
       {
+        "key": "GET /marketplace/webhook/verification-key/{}",
+        "method": "GET",
+        "path": "/marketplace/webhook/verification-key/{kid}",
+        "normalizedPath": "/marketplace/webhook/verification-key/{}",
+        "app": "marketplace",
+        "operationId": "getWebhookVerificationKey",
+        "summary": "Get webhook verification key",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [],
+        "sourceFile": "live-docs:v3/marketplace/get-verification-key",
+        "v3": true
+      },
+      {
         "key": "GET /notes/{}",
         "method": "GET",
         "path": "/notes/{id}",
         "normalizedPath": "/notes/{}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "getNote",
         "summary": "Get Note",
         "versions": [
@@ -12997,7 +13641,7 @@
         "scopes": [
           "notes.readonly"
         ],
-        "sourceFile": "live-docs:v3/objects/get-note",
+        "sourceFile": "live-docs:v3/notes/get-note",
         "v3": true
       },
       {
@@ -13032,6 +13676,57 @@
           "pipelines.readonly"
         ],
         "sourceFile": "live-docs:v3/opportunities/get-pipeline",
+        "v3": true
+      },
+      {
+        "key": "GET /opportunities/pipelines/{}/permissions",
+        "method": "GET",
+        "path": "/opportunities/pipelines/{pipelineId}/permissions",
+        "normalizedPath": "/opportunities/pipelines/{}/permissions",
+        "app": "opportunities",
+        "operationId": "getPipelinePermissions",
+        "summary": "Get Pipeline Permissions",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "pipelines.readonly"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/get-pipeline-permissions",
+        "v3": true
+      },
+      {
+        "key": "GET /opportunities/pipelines/permissions",
+        "method": "GET",
+        "path": "/opportunities/pipelines/permissions",
+        "normalizedPath": "/opportunities/pipelines/permissions",
+        "app": "opportunities",
+        "operationId": "listPipelinePermissions",
+        "summary": "List Pipeline Permissions",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "pipelines.readonly"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/list-pipeline-permissions",
+        "v3": true
+      },
+      {
+        "key": "GET /opportunities/pipelines/search",
+        "method": "GET",
+        "path": "/opportunities/pipelines/search",
+        "normalizedPath": "/opportunities/pipelines/search",
+        "app": "opportunities",
+        "operationId": "getPipelineByStageOrPipelineId",
+        "summary": "Get pipeline by stage or pipeline id",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "pipelines.readonly"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/get-pipeline-by-stage-or-id",
         "v3": true
       },
       {
@@ -13358,6 +14053,57 @@
         "v3": true
       },
       {
+        "key": "GET /reputation/integrations",
+        "method": "GET",
+        "path": "/reputation/integrations",
+        "normalizedPath": "/reputation/integrations",
+        "app": "reputation",
+        "operationId": "listIntegrations",
+        "summary": "List integrations",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "reputation/reviews.readonly"
+        ],
+        "sourceFile": "live-docs:v3/reputation/list-integrations",
+        "v3": true
+      },
+      {
+        "key": "GET /reputation/reviews",
+        "method": "GET",
+        "path": "/reputation/reviews",
+        "normalizedPath": "/reputation/reviews",
+        "app": "reputation",
+        "operationId": "listReviews",
+        "summary": "List reviews",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "reputation/reviews.readonly"
+        ],
+        "sourceFile": "live-docs:v3/reputation/list-reviews",
+        "v3": true
+      },
+      {
+        "key": "GET /reputation/reviews/{}",
+        "method": "GET",
+        "path": "/reputation/reviews/{reviewId}",
+        "normalizedPath": "/reputation/reviews/{}",
+        "app": "reputation",
+        "operationId": "getAReview",
+        "summary": "Get a review",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "reputation/reviews.readonly"
+        ],
+        "sourceFile": "live-docs:v3/reputation/get-review",
+        "v3": true
+      },
+      {
         "key": "GET /saas/companies/{}/locations/{}/wallet-balance",
         "method": "GET",
         "path": "/saas/companies/{companyId}/locations/{locationId}/wallet-balance",
@@ -13440,6 +14186,74 @@
           "socialplanner/watermarks.readonly"
         ],
         "sourceFile": "live-docs:v3/social-planner/get-watermark",
+        "v3": true
+      },
+      {
+        "key": "GET /ticketing/categories",
+        "method": "GET",
+        "path": "/ticketing/categories",
+        "normalizedPath": "/ticketing/categories",
+        "app": "ticketing",
+        "operationId": "listTicketCategories",
+        "summary": "List ticket categories",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/list-ticket-categories",
+        "v3": true
+      },
+      {
+        "key": "GET /ticketing/priorities",
+        "method": "GET",
+        "path": "/ticketing/priorities",
+        "normalizedPath": "/ticketing/priorities",
+        "app": "ticketing",
+        "operationId": "listTicketPriorities",
+        "summary": "List ticket priorities",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/list-ticket-priorities",
+        "v3": true
+      },
+      {
+        "key": "GET /ticketing/statuses",
+        "method": "GET",
+        "path": "/ticketing/statuses",
+        "normalizedPath": "/ticketing/statuses",
+        "app": "ticketing",
+        "operationId": "listTicketStatuses",
+        "summary": "List ticket statuses",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.readonly"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/list-ticket-statuses",
+        "v3": true
+      },
+      {
+        "key": "GET /ticketing/tickets/{}",
+        "method": "GET",
+        "path": "/ticketing/tickets/{ticketId}",
+        "normalizedPath": "/ticketing/tickets/{}",
+        "app": "ticketing",
+        "operationId": "getTicket",
+        "summary": "Get ticket",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/tickets.readonly"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/get-ticket",
         "v3": true
       },
       {
@@ -13715,6 +14529,125 @@
         "v3": true
       },
       {
+        "key": "PATCH /events-management/events/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}",
+        "normalizedPath": "/events-management/events/{}",
+        "app": "events-management",
+        "operationId": "updateAnEvent",
+        "summary": "Update an event",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/update-event",
+        "v3": true
+      },
+      {
+        "key": "PATCH /events-management/events/{}/exhibitors/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}",
+        "app": "events-management",
+        "operationId": "updateAnExhibitor",
+        "summary": "Update an exhibitor",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/exhibitors.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/update-exhibitor",
+        "v3": true
+      },
+      {
+        "key": "PATCH /events-management/events/{}/exhibitors/{}/members/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members/{memberId}",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}/members/{}",
+        "app": "events-management",
+        "operationId": "updateABoothMember",
+        "summary": "Update a booth member",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/exhibitors.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/update-exhibitor-member",
+        "v3": true
+      },
+      {
+        "key": "PATCH /events-management/events/{}/schedule-sessions/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/schedule-sessions/{scheduleSessionId}",
+        "normalizedPath": "/events-management/events/{}/schedule-sessions/{}",
+        "app": "events-management",
+        "operationId": "updateAScheduleSession",
+        "summary": "Update a schedule session",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/update-schedule-session",
+        "v3": true
+      },
+      {
+        "key": "PATCH /events-management/events/{}/speakers/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/speakers/{speakerId}",
+        "normalizedPath": "/events-management/events/{}/speakers/{}",
+        "app": "events-management",
+        "operationId": "updateASpeaker",
+        "summary": "Update a speaker",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/update-speaker",
+        "v3": true
+      },
+      {
+        "key": "PATCH /events-management/events/{}/sponsor-tiers/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/sponsor-tiers/{sponsorTierId}",
+        "normalizedPath": "/events-management/events/{}/sponsor-tiers/{}",
+        "app": "events-management",
+        "operationId": "updateASponsorTierAndItsSponsors",
+        "summary": "Update a sponsor tier and its sponsors",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/update-sponsor-tier",
+        "v3": true
+      },
+      {
+        "key": "PATCH /events-management/events/{}/tickets/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/tickets/{ticketId}",
+        "normalizedPath": "/events-management/events/{}/tickets/{}",
+        "app": "events-management",
+        "operationId": "updateATicket",
+        "summary": "Update a ticket",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/tickets.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/update-ticket",
+        "v3": true
+      },
+      {
         "key": "PATCH /locations/{}/features",
         "method": "PATCH",
         "path": "/locations/{locationId}/features",
@@ -13729,6 +14662,23 @@
           "locations.features.write"
         ],
         "sourceFile": "live-docs:v3/locations/patch-location-permissions",
+        "v3": true
+      },
+      {
+        "key": "PATCH /opportunities/pipelines/{}/position",
+        "method": "PATCH",
+        "path": "/opportunities/pipelines/{pipelineId}/position",
+        "normalizedPath": "/opportunities/pipelines/{}/position",
+        "app": "opportunities",
+        "operationId": "updatePipelinePosition",
+        "summary": "Update Pipeline Position",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "pipelines.write"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/update-pipeline-position",
         "v3": true
       },
       {
@@ -13814,6 +14764,74 @@
           "projects/tasks.comments.write"
         ],
         "sourceFile": "live-docs:v3/projects/update-projects-task-comment",
+        "v3": true
+      },
+      {
+        "key": "PATCH /ticketing/categories/{}",
+        "method": "PATCH",
+        "path": "/ticketing/categories/{id}",
+        "normalizedPath": "/ticketing/categories/{}",
+        "app": "ticketing",
+        "operationId": "updateTicketCategory",
+        "summary": "Update ticket category",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/update-ticket-category",
+        "v3": true
+      },
+      {
+        "key": "PATCH /ticketing/priorities/{}",
+        "method": "PATCH",
+        "path": "/ticketing/priorities/{id}",
+        "normalizedPath": "/ticketing/priorities/{}",
+        "app": "ticketing",
+        "operationId": "updateTicketPriority",
+        "summary": "Update ticket priority",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/update-ticket-priority",
+        "v3": true
+      },
+      {
+        "key": "PATCH /ticketing/statuses/{}",
+        "method": "PATCH",
+        "path": "/ticketing/statuses/{id}",
+        "normalizedPath": "/ticketing/statuses/{}",
+        "app": "ticketing",
+        "operationId": "updateTicketStatus",
+        "summary": "Update ticket status",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/update-ticket-status",
+        "v3": true
+      },
+      {
+        "key": "PATCH /ticketing/tickets/{}",
+        "method": "PATCH",
+        "path": "/ticketing/tickets/{ticketId}",
+        "normalizedPath": "/ticketing/tickets/{}",
+        "app": "ticketing",
+        "operationId": "updateTicket",
+        "summary": "Update ticket",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/tickets.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/update-ticket",
         "v3": true
       },
       {
@@ -14684,6 +15702,193 @@
         "v3": true
       },
       {
+        "key": "POST /events-management/events",
+        "method": "POST",
+        "path": "/events-management/events",
+        "normalizedPath": "/events-management/events",
+        "app": "events-management",
+        "operationId": "createAnEvent",
+        "summary": "Create an event",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/create-event",
+        "v3": true
+      },
+      {
+        "key": "POST /events-management/events/{}/attendees/{}/cancel",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/attendees/{attendeeId}/cancel",
+        "normalizedPath": "/events-management/events/{}/attendees/{}/cancel",
+        "app": "events-management",
+        "operationId": "cancelARegistration",
+        "summary": "Cancel a registration",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/attendees.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/cancel-attendee",
+        "v3": true
+      },
+      {
+        "key": "POST /events-management/events/{}/check-ins",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/check-ins",
+        "normalizedPath": "/events-management/events/{}/check-ins",
+        "app": "events-management",
+        "operationId": "checkInAnAttendee",
+        "summary": "Check in an attendee",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/attendees.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/create-check-in",
+        "v3": true
+      },
+      {
+        "key": "POST /events-management/events/{}/exhibitors",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/exhibitors",
+        "normalizedPath": "/events-management/events/{}/exhibitors",
+        "app": "events-management",
+        "operationId": "createAnExhibitor",
+        "summary": "Create an exhibitor",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/exhibitors.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/create-exhibitor",
+        "v3": true
+      },
+      {
+        "key": "POST /events-management/events/{}/exhibitors/{}/members",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}/members",
+        "app": "events-management",
+        "operationId": "addABoothMember",
+        "summary": "Add a booth member",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/exhibitors.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/create-exhibitor-member",
+        "v3": true
+      },
+      {
+        "key": "POST /events-management/events/{}/publish",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/publish",
+        "normalizedPath": "/events-management/events/{}/publish",
+        "app": "events-management",
+        "operationId": "publishAnEvent",
+        "summary": "Publish an event",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/publish-event",
+        "v3": true
+      },
+      {
+        "key": "POST /events-management/events/{}/schedule-sessions",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/schedule-sessions",
+        "normalizedPath": "/events-management/events/{}/schedule-sessions",
+        "app": "events-management",
+        "operationId": "createAScheduleSession",
+        "summary": "Create a schedule session",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/create-schedule-session",
+        "v3": true
+      },
+      {
+        "key": "POST /events-management/events/{}/speakers",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/speakers",
+        "normalizedPath": "/events-management/events/{}/speakers",
+        "app": "events-management",
+        "operationId": "createASpeaker",
+        "summary": "Create a speaker",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/create-speaker",
+        "v3": true
+      },
+      {
+        "key": "POST /events-management/events/{}/sponsor-tiers",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/sponsor-tiers",
+        "normalizedPath": "/events-management/events/{}/sponsor-tiers",
+        "app": "events-management",
+        "operationId": "createASponsorTier",
+        "summary": "Create a sponsor tier",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/create-sponsor-tier",
+        "v3": true
+      },
+      {
+        "key": "POST /events-management/events/{}/tickets",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/tickets",
+        "normalizedPath": "/events-management/events/{}/tickets",
+        "app": "events-management",
+        "operationId": "createATicket",
+        "summary": "Create a ticket",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/tickets.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/create-ticket",
+        "v3": true
+      },
+      {
+        "key": "POST /events-management/events/{}/unpublish",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/unpublish",
+        "normalizedPath": "/events-management/events/{}/unpublish",
+        "app": "events-management",
+        "operationId": "unpublishAnEvent",
+        "summary": "Unpublish an event",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "events-management/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/events-management/unpublish-event",
+        "v3": true
+      },
+      {
         "key": "POST /knowledge-bases/crawler/sitemap-preview",
         "method": "POST",
         "path": "/knowledge-bases/crawler/sitemap-preview",
@@ -14718,11 +15923,96 @@
         "v3": true
       },
       {
+        "key": "POST /links/bulk/delete",
+        "method": "POST",
+        "path": "/links/bulk/delete",
+        "normalizedPath": "/links/bulk/delete",
+        "app": "links",
+        "operationId": "bulkDeleteTriggerLinks",
+        "summary": "Bulk Delete Trigger Links",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "links.write"
+        ],
+        "sourceFile": "live-docs:v3/links/bulk-delete-trigger-links",
+        "v3": true
+      },
+      {
+        "key": "POST /links/folders",
+        "method": "POST",
+        "path": "/links/folders",
+        "normalizedPath": "/links/folders",
+        "app": "links",
+        "operationId": "createTriggerLinkFolder",
+        "summary": "Create Trigger Link Folder",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "links.write"
+        ],
+        "sourceFile": "live-docs:v3/links/create-trigger-link-folder",
+        "v3": true
+      },
+      {
+        "key": "POST /links/folders/bulk/delete",
+        "method": "POST",
+        "path": "/links/folders/bulk/delete",
+        "normalizedPath": "/links/folders/bulk/delete",
+        "app": "links",
+        "operationId": "bulkDeleteTriggerLinkFolders",
+        "summary": "Bulk Delete Trigger Link Folders",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "links.write"
+        ],
+        "sourceFile": "live-docs:v3/links/bulk-delete-trigger-link-folders",
+        "v3": true
+      },
+      {
+        "key": "POST /links/folders/move",
+        "method": "POST",
+        "path": "/links/folders/move",
+        "normalizedPath": "/links/folders/move",
+        "app": "links",
+        "operationId": "moveTriggerLinksToFolder",
+        "summary": "Move Trigger Links To Folder",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "links.write"
+        ],
+        "sourceFile": "live-docs:v3/links/move-trigger-links-to-folder",
+        "v3": true
+      },
+      {
+        "key": "POST /locations/{}/custom-values",
+        "method": "POST",
+        "path": "/locations/{locationId}/custom-values",
+        "normalizedPath": "/locations/{}/custom-values",
+        "app": "locations",
+        "operationId": "createCustomValue",
+        "summary": "Create Custom Value",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "locations/customValues.write"
+        ],
+        "sourceFile": "live-docs:v3/locations/create-custom-value-v-3",
+        "v3": true
+      },
+      {
         "key": "POST /notes",
         "method": "POST",
         "path": "/notes/",
         "normalizedPath": "/notes",
-        "app": "objects",
+        "app": "notes",
         "operationId": "createNote",
         "summary": "Create Note",
         "versions": [
@@ -14731,7 +16021,7 @@
         "scopes": [
           "notes.write"
         ],
-        "sourceFile": "live-docs:v3/objects/create-note",
+        "sourceFile": "live-docs:v3/notes/create-note",
         "v3": true
       },
       {
@@ -14739,7 +16029,7 @@
         "method": "POST",
         "path": "/notes/search",
         "normalizedPath": "/notes/search",
-        "app": "objects",
+        "app": "notes",
         "operationId": "searchNotes",
         "summary": "Search Notes",
         "versions": [
@@ -14748,7 +16038,41 @@
         "scopes": [
           "notes.readonly"
         ],
-        "sourceFile": "live-docs:v3/objects/search-notes",
+        "sourceFile": "live-docs:v3/notes/search-notes",
+        "v3": true
+      },
+      {
+        "key": "POST /opportunities/forecast/slippage",
+        "method": "POST",
+        "path": "/opportunities/forecast/slippage",
+        "normalizedPath": "/opportunities/forecast/slippage",
+        "app": "opportunities",
+        "operationId": "getForecastSlippage",
+        "summary": "Get Forecast Slippage",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "opportunities.readonly"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/get-forecast-slippage",
+        "v3": true
+      },
+      {
+        "key": "POST /opportunities/forecast/summary",
+        "method": "POST",
+        "path": "/opportunities/forecast/summary",
+        "normalizedPath": "/opportunities/forecast/summary",
+        "app": "opportunities",
+        "operationId": "getForecastSummary",
+        "summary": "Get Forecast Summary",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "opportunities.readonly"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/get-forecast-summary",
         "v3": true
       },
       {
@@ -14783,6 +16107,74 @@
           "pipelines.create"
         ],
         "sourceFile": "live-docs:v3/opportunities/create-pipeline",
+        "v3": true
+      },
+      {
+        "key": "POST /opportunities/pipelines/{}/clone",
+        "method": "POST",
+        "path": "/opportunities/pipelines/{pipelineId}/clone",
+        "normalizedPath": "/opportunities/pipelines/{}/clone",
+        "app": "opportunities",
+        "operationId": "clonePipeline",
+        "summary": "Clone Pipeline",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "pipelines.create"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/clone-pipeline",
+        "v3": true
+      },
+      {
+        "key": "POST /opportunities/pipelines/{}/duplicate",
+        "method": "POST",
+        "path": "/opportunities/pipelines/{pipelineId}/duplicate",
+        "normalizedPath": "/opportunities/pipelines/{}/duplicate",
+        "app": "opportunities",
+        "operationId": "copyPipelineToSubaccounts",
+        "summary": "Copy Pipeline to Sub-Accounts",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "pipelines.duplicate"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/duplicate-pipeline",
+        "v3": true
+      },
+      {
+        "key": "POST /opportunities/pipelines/{}/restore",
+        "method": "POST",
+        "path": "/opportunities/pipelines/{pipelineId}/restore",
+        "normalizedPath": "/opportunities/pipelines/{}/restore",
+        "app": "opportunities",
+        "operationId": "restorePipeline",
+        "summary": "Restore Pipeline",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "pipelines.write"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/restore-pipeline",
+        "v3": true
+      },
+      {
+        "key": "POST /opportunities/pipelines/permissions",
+        "method": "POST",
+        "path": "/opportunities/pipelines/permissions",
+        "normalizedPath": "/opportunities/pipelines/permissions",
+        "app": "opportunities",
+        "operationId": "createPipelinePermissions",
+        "summary": "Create Pipeline Permissions",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "pipeline-permissions.write"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/create-pipeline-permissions",
         "v3": true
       },
       {
@@ -15092,6 +16484,125 @@
         "v3": true
       },
       {
+        "key": "POST /ticketing/categories",
+        "method": "POST",
+        "path": "/ticketing/categories",
+        "normalizedPath": "/ticketing/categories",
+        "app": "ticketing",
+        "operationId": "createTicketCategory",
+        "summary": "Create ticket category",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/create-ticket-category",
+        "v3": true
+      },
+      {
+        "key": "POST /ticketing/categories/reorder",
+        "method": "POST",
+        "path": "/ticketing/categories/reorder",
+        "normalizedPath": "/ticketing/categories/reorder",
+        "app": "ticketing",
+        "operationId": "reorderTicketCategories",
+        "summary": "Reorder ticket categories",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/reorder-ticket-categories",
+        "v3": true
+      },
+      {
+        "key": "POST /ticketing/priorities",
+        "method": "POST",
+        "path": "/ticketing/priorities",
+        "normalizedPath": "/ticketing/priorities",
+        "app": "ticketing",
+        "operationId": "createTicketPriority",
+        "summary": "Create ticket priority",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/create-ticket-priority",
+        "v3": true
+      },
+      {
+        "key": "POST /ticketing/priorities/reorder",
+        "method": "POST",
+        "path": "/ticketing/priorities/reorder",
+        "normalizedPath": "/ticketing/priorities/reorder",
+        "app": "ticketing",
+        "operationId": "reorderTicketPriorities",
+        "summary": "Reorder ticket priorities",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/reorder-ticket-priorities",
+        "v3": true
+      },
+      {
+        "key": "POST /ticketing/statuses",
+        "method": "POST",
+        "path": "/ticketing/statuses",
+        "normalizedPath": "/ticketing/statuses",
+        "app": "ticketing",
+        "operationId": "createTicketStatus",
+        "summary": "Create ticket status",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/create-ticket-status",
+        "v3": true
+      },
+      {
+        "key": "POST /ticketing/statuses/reorder",
+        "method": "POST",
+        "path": "/ticketing/statuses/reorder",
+        "normalizedPath": "/ticketing/statuses/reorder",
+        "app": "ticketing",
+        "operationId": "reorderTicketStatuses",
+        "summary": "Reorder ticket statuses",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/settings.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/reorder-ticket-statuses",
+        "v3": true
+      },
+      {
+        "key": "POST /ticketing/tickets",
+        "method": "POST",
+        "path": "/ticketing/tickets",
+        "normalizedPath": "/ticketing/tickets",
+        "app": "ticketing",
+        "operationId": "createTicket",
+        "summary": "Create ticket",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "ticketing/tickets.write"
+        ],
+        "sourceFile": "live-docs:v3/ticketing/create-ticket",
+        "v3": true
+      },
+      {
         "key": "POST /wallet/balance/complimentary-credits",
         "method": "POST",
         "path": "/wallet/balance/complimentary-credits",
@@ -15154,7 +16665,7 @@
           "v3"
         ],
         "scopes": [
-          "workflows.write"
+          "workflows.readonly"
         ],
         "sourceFile": "live-docs:v3/workflows/validate-workflow-definition",
         "v3": true
@@ -15500,6 +17011,40 @@
         "v3": true
       },
       {
+        "key": "PUT /links/folders/{}",
+        "method": "PUT",
+        "path": "/links/folders/{folderId}",
+        "normalizedPath": "/links/folders/{}",
+        "app": "links",
+        "operationId": "renameTriggerLinkFolder",
+        "summary": "Rename Trigger Link Folder",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "links.write"
+        ],
+        "sourceFile": "live-docs:v3/links/rename-trigger-link-folder",
+        "v3": true
+      },
+      {
+        "key": "PUT /locations/{}/custom-values/{}",
+        "method": "PUT",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
+        "app": "locations",
+        "operationId": "updateCustomValue",
+        "summary": "Update Custom Value",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "locations/customValues.write"
+        ],
+        "sourceFile": "live-docs:v3/locations/update-custom-value-v-3",
+        "v3": true
+      },
+      {
         "key": "PUT /locations/{}/features",
         "method": "PUT",
         "path": "/locations/{locationId}/features",
@@ -15521,7 +17066,7 @@
         "method": "PUT",
         "path": "/notes/{id}",
         "normalizedPath": "/notes/{}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "updateNote",
         "summary": "Update Note",
         "versions": [
@@ -15530,7 +17075,7 @@
         "scopes": [
           "notes.write"
         ],
-        "sourceFile": "live-docs:v3/objects/update-note",
+        "sourceFile": "live-docs:v3/notes/update-note",
         "v3": true
       },
       {
@@ -15538,7 +17083,7 @@
         "method": "PUT",
         "path": "/notes/{id}/relations",
         "normalizedPath": "/notes/{}/relations",
-        "app": "objects",
+        "app": "notes",
         "operationId": "updateNoteRelations",
         "summary": "Update Note Relations",
         "versions": [
@@ -15547,7 +17092,24 @@
         "scopes": [
           "notes.write"
         ],
-        "sourceFile": "live-docs:v3/objects/update-note-relations",
+        "sourceFile": "live-docs:v3/notes/update-note-relations",
+        "v3": true
+      },
+      {
+        "key": "PUT /opportunities/{}/restore",
+        "method": "PUT",
+        "path": "/opportunities/{id}/restore",
+        "normalizedPath": "/opportunities/{}/restore",
+        "app": "opportunities",
+        "operationId": "restoreOpportunity",
+        "summary": "Restore Opportunity",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "opportunities.write"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/restore-opportunity",
         "v3": true
       },
       {
@@ -15582,6 +17144,23 @@
           "pipelines.write"
         ],
         "sourceFile": "live-docs:v3/opportunities/update-pipeline",
+        "v3": true
+      },
+      {
+        "key": "PUT /opportunities/pipelines/{}/permissions",
+        "method": "PUT",
+        "path": "/opportunities/pipelines/{pipelineId}/permissions",
+        "normalizedPath": "/opportunities/pipelines/{}/permissions",
+        "app": "opportunities",
+        "operationId": "updatePipelinePermissions",
+        "summary": "Update Pipeline Permissions",
+        "versions": [
+          "v3"
+        ],
+        "scopes": [
+          "pipeline-permissions.write"
+        ],
+        "sourceFile": "live-docs:v3/opportunities/update-pipeline-permissions",
         "v3": true
       },
       {
@@ -18804,66 +20383,58 @@
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels",
+        "key": "GET /funnels/funnel/list",
         "method": "GET",
-        "path": "/funnels/",
-        "normalizedPath": "/funnels",
+        "path": "/funnels/funnel/list",
+        "normalizedPath": "/funnels/funnel/list",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels/{}",
+        "key": "GET /funnels/page",
         "method": "GET",
-        "path": "/funnels/{param}",
-        "normalizedPath": "/funnels/{}",
+        "path": "/funnels/page",
+        "normalizedPath": "/funnels/page",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels/{}/pages",
+        "key": "GET /funnels/page/count",
         "method": "GET",
-        "path": "/funnels/{param}/pages",
-        "normalizedPath": "/funnels/{}/pages",
+        "path": "/funnels/page/count",
+        "normalizedPath": "/funnels/page/count",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels/{}/pages/count",
-        "method": "GET",
-        "path": "/funnels/{param}/pages/count",
-        "normalizedPath": "/funnels/{}/pages/count",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /funnels/{}/redirect",
+        "key": "POST /funnels/lookup/redirect",
         "method": "POST",
-        "path": "/funnels/{param}/redirect",
-        "normalizedPath": "/funnels/{}/redirect",
+        "path": "/funnels/lookup/redirect",
+        "normalizedPath": "/funnels/lookup/redirect",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "PATCH /funnels/{}/redirect/{}",
+        "key": "PATCH /funnels/lookup/redirect/{}",
         "method": "PATCH",
-        "path": "/funnels/{param}/redirect/{param}",
-        "normalizedPath": "/funnels/{}/redirect/{}",
+        "path": "/funnels/lookup/redirect/{param}",
+        "normalizedPath": "/funnels/lookup/redirect/{}",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "DELETE /funnels/{}/redirect/{}",
+        "key": "DELETE /funnels/lookup/redirect/{}",
         "method": "DELETE",
-        "path": "/funnels/{param}/redirect/{param}",
-        "normalizedPath": "/funnels/{}/redirect/{}",
+        "path": "/funnels/lookup/redirect/{param}",
+        "normalizedPath": "/funnels/lookup/redirect/{}",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels/{}/redirect",
+        "key": "GET /funnels/lookup/redirect/list",
         "method": "GET",
-        "path": "/funnels/{param}/redirect",
-        "normalizedPath": "/funnels/{}/redirect",
+        "path": "/funnels/lookup/redirect/list",
+        "normalizedPath": "/funnels/lookup/redirect/list",
         "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
@@ -19732,98 +21303,98 @@
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/locations",
+        "key": "GET /saas/locations",
         "method": "GET",
-        "path": "/saas-api/public-api/locations",
-        "normalizedPath": "/saas-api/public-api/locations",
+        "path": "/saas/locations",
+        "normalizedPath": "/saas/locations",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/locations/{}",
+        "key": "GET /saas/saas-locations/{}",
         "method": "GET",
-        "path": "/saas-api/public-api/locations/{param}",
-        "normalizedPath": "/saas-api/public-api/locations/{}",
+        "path": "/saas/saas-locations/{param}",
+        "normalizedPath": "/saas/saas-locations/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "PUT /saas-api/public-api/locations/{}/subscription",
+        "key": "PUT /saas/update-saas-subscription/{}",
         "method": "PUT",
-        "path": "/saas-api/public-api/locations/{param}/subscription",
-        "normalizedPath": "/saas-api/public-api/locations/{}/subscription",
+        "path": "/saas/update-saas-subscription/{param}",
+        "normalizedPath": "/saas/update-saas-subscription/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "POST /saas-api/public-api/locations/{}/pause",
+        "key": "POST /saas/pause/{}",
         "method": "POST",
-        "path": "/saas-api/public-api/locations/{param}/pause",
-        "normalizedPath": "/saas-api/public-api/locations/{}/pause",
+        "path": "/saas/pause/{param}",
+        "normalizedPath": "/saas/pause/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "POST /saas-api/public-api/locations/{}/enable",
+        "key": "POST /saas/enable-saas/{}",
         "method": "POST",
-        "path": "/saas-api/public-api/locations/{param}/enable",
-        "normalizedPath": "/saas-api/public-api/locations/{}/enable",
+        "path": "/saas/enable-saas/{param}",
+        "normalizedPath": "/saas/enable-saas/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "PUT /saas-api/public-api/rebilling",
-        "method": "PUT",
-        "path": "/saas-api/public-api/rebilling",
-        "normalizedPath": "/saas-api/public-api/rebilling",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/plans",
-        "method": "GET",
-        "path": "/saas-api/public-api/plans",
-        "normalizedPath": "/saas-api/public-api/plans",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /saas-api/public-api/locations/bulk-disable",
+        "key": "POST /saas/update-rebilling/{}",
         "method": "POST",
-        "path": "/saas-api/public-api/locations/bulk-disable",
-        "normalizedPath": "/saas-api/public-api/locations/bulk-disable",
+        "path": "/saas/update-rebilling/{param}",
+        "normalizedPath": "/saas/update-rebilling/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "POST /saas-api/public-api/locations/bulk-enable",
+        "key": "GET /saas/agency-plans/{}",
+        "method": "GET",
+        "path": "/saas/agency-plans/{param}",
+        "normalizedPath": "/saas/agency-plans/{}",
+        "sourceFile": "src/tools/saas-tools.ts",
+        "caller": "makeRequest"
+      },
+      {
+        "key": "POST /saas/bulk-disable-saas/{}",
         "method": "POST",
-        "path": "/saas-api/public-api/locations/bulk-enable",
-        "normalizedPath": "/saas-api/public-api/locations/bulk-enable",
+        "path": "/saas/bulk-disable-saas/{param}",
+        "normalizedPath": "/saas/bulk-disable-saas/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/locations/{}/subscription",
-        "method": "GET",
-        "path": "/saas-api/public-api/locations/{param}/subscription",
-        "normalizedPath": "/saas-api/public-api/locations/{}/subscription",
+        "key": "POST /saas/bulk-enable-saas/{}",
+        "method": "POST",
+        "path": "/saas/bulk-enable-saas/{param}",
+        "normalizedPath": "/saas/bulk-enable-saas/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/locations/by-company",
+        "key": "GET /saas/get-saas-subscription/{}",
         "method": "GET",
-        "path": "/saas-api/public-api/locations/by-company",
-        "normalizedPath": "/saas-api/public-api/locations/by-company",
+        "path": "/saas/get-saas-subscription/{param}",
+        "normalizedPath": "/saas/get-saas-subscription/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
-        "key": "GET /saas-api/public-api/plans/{}",
+        "key": "GET /saas/saas-locations/{}",
         "method": "GET",
-        "path": "/saas-api/public-api/plans/{param}",
-        "normalizedPath": "/saas-api/public-api/plans/{}",
+        "path": "/saas/saas-locations/{param}",
+        "normalizedPath": "/saas/saas-locations/{}",
+        "sourceFile": "src/tools/saas-tools.ts",
+        "caller": "makeRequest"
+      },
+      {
+        "key": "GET /saas/saas-plan/{}",
+        "method": "GET",
+        "path": "/saas/saas-plan/{param}",
+        "normalizedPath": "/saas/saas-plan/{}",
         "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
@@ -20249,6 +21820,14 @@
         "path": "/triggers/{param}/duplicate",
         "normalizedPath": "/triggers/{}/duplicate",
         "sourceFile": "src/tools/triggers-tools.ts",
+        "caller": "makeRequest"
+      },
+      {
+        "key": "GET /users",
+        "method": "GET",
+        "path": "/users/",
+        "normalizedPath": "/users",
+        "sourceFile": "src/tools/users-tools.ts",
         "caller": "makeRequest"
       },
       {
@@ -21740,62 +23319,6 @@
         "caller": "official-spec-generated"
       },
       {
-        "key": "POST /funnels/lookup/redirect",
-        "method": "POST",
-        "path": "/funnels/lookup/redirect",
-        "normalizedPath": "/funnels/lookup/redirect",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "PATCH /funnels/lookup/redirect/{}",
-        "method": "PATCH",
-        "path": "/funnels/lookup/redirect/{id}",
-        "normalizedPath": "/funnels/lookup/redirect/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "DELETE /funnels/lookup/redirect/{}",
-        "method": "DELETE",
-        "path": "/funnels/lookup/redirect/{id}",
-        "normalizedPath": "/funnels/lookup/redirect/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /funnels/lookup/redirect/list",
-        "method": "GET",
-        "path": "/funnels/lookup/redirect/list",
-        "normalizedPath": "/funnels/lookup/redirect/list",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /funnels/funnel/list",
-        "method": "GET",
-        "path": "/funnels/funnel/list",
-        "normalizedPath": "/funnels/funnel/list",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /funnels/page",
-        "method": "GET",
-        "path": "/funnels/page",
-        "normalizedPath": "/funnels/page",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /funnels/page/count",
-        "method": "GET",
-        "path": "/funnels/page/count",
-        "normalizedPath": "/funnels/page/count",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
         "key": "GET /invoices/settings",
         "method": "GET",
         "path": "/invoices/settings",
@@ -22036,6 +23559,14 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "GET /saas-api/public-api/locations",
+        "method": "GET",
+        "path": "/saas-api/public-api/locations",
+        "normalizedPath": "/saas-api/public-api/locations",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "PUT /saas-api/public-api/update-saas-subscription/{}",
         "method": "PUT",
         "path": "/saas-api/public-api/update-saas-subscription/{locationId}",
@@ -22112,94 +23643,6 @@
         "method": "GET",
         "path": "/saas-api/public-api/saas-plan/{planId}",
         "normalizedPath": "/saas-api/public-api/saas-plan/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /saas/locations",
-        "method": "GET",
-        "path": "/saas/locations",
-        "normalizedPath": "/saas/locations",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "PUT /saas/update-saas-subscription/{}",
-        "method": "PUT",
-        "path": "/saas/update-saas-subscription/{locationId}",
-        "normalizedPath": "/saas/update-saas-subscription/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "POST /saas/bulk-disable-saas/{}",
-        "method": "POST",
-        "path": "/saas/bulk-disable-saas/{companyId}",
-        "normalizedPath": "/saas/bulk-disable-saas/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "POST /saas/enable-saas/{}",
-        "method": "POST",
-        "path": "/saas/enable-saas/{locationId}",
-        "normalizedPath": "/saas/enable-saas/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "POST /saas/pause/{}",
-        "method": "POST",
-        "path": "/saas/pause/{locationId}",
-        "normalizedPath": "/saas/pause/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "POST /saas/update-rebilling/{}",
-        "method": "POST",
-        "path": "/saas/update-rebilling/{companyId}",
-        "normalizedPath": "/saas/update-rebilling/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /saas/agency-plans/{}",
-        "method": "GET",
-        "path": "/saas/agency-plans/{companyId}",
-        "normalizedPath": "/saas/agency-plans/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /saas/get-saas-subscription/{}",
-        "method": "GET",
-        "path": "/saas/get-saas-subscription/{locationId}",
-        "normalizedPath": "/saas/get-saas-subscription/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "POST /saas/bulk-enable-saas/{}",
-        "method": "POST",
-        "path": "/saas/bulk-enable-saas/{companyId}",
-        "normalizedPath": "/saas/bulk-enable-saas/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /saas/saas-locations/{}",
-        "method": "GET",
-        "path": "/saas/saas-locations/{companyId}",
-        "normalizedPath": "/saas/saas-locations/{}",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /saas/saas-plan/{}",
-        "method": "GET",
-        "path": "/saas/saas-plan/{planId}",
-        "normalizedPath": "/saas/saas-plan/{}",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -22416,14 +23859,6 @@
         "method": "GET",
         "path": "/surveys/submissions",
         "normalizedPath": "/surveys/submissions",
-        "sourceFile": "src/tools/official-spec-endpoints.json",
-        "caller": "official-spec-generated"
-      },
-      {
-        "key": "GET /users",
-        "method": "GET",
-        "path": "/users/",
-        "normalizedPath": "/users",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -23292,10 +24727,82 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "DELETE /events-management/events/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}",
+        "normalizedPath": "/events-management/events/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /events-management/events/{}/exhibitors/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /events-management/events/{}/exhibitors/{}/members/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members/{memberId}",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}/members/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /events-management/events/{}/schedule-sessions/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/schedule-sessions/{scheduleSessionId}",
+        "normalizedPath": "/events-management/events/{}/schedule-sessions/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /events-management/events/{}/speakers/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/speakers/{speakerId}",
+        "normalizedPath": "/events-management/events/{}/speakers/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /events-management/events/{}/sponsor-tiers/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/sponsor-tiers/{sponsorTierId}",
+        "normalizedPath": "/events-management/events/{}/sponsor-tiers/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /events-management/events/{}/tickets/{}",
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/tickets/{ticketId}",
+        "normalizedPath": "/events-management/events/{}/tickets/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "DELETE /knowledge-bases/files/{}",
         "method": "DELETE",
         "path": "/knowledge-bases/files/{fileId}",
         "normalizedPath": "/knowledge-bases/files/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /links/folders/{}",
+        "method": "DELETE",
+        "path": "/links/folders/{folderId}",
+        "normalizedPath": "/links/folders/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /locations/{}/custom-values/{}",
+        "method": "DELETE",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -23312,6 +24819,14 @@
         "method": "DELETE",
         "path": "/opportunities/pipelines/{pipelineId}",
         "normalizedPath": "/opportunities/pipelines/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /opportunities/pipelines/{}/permissions",
+        "method": "DELETE",
+        "path": "/opportunities/pipelines/{pipelineId}/permissions",
+        "normalizedPath": "/opportunities/pipelines/{}/permissions",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -23408,6 +24923,38 @@
         "method": "DELETE",
         "path": "/social-media-posting/{locationId}/watermarks/{templateId}",
         "normalizedPath": "/social-media-posting/{}/watermarks/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /ticketing/categories/{}",
+        "method": "DELETE",
+        "path": "/ticketing/categories/{id}",
+        "normalizedPath": "/ticketing/categories/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /ticketing/priorities/{}",
+        "method": "DELETE",
+        "path": "/ticketing/priorities/{id}",
+        "normalizedPath": "/ticketing/priorities/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /ticketing/statuses/{}",
+        "method": "DELETE",
+        "path": "/ticketing/statuses/{id}",
+        "normalizedPath": "/ticketing/statuses/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "DELETE /ticketing/tickets/{}",
+        "method": "DELETE",
+        "path": "/ticketing/tickets/{ticketId}",
+        "normalizedPath": "/ticketing/tickets/{}",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -23836,6 +25383,166 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "GET /events-management/contacts/{}/attendees",
+        "method": "GET",
+        "path": "/events-management/contacts/{contactId}/attendees",
+        "normalizedPath": "/events-management/contacts/{}/attendees",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events",
+        "method": "GET",
+        "path": "/events-management/events",
+        "normalizedPath": "/events-management/events",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}",
+        "normalizedPath": "/events-management/events/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/attendees",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/attendees",
+        "normalizedPath": "/events-management/events/{}/attendees",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/attendees/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/attendees/{attendeeId}",
+        "normalizedPath": "/events-management/events/{}/attendees/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/exhibitor-tiers",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitor-tiers",
+        "normalizedPath": "/events-management/events/{}/exhibitor-tiers",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/exhibitors",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitors",
+        "normalizedPath": "/events-management/events/{}/exhibitors",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/exhibitors/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/exhibitors/{}/members",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}/members",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/registration-stats",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/registration-stats",
+        "normalizedPath": "/events-management/events/{}/registration-stats",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/revenue",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/revenue",
+        "normalizedPath": "/events-management/events/{}/revenue",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/schedule-sessions",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/schedule-sessions",
+        "normalizedPath": "/events-management/events/{}/schedule-sessions",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/schedule-sessions/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/schedule-sessions/{scheduleSessionId}",
+        "normalizedPath": "/events-management/events/{}/schedule-sessions/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/speakers",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/speakers",
+        "normalizedPath": "/events-management/events/{}/speakers",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/speakers/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/speakers/{speakerId}",
+        "normalizedPath": "/events-management/events/{}/speakers/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/sponsor-tiers",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/sponsor-tiers",
+        "normalizedPath": "/events-management/events/{}/sponsor-tiers",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/sponsor-tiers/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/sponsor-tiers/{sponsorTierId}",
+        "normalizedPath": "/events-management/events/{}/sponsor-tiers/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/tickets",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/tickets",
+        "normalizedPath": "/events-management/events/{}/tickets",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/tickets/{}",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/tickets/{ticketId}",
+        "normalizedPath": "/events-management/events/{}/tickets/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /events-management/events/{}/unpublish-eligibility",
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/unpublish-eligibility",
+        "normalizedPath": "/events-management/events/{}/unpublish-eligibility",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "GET /files/d/{}",
         "method": "GET",
         "path": "/files/d/{slug}",
@@ -23860,10 +25567,42 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "GET /links/folders/list",
+        "method": "GET",
+        "path": "/links/folders/list",
+        "normalizedPath": "/links/folders/list",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /locations/{}/custom-values",
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values",
+        "normalizedPath": "/locations/{}/custom-values",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /locations/{}/custom-values/{}",
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "GET /locations/{}/features",
         "method": "GET",
         "path": "/locations/{locationId}/features",
         "normalizedPath": "/locations/{}/features",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /marketplace/webhook/verification-key/{}",
+        "method": "GET",
+        "path": "/marketplace/webhook/verification-key/{kid}",
+        "normalizedPath": "/marketplace/webhook/verification-key/{}",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -23880,6 +25619,30 @@
         "method": "GET",
         "path": "/opportunities/pipelines/{pipelineId}",
         "normalizedPath": "/opportunities/pipelines/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /opportunities/pipelines/{}/permissions",
+        "method": "GET",
+        "path": "/opportunities/pipelines/{pipelineId}/permissions",
+        "normalizedPath": "/opportunities/pipelines/{}/permissions",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /opportunities/pipelines/permissions",
+        "method": "GET",
+        "path": "/opportunities/pipelines/permissions",
+        "normalizedPath": "/opportunities/pipelines/permissions",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /opportunities/pipelines/search",
+        "method": "GET",
+        "path": "/opportunities/pipelines/search",
+        "normalizedPath": "/opportunities/pipelines/search",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -24036,6 +25799,14 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "GET /reputation/integrations",
+        "method": "GET",
+        "path": "/reputation/integrations",
+        "normalizedPath": "/reputation/integrations",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "GET /saas/companies/{}/locations/{}/wallet-balance",
         "method": "GET",
         "path": "/saas/companies/{companyId}/locations/{locationId}/wallet-balance",
@@ -24072,6 +25843,38 @@
         "method": "GET",
         "path": "/social-media-posting/{locationId}/watermarks/{templateId}",
         "normalizedPath": "/social-media-posting/{}/watermarks/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /ticketing/categories",
+        "method": "GET",
+        "path": "/ticketing/categories",
+        "normalizedPath": "/ticketing/categories",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /ticketing/priorities",
+        "method": "GET",
+        "path": "/ticketing/priorities",
+        "normalizedPath": "/ticketing/priorities",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /ticketing/statuses",
+        "method": "GET",
+        "path": "/ticketing/statuses",
+        "normalizedPath": "/ticketing/statuses",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "GET /ticketing/tickets/{}",
+        "method": "GET",
+        "path": "/ticketing/tickets/{ticketId}",
+        "normalizedPath": "/ticketing/tickets/{}",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -24204,10 +26007,74 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "PATCH /events-management/events/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}",
+        "normalizedPath": "/events-management/events/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /events-management/events/{}/exhibitors/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /events-management/events/{}/exhibitors/{}/members/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members/{memberId}",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}/members/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /events-management/events/{}/schedule-sessions/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/schedule-sessions/{scheduleSessionId}",
+        "normalizedPath": "/events-management/events/{}/schedule-sessions/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /events-management/events/{}/speakers/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/speakers/{speakerId}",
+        "normalizedPath": "/events-management/events/{}/speakers/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /events-management/events/{}/sponsor-tiers/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/sponsor-tiers/{sponsorTierId}",
+        "normalizedPath": "/events-management/events/{}/sponsor-tiers/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /events-management/events/{}/tickets/{}",
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/tickets/{ticketId}",
+        "normalizedPath": "/events-management/events/{}/tickets/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "PATCH /locations/{}/features",
         "method": "PATCH",
         "path": "/locations/{locationId}/features",
         "normalizedPath": "/locations/{}/features",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /opportunities/pipelines/{}/position",
+        "method": "PATCH",
+        "path": "/opportunities/pipelines/{pipelineId}/position",
+        "normalizedPath": "/opportunities/pipelines/{}/position",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -24248,6 +26115,38 @@
         "method": "PATCH",
         "path": "/projects/tasks/{taskId}/comments/{commentId}",
         "normalizedPath": "/projects/tasks/{}/comments/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /ticketing/categories/{}",
+        "method": "PATCH",
+        "path": "/ticketing/categories/{id}",
+        "normalizedPath": "/ticketing/categories/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /ticketing/priorities/{}",
+        "method": "PATCH",
+        "path": "/ticketing/priorities/{id}",
+        "normalizedPath": "/ticketing/priorities/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /ticketing/statuses/{}",
+        "method": "PATCH",
+        "path": "/ticketing/statuses/{id}",
+        "normalizedPath": "/ticketing/statuses/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PATCH /ticketing/tickets/{}",
+        "method": "PATCH",
+        "path": "/ticketing/tickets/{ticketId}",
+        "normalizedPath": "/ticketing/tickets/{}",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -24660,6 +26559,94 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "POST /events-management/events",
+        "method": "POST",
+        "path": "/events-management/events",
+        "normalizedPath": "/events-management/events",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /events-management/events/{}/attendees/{}/cancel",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/attendees/{attendeeId}/cancel",
+        "normalizedPath": "/events-management/events/{}/attendees/{}/cancel",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /events-management/events/{}/check-ins",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/check-ins",
+        "normalizedPath": "/events-management/events/{}/check-ins",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /events-management/events/{}/exhibitors",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/exhibitors",
+        "normalizedPath": "/events-management/events/{}/exhibitors",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /events-management/events/{}/exhibitors/{}/members",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members",
+        "normalizedPath": "/events-management/events/{}/exhibitors/{}/members",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /events-management/events/{}/publish",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/publish",
+        "normalizedPath": "/events-management/events/{}/publish",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /events-management/events/{}/schedule-sessions",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/schedule-sessions",
+        "normalizedPath": "/events-management/events/{}/schedule-sessions",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /events-management/events/{}/speakers",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/speakers",
+        "normalizedPath": "/events-management/events/{}/speakers",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /events-management/events/{}/sponsor-tiers",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/sponsor-tiers",
+        "normalizedPath": "/events-management/events/{}/sponsor-tiers",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /events-management/events/{}/tickets",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/tickets",
+        "normalizedPath": "/events-management/events/{}/tickets",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /events-management/events/{}/unpublish",
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/unpublish",
+        "normalizedPath": "/events-management/events/{}/unpublish",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "POST /knowledge-bases/crawler/sitemap-preview",
         "method": "POST",
         "path": "/knowledge-bases/crawler/sitemap-preview",
@@ -24676,6 +26663,62 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "POST /links/bulk/delete",
+        "method": "POST",
+        "path": "/links/bulk/delete",
+        "normalizedPath": "/links/bulk/delete",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /links/folders",
+        "method": "POST",
+        "path": "/links/folders",
+        "normalizedPath": "/links/folders",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /links/folders/bulk/delete",
+        "method": "POST",
+        "path": "/links/folders/bulk/delete",
+        "normalizedPath": "/links/folders/bulk/delete",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /links/folders/move",
+        "method": "POST",
+        "path": "/links/folders/move",
+        "normalizedPath": "/links/folders/move",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /locations/{}/custom-values",
+        "method": "POST",
+        "path": "/locations/{locationId}/custom-values",
+        "normalizedPath": "/locations/{}/custom-values",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /opportunities/forecast/slippage",
+        "method": "POST",
+        "path": "/opportunities/forecast/slippage",
+        "normalizedPath": "/opportunities/forecast/slippage",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /opportunities/forecast/summary",
+        "method": "POST",
+        "path": "/opportunities/forecast/summary",
+        "normalizedPath": "/opportunities/forecast/summary",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "POST /opportunities/lost-reason",
         "method": "POST",
         "path": "/opportunities/lost-reason",
@@ -24688,6 +26731,38 @@
         "method": "POST",
         "path": "/opportunities/pipelines",
         "normalizedPath": "/opportunities/pipelines",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /opportunities/pipelines/{}/clone",
+        "method": "POST",
+        "path": "/opportunities/pipelines/{pipelineId}/clone",
+        "normalizedPath": "/opportunities/pipelines/{}/clone",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /opportunities/pipelines/{}/duplicate",
+        "method": "POST",
+        "path": "/opportunities/pipelines/{pipelineId}/duplicate",
+        "normalizedPath": "/opportunities/pipelines/{}/duplicate",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /opportunities/pipelines/{}/restore",
+        "method": "POST",
+        "path": "/opportunities/pipelines/{pipelineId}/restore",
+        "normalizedPath": "/opportunities/pipelines/{}/restore",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /opportunities/pipelines/permissions",
+        "method": "POST",
+        "path": "/opportunities/pipelines/permissions",
+        "normalizedPath": "/opportunities/pipelines/permissions",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -24832,6 +26907,62 @@
         "method": "POST",
         "path": "/social-media-posting/{locationId}/watermarks/add-image-watermark",
         "normalizedPath": "/social-media-posting/{}/watermarks/add-image-watermark",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /ticketing/categories",
+        "method": "POST",
+        "path": "/ticketing/categories",
+        "normalizedPath": "/ticketing/categories",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /ticketing/categories/reorder",
+        "method": "POST",
+        "path": "/ticketing/categories/reorder",
+        "normalizedPath": "/ticketing/categories/reorder",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /ticketing/priorities",
+        "method": "POST",
+        "path": "/ticketing/priorities",
+        "normalizedPath": "/ticketing/priorities",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /ticketing/priorities/reorder",
+        "method": "POST",
+        "path": "/ticketing/priorities/reorder",
+        "normalizedPath": "/ticketing/priorities/reorder",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /ticketing/statuses",
+        "method": "POST",
+        "path": "/ticketing/statuses",
+        "normalizedPath": "/ticketing/statuses",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /ticketing/statuses/reorder",
+        "method": "POST",
+        "path": "/ticketing/statuses/reorder",
+        "normalizedPath": "/ticketing/statuses/reorder",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "POST /ticketing/tickets",
+        "method": "POST",
+        "path": "/ticketing/tickets",
+        "normalizedPath": "/ticketing/tickets",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -25028,10 +27159,34 @@
         "caller": "official-spec-generated"
       },
       {
+        "key": "PUT /links/folders/{}",
+        "method": "PUT",
+        "path": "/links/folders/{folderId}",
+        "normalizedPath": "/links/folders/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PUT /locations/{}/custom-values/{}",
+        "method": "PUT",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "normalizedPath": "/locations/{}/custom-values/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
         "key": "PUT /locations/{}/features",
         "method": "PUT",
         "path": "/locations/{locationId}/features",
         "normalizedPath": "/locations/{}/features",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PUT /opportunities/{}/restore",
+        "method": "PUT",
+        "path": "/opportunities/{id}/restore",
+        "normalizedPath": "/opportunities/{}/restore",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -25048,6 +27203,14 @@
         "method": "PUT",
         "path": "/opportunities/pipelines/{pipelineId}",
         "normalizedPath": "/opportunities/pipelines/{}",
+        "sourceFile": "src/tools/official-spec-endpoints.json",
+        "caller": "official-spec-generated"
+      },
+      {
+        "key": "PUT /opportunities/pipelines/{}/permissions",
+        "method": "PUT",
+        "path": "/opportunities/pipelines/{pipelineId}/permissions",
+        "normalizedPath": "/opportunities/pipelines/{}/permissions",
         "sourceFile": "src/tools/official-spec-endpoints.json",
         "caller": "official-spec-generated"
       },
@@ -25108,12 +27271,12 @@
         "caller": "official-spec-generated"
       }
     ],
-    "filesScanned": 115
+    "filesScanned": 143
   },
   "comparison": {
-    "coveredCount": 925,
-    "officialUniqueCount": 925,
-    "localUniqueCount": 1171,
+    "coveredCount": 1018,
+    "officialUniqueCount": 1018,
+    "localUniqueCount": 1243,
     "coveragePercent": 100,
     "missingOfficial": [],
     "localOnly": [
@@ -25243,14 +27406,6 @@
         "path": "/email-isv/domains/{param}",
         "normalizedPath": "/email-isv/domains/{}",
         "sourceFile": "src/tools/email-isv-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "DELETE /funnels/{}/redirect/{}",
-        "method": "DELETE",
-        "path": "/funnels/{param}/redirect/{param}",
-        "normalizedPath": "/funnels/{}/redirect/{}",
-        "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
@@ -25702,46 +27857,6 @@
         "caller": "makeRequest"
       },
       {
-        "key": "GET /funnels",
-        "method": "GET",
-        "path": "/funnels/",
-        "normalizedPath": "/funnels",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /funnels/{}",
-        "method": "GET",
-        "path": "/funnels/{param}",
-        "normalizedPath": "/funnels/{}",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /funnels/{}/pages",
-        "method": "GET",
-        "path": "/funnels/{param}/pages",
-        "normalizedPath": "/funnels/{}/pages",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /funnels/{}/pages/count",
-        "method": "GET",
-        "path": "/funnels/{param}/pages/count",
-        "normalizedPath": "/funnels/{}/pages/count",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /funnels/{}/redirect",
-        "method": "GET",
-        "path": "/funnels/{param}/redirect",
-        "normalizedPath": "/funnels/{}/redirect",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
         "key": "GET /integrations/connected",
         "method": "GET",
         "path": "/integrations/connected",
@@ -26078,22 +28193,6 @@
         "caller": "makeRequest"
       },
       {
-        "key": "GET /reputation/reviews",
-        "method": "GET",
-        "path": "/reputation/reviews",
-        "normalizedPath": "/reputation/reviews",
-        "sourceFile": "src/tools/reputation-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /reputation/reviews/{}",
-        "method": "GET",
-        "path": "/reputation/reviews/{param}",
-        "normalizedPath": "/reputation/reviews/{}",
-        "sourceFile": "src/tools/reputation-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
         "key": "GET /reputation/stats",
         "method": "GET",
         "path": "/reputation/stats",
@@ -26107,46 +28206,6 @@
         "path": "/reputation/widget",
         "normalizedPath": "/reputation/widget",
         "sourceFile": "src/tools/reputation-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/locations/by-company",
-        "method": "GET",
-        "path": "/saas-api/public-api/locations/by-company",
-        "normalizedPath": "/saas-api/public-api/locations/by-company",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/locations/{}",
-        "method": "GET",
-        "path": "/saas-api/public-api/locations/{param}",
-        "normalizedPath": "/saas-api/public-api/locations/{}",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/locations/{}/subscription",
-        "method": "GET",
-        "path": "/saas-api/public-api/locations/{param}/subscription",
-        "normalizedPath": "/saas-api/public-api/locations/{}/subscription",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/plans",
-        "method": "GET",
-        "path": "/saas-api/public-api/plans",
-        "normalizedPath": "/saas-api/public-api/plans",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "GET /saas-api/public-api/plans/{}",
-        "method": "GET",
-        "path": "/saas-api/public-api/plans/{param}",
-        "normalizedPath": "/saas-api/public-api/plans/{}",
-        "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
@@ -26347,14 +28406,6 @@
         "path": "/email-isv/providers/default",
         "normalizedPath": "/email-isv/providers/default",
         "sourceFile": "src/tools/email-isv-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "PATCH /funnels/{}/redirect/{}",
-        "method": "PATCH",
-        "path": "/funnels/{param}/redirect/{param}",
-        "normalizedPath": "/funnels/{}/redirect/{}",
-        "sourceFile": "src/tools/funnels-tools.ts",
         "caller": "makeRequest"
       },
       {
@@ -26622,14 +28673,6 @@
         "caller": "makeRequest"
       },
       {
-        "key": "POST /funnels/{}/redirect",
-        "method": "POST",
-        "path": "/funnels/{param}/redirect",
-        "normalizedPath": "/funnels/{}/redirect",
-        "sourceFile": "src/tools/funnels-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
         "key": "POST /notes/{}/restore",
         "method": "POST",
         "path": "/notes/{param}/restore",
@@ -26715,38 +28758,6 @@
         "path": "/reputation/reviews/{param}/reply",
         "normalizedPath": "/reputation/reviews/{}/reply",
         "sourceFile": "src/tools/reputation-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /saas-api/public-api/locations/bulk-disable",
-        "method": "POST",
-        "path": "/saas-api/public-api/locations/bulk-disable",
-        "normalizedPath": "/saas-api/public-api/locations/bulk-disable",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /saas-api/public-api/locations/bulk-enable",
-        "method": "POST",
-        "path": "/saas-api/public-api/locations/bulk-enable",
-        "normalizedPath": "/saas-api/public-api/locations/bulk-enable",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /saas-api/public-api/locations/{}/enable",
-        "method": "POST",
-        "path": "/saas-api/public-api/locations/{param}/enable",
-        "normalizedPath": "/saas-api/public-api/locations/{}/enable",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "POST /saas-api/public-api/locations/{}/pause",
-        "method": "POST",
-        "path": "/saas-api/public-api/locations/{param}/pause",
-        "normalizedPath": "/saas-api/public-api/locations/{}/pause",
-        "sourceFile": "src/tools/saas-tools.ts",
         "caller": "makeRequest"
       },
       {
@@ -27030,22 +29041,6 @@
         "caller": "makeRequest"
       },
       {
-        "key": "PUT /saas-api/public-api/locations/{}/subscription",
-        "method": "PUT",
-        "path": "/saas-api/public-api/locations/{param}/subscription",
-        "normalizedPath": "/saas-api/public-api/locations/{}/subscription",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
-        "key": "PUT /saas-api/public-api/rebilling",
-        "method": "PUT",
-        "path": "/saas-api/public-api/rebilling",
-        "normalizedPath": "/saas-api/public-api/rebilling",
-        "sourceFile": "src/tools/saas-tools.ts",
-        "caller": "makeRequest"
-      },
-      {
         "key": "PUT /surveys/{}",
         "method": "PUT",
         "path": "/surveys/{param}",
@@ -27198,18 +29193,18 @@
         "missing": 0
       },
       "links": {
-        "official": 6,
-        "covered": 6,
+        "official": 13,
+        "covered": 13,
         "missing": 0
       },
       "locations": {
-        "official": 35,
-        "covered": 35,
+        "official": 40,
+        "covered": 40,
         "missing": 0
       },
       "marketplace": {
-        "official": 9,
-        "covered": 9,
+        "official": 10,
+        "covered": 10,
         "missing": 0
       },
       "medias": {
@@ -27223,13 +29218,13 @@
         "missing": 0
       },
       "objects": {
-        "official": 15,
-        "covered": 15,
+        "official": 9,
+        "covered": 9,
         "missing": 0
       },
       "opportunities": {
-        "official": 26,
-        "covered": 26,
+        "official": 39,
+        "covered": 39,
         "missing": 0
       },
       "payments": {
@@ -27312,6 +29307,16 @@
         "covered": 6,
         "missing": 0
       },
+      "events-management": {
+        "official": 45,
+        "covered": 45,
+        "missing": 0
+      },
+      "notes": {
+        "official": 6,
+        "covered": 6,
+        "missing": 0
+      },
       "projects": {
         "official": 45,
         "covered": 45,
@@ -27322,6 +29327,11 @@
         "covered": 8,
         "missing": 0
       },
+      "ticketing": {
+        "official": 19,
+        "covered": 19,
+        "missing": 0
+      },
       "clientportal-ai": {
         "official": 29,
         "covered": 29,
@@ -27330,6 +29340,11 @@
       "files": {
         "official": 1,
         "covered": 1,
+        "missing": 0
+      },
+      "reputation": {
+        "official": 3,
+        "covered": 3,
         "missing": 0
       },
       "wallet": {

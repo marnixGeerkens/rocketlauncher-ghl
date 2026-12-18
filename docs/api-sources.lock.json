@@ -7,11 +7,11 @@
     "branch": "main",
     "commit": "0af86a4cbd48c66a4071c7e509d1079f9f10ed17",
     "tag": "0af86a4",
-    "expectedEndpointReferences": 925,
-    "expectedUniqueEndpoints": 925
+    "expectedEndpointReferences": 1018,
+    "expectedUniqueEndpoints": 1018
   },
   "liveDocsSupplemental": {
-    "expectedEndpointReferences": 262,
+    "expectedEndpointReferences": 355,
     "endpoints": [
       {
         "method": "DELETE",
@@ -159,6 +159,69 @@
       },
       {
         "method": "DELETE",
+        "path": "/events-management/events/{eventId}",
+        "app": "events-management",
+        "operationId": "deleteAnEvent",
+        "source": "live-docs:v3/events-management/delete-event",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}",
+        "app": "events-management",
+        "operationId": "deleteAnExhibitor",
+        "source": "live-docs:v3/events-management/delete-exhibitor",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members/{memberId}",
+        "app": "events-management",
+        "operationId": "removeABoothMember",
+        "source": "live-docs:v3/events-management/delete-exhibitor-member",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/schedule-sessions/{scheduleSessionId}",
+        "app": "events-management",
+        "operationId": "deleteAScheduleSession",
+        "source": "live-docs:v3/events-management/delete-schedule-session",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/speakers/{speakerId}",
+        "app": "events-management",
+        "operationId": "deleteASpeaker",
+        "source": "live-docs:v3/events-management/delete-speaker",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/sponsor-tiers/{sponsorTierId}",
+        "app": "events-management",
+        "operationId": "deleteASponsorTier",
+        "source": "live-docs:v3/events-management/delete-sponsor-tier",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/events-management/events/{eventId}/tickets/{ticketId}",
+        "app": "events-management",
+        "operationId": "deleteATicket",
+        "source": "live-docs:v3/events-management/delete-ticket",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
         "path": "/knowledge-bases/files/{fileId}",
         "app": "knowledge-base",
         "operationId": "deleteAFileFromKnowledgeBase",
@@ -168,10 +231,28 @@
       },
       {
         "method": "DELETE",
+        "path": "/links/folders/{folderId}",
+        "app": "links",
+        "operationId": "deleteTriggerLinkFolder",
+        "source": "live-docs:v3/links/delete-trigger-link-folder",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "app": "locations",
+        "operationId": "deleteCustomValue",
+        "source": "live-docs:v3/locations/delete-custom-value-v-3",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
         "path": "/notes/{id}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "deleteNote",
-        "source": "live-docs:v3/objects/delete-note",
+        "source": "live-docs:v3/notes/delete-note",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -190,6 +271,15 @@
         "app": "opportunities",
         "operationId": "deletePipeline",
         "source": "live-docs:v3/opportunities/delete-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/opportunities/pipelines/{pipelineId}/permissions",
+        "app": "opportunities",
+        "operationId": "deletePipelinePermissions",
+        "source": "live-docs:v3/opportunities/delete-pipeline-permissions",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -298,6 +388,42 @@
         "app": "social-planner",
         "operationId": "deleteAWatermarkTemplateById",
         "source": "live-docs:v3/social-planner/delete-watermark",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/ticketing/categories/{id}",
+        "app": "ticketing",
+        "operationId": "deleteTicketCategory",
+        "source": "live-docs:v3/ticketing/delete-ticket-category",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/ticketing/priorities/{id}",
+        "app": "ticketing",
+        "operationId": "deleteTicketPriority",
+        "source": "live-docs:v3/ticketing/delete-ticket-priority",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/ticketing/statuses/{id}",
+        "app": "ticketing",
+        "operationId": "deleteTicketStatus",
+        "source": "live-docs:v3/ticketing/delete-ticket-status",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "DELETE",
+        "path": "/ticketing/tickets/{ticketId}",
+        "app": "ticketing",
+        "operationId": "deleteTicket",
+        "source": "live-docs:v3/ticketing/delete-ticket",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -834,6 +960,186 @@
       },
       {
         "method": "GET",
+        "path": "/events-management/contacts/{contactId}/attendees",
+        "app": "events-management",
+        "operationId": "listAttendeesOfAContact",
+        "source": "live-docs:v3/events-management/list-contact-attendees",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events",
+        "app": "events-management",
+        "operationId": "listEvents",
+        "source": "live-docs:v3/events-management/list-events",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}",
+        "app": "events-management",
+        "operationId": "getAnEvent",
+        "source": "live-docs:v3/events-management/get-event",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/attendees",
+        "app": "events-management",
+        "operationId": "listAttendeesOfAnEvent",
+        "source": "live-docs:v3/events-management/list-event-attendees",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/attendees/{attendeeId}",
+        "app": "events-management",
+        "operationId": "getAnAttendee",
+        "source": "live-docs:v3/events-management/get-attendee",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitor-tiers",
+        "app": "events-management",
+        "operationId": "listExhibitorTiers",
+        "source": "live-docs:v3/events-management/list-exhibitor-tiers",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitors",
+        "app": "events-management",
+        "operationId": "listExhibitors",
+        "source": "live-docs:v3/events-management/list-exhibitors",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}",
+        "app": "events-management",
+        "operationId": "getAnExhibitor",
+        "source": "live-docs:v3/events-management/get-exhibitor",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members",
+        "app": "events-management",
+        "operationId": "listBoothMembers",
+        "source": "live-docs:v3/events-management/list-exhibitor-members",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/registration-stats",
+        "app": "events-management",
+        "operationId": "getRegistrationCountsForAnEvent",
+        "source": "live-docs:v3/events-management/get-event-registration-stats",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/revenue",
+        "app": "events-management",
+        "operationId": "getRevenueForAnEvent",
+        "source": "live-docs:v3/events-management/get-event-revenue",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/schedule-sessions",
+        "app": "events-management",
+        "operationId": "listScheduleSessions",
+        "source": "live-docs:v3/events-management/list-schedule-sessions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/schedule-sessions/{scheduleSessionId}",
+        "app": "events-management",
+        "operationId": "getAScheduleSession",
+        "source": "live-docs:v3/events-management/get-schedule-session",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/speakers",
+        "app": "events-management",
+        "operationId": "listSpeakers",
+        "source": "live-docs:v3/events-management/list-speakers",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/speakers/{speakerId}",
+        "app": "events-management",
+        "operationId": "getASpeaker",
+        "source": "live-docs:v3/events-management/get-speaker",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/sponsor-tiers",
+        "app": "events-management",
+        "operationId": "listSponsorTiersWithSponsors",
+        "source": "live-docs:v3/events-management/list-sponsor-tiers",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/sponsor-tiers/{sponsorTierId}",
+        "app": "events-management",
+        "operationId": "getASponsorTier",
+        "source": "live-docs:v3/events-management/get-sponsor-tier",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/tickets",
+        "app": "events-management",
+        "operationId": "listTickets",
+        "source": "live-docs:v3/events-management/list-tickets",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/tickets/{ticketId}",
+        "app": "events-management",
+        "operationId": "getATicket",
+        "source": "live-docs:v3/events-management/get-ticket",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/events-management/events/{eventId}/unpublish-eligibility",
+        "app": "events-management",
+        "operationId": "checkWhetherAnEventCanBeUnpublished",
+        "source": "live-docs:v3/events-management/get-event-unpublish-eligibility",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
         "path": "/files/d/{slug}",
         "app": "files",
         "operationId": "getFile",
@@ -861,6 +1167,33 @@
       },
       {
         "method": "GET",
+        "path": "/links/folders/list",
+        "app": "links",
+        "operationId": "listTriggerLinkFolders",
+        "source": "live-docs:v3/links/list-trigger-link-folders",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values",
+        "app": "locations",
+        "operationId": "getCustomValues",
+        "source": "live-docs:v3/locations/get-custom-values-v-3",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "app": "locations",
+        "operationId": "getCustomValue",
+        "source": "live-docs:v3/locations/get-custom-value-v-3",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
         "path": "/locations/{locationId}/features",
         "app": "locations",
         "operationId": "getSubaccountFeatures",
@@ -870,10 +1203,19 @@
       },
       {
         "method": "GET",
+        "path": "/marketplace/webhook/verification-key/{kid}",
+        "app": "marketplace",
+        "operationId": "getWebhookVerificationKey",
+        "source": "live-docs:v3/marketplace/get-verification-key",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
         "path": "/notes/{id}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "getNote",
-        "source": "live-docs:v3/objects/get-note",
+        "source": "live-docs:v3/notes/get-note",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -892,6 +1234,33 @@
         "app": "opportunities",
         "operationId": "getPipeline",
         "source": "live-docs:v3/opportunities/get-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/opportunities/pipelines/{pipelineId}/permissions",
+        "app": "opportunities",
+        "operationId": "getPipelinePermissions",
+        "source": "live-docs:v3/opportunities/get-pipeline-permissions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/opportunities/pipelines/permissions",
+        "app": "opportunities",
+        "operationId": "listPipelinePermissions",
+        "source": "live-docs:v3/opportunities/list-pipeline-permissions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/opportunities/pipelines/search",
+        "app": "opportunities",
+        "operationId": "getPipelineByStageOrPipelineId",
+        "source": "live-docs:v3/opportunities/get-pipeline-by-stage-or-id",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -1068,6 +1437,33 @@
       },
       {
         "method": "GET",
+        "path": "/reputation/integrations",
+        "app": "reputation",
+        "operationId": "listIntegrations",
+        "source": "live-docs:v3/reputation/list-integrations",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/reputation/reviews",
+        "app": "reputation",
+        "operationId": "listReviews",
+        "source": "live-docs:v3/reputation/list-reviews",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/reputation/reviews/{reviewId}",
+        "app": "reputation",
+        "operationId": "getAReview",
+        "source": "live-docs:v3/reputation/get-review",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
         "path": "/saas/companies/{companyId}/locations/{locationId}/wallet-balance",
         "app": "saas-api",
         "operationId": "getLocationWalletBalance",
@@ -1108,6 +1504,42 @@
         "app": "social-planner",
         "operationId": "getAWatermarkTemplateById",
         "source": "live-docs:v3/social-planner/get-watermark",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ticketing/categories",
+        "app": "ticketing",
+        "operationId": "listTicketCategories",
+        "source": "live-docs:v3/ticketing/list-ticket-categories",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ticketing/priorities",
+        "app": "ticketing",
+        "operationId": "listTicketPriorities",
+        "source": "live-docs:v3/ticketing/list-ticket-priorities",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ticketing/statuses",
+        "app": "ticketing",
+        "operationId": "listTicketStatuses",
+        "source": "live-docs:v3/ticketing/list-ticket-statuses",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "GET",
+        "path": "/ticketing/tickets/{ticketId}",
+        "app": "ticketing",
+        "operationId": "getTicket",
+        "source": "live-docs:v3/ticketing/get-ticket",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -1275,10 +1707,82 @@
       },
       {
         "method": "PATCH",
+        "path": "/events-management/events/{eventId}",
+        "app": "events-management",
+        "operationId": "updateAnEvent",
+        "source": "live-docs:v3/events-management/update-event",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}",
+        "app": "events-management",
+        "operationId": "updateAnExhibitor",
+        "source": "live-docs:v3/events-management/update-exhibitor",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members/{memberId}",
+        "app": "events-management",
+        "operationId": "updateABoothMember",
+        "source": "live-docs:v3/events-management/update-exhibitor-member",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/schedule-sessions/{scheduleSessionId}",
+        "app": "events-management",
+        "operationId": "updateAScheduleSession",
+        "source": "live-docs:v3/events-management/update-schedule-session",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/speakers/{speakerId}",
+        "app": "events-management",
+        "operationId": "updateASpeaker",
+        "source": "live-docs:v3/events-management/update-speaker",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/sponsor-tiers/{sponsorTierId}",
+        "app": "events-management",
+        "operationId": "updateASponsorTierAndItsSponsors",
+        "source": "live-docs:v3/events-management/update-sponsor-tier",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/events-management/events/{eventId}/tickets/{ticketId}",
+        "app": "events-management",
+        "operationId": "updateATicket",
+        "source": "live-docs:v3/events-management/update-ticket",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
         "path": "/locations/{locationId}/features",
         "app": "locations",
         "operationId": "partiallyUpdateSubaccountFeatures",
         "source": "live-docs:v3/locations/patch-location-permissions",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/opportunities/pipelines/{pipelineId}/position",
+        "app": "opportunities",
+        "operationId": "updatePipelinePosition",
+        "source": "live-docs:v3/opportunities/update-pipeline-position",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -1324,6 +1828,42 @@
         "app": "projects",
         "operationId": "updateAComment",
         "source": "live-docs:v3/projects/update-projects-task-comment",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/ticketing/categories/{id}",
+        "app": "ticketing",
+        "operationId": "updateTicketCategory",
+        "source": "live-docs:v3/ticketing/update-ticket-category",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/ticketing/priorities/{id}",
+        "app": "ticketing",
+        "operationId": "updateTicketPriority",
+        "source": "live-docs:v3/ticketing/update-ticket-priority",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/ticketing/statuses/{id}",
+        "app": "ticketing",
+        "operationId": "updateTicketStatus",
+        "source": "live-docs:v3/ticketing/update-ticket-status",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PATCH",
+        "path": "/ticketing/tickets/{ticketId}",
+        "app": "ticketing",
+        "operationId": "updateTicket",
+        "source": "live-docs:v3/ticketing/update-ticket",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -1833,6 +2373,105 @@
       },
       {
         "method": "POST",
+        "path": "/events-management/events",
+        "app": "events-management",
+        "operationId": "createAnEvent",
+        "source": "live-docs:v3/events-management/create-event",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/attendees/{attendeeId}/cancel",
+        "app": "events-management",
+        "operationId": "cancelARegistration",
+        "source": "live-docs:v3/events-management/cancel-attendee",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/check-ins",
+        "app": "events-management",
+        "operationId": "checkInAnAttendee",
+        "source": "live-docs:v3/events-management/create-check-in",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/exhibitors",
+        "app": "events-management",
+        "operationId": "createAnExhibitor",
+        "source": "live-docs:v3/events-management/create-exhibitor",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/exhibitors/{exhibitorId}/members",
+        "app": "events-management",
+        "operationId": "addABoothMember",
+        "source": "live-docs:v3/events-management/create-exhibitor-member",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/publish",
+        "app": "events-management",
+        "operationId": "publishAnEvent",
+        "source": "live-docs:v3/events-management/publish-event",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/schedule-sessions",
+        "app": "events-management",
+        "operationId": "createAScheduleSession",
+        "source": "live-docs:v3/events-management/create-schedule-session",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/speakers",
+        "app": "events-management",
+        "operationId": "createASpeaker",
+        "source": "live-docs:v3/events-management/create-speaker",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/sponsor-tiers",
+        "app": "events-management",
+        "operationId": "createASponsorTier",
+        "source": "live-docs:v3/events-management/create-sponsor-tier",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/tickets",
+        "app": "events-management",
+        "operationId": "createATicket",
+        "source": "live-docs:v3/events-management/create-ticket",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/events-management/events/{eventId}/unpublish",
+        "app": "events-management",
+        "operationId": "unpublishAnEvent",
+        "source": "live-docs:v3/events-management/unpublish-event",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
         "path": "/knowledge-bases/crawler/sitemap-preview",
         "app": "knowledge-base",
         "operationId": "previewSitemapUrls",
@@ -1851,19 +2490,82 @@
       },
       {
         "method": "POST",
+        "path": "/links/bulk/delete",
+        "app": "links",
+        "operationId": "bulkDeleteTriggerLinks",
+        "source": "live-docs:v3/links/bulk-delete-trigger-links",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/links/folders",
+        "app": "links",
+        "operationId": "createTriggerLinkFolder",
+        "source": "live-docs:v3/links/create-trigger-link-folder",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/links/folders/bulk/delete",
+        "app": "links",
+        "operationId": "bulkDeleteTriggerLinkFolders",
+        "source": "live-docs:v3/links/bulk-delete-trigger-link-folders",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/links/folders/move",
+        "app": "links",
+        "operationId": "moveTriggerLinksToFolder",
+        "source": "live-docs:v3/links/move-trigger-links-to-folder",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/locations/{locationId}/custom-values",
+        "app": "locations",
+        "operationId": "createCustomValue",
+        "source": "live-docs:v3/locations/create-custom-value-v-3",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
         "path": "/notes/",
-        "app": "objects",
+        "app": "notes",
         "operationId": "createNote",
-        "source": "live-docs:v3/objects/create-note",
+        "source": "live-docs:v3/notes/create-note",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
       {
         "method": "POST",
         "path": "/notes/search",
-        "app": "objects",
+        "app": "notes",
         "operationId": "searchNotes",
-        "source": "live-docs:v3/objects/search-notes",
+        "source": "live-docs:v3/notes/search-notes",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/opportunities/forecast/slippage",
+        "app": "opportunities",
+        "operationId": "getForecastSlippage",
+        "source": "live-docs:v3/opportunities/get-forecast-slippage",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/opportunities/forecast/summary",
+        "app": "opportunities",
+        "operationId": "getForecastSummary",
+        "source": "live-docs:v3/opportunities/get-forecast-summary",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -1882,6 +2584,42 @@
         "app": "opportunities",
         "operationId": "createPipeline",
         "source": "live-docs:v3/opportunities/create-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/opportunities/pipelines/{pipelineId}/clone",
+        "app": "opportunities",
+        "operationId": "clonePipeline",
+        "source": "live-docs:v3/opportunities/clone-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/opportunities/pipelines/{pipelineId}/duplicate",
+        "app": "opportunities",
+        "operationId": "copyPipelineToSubaccounts",
+        "source": "live-docs:v3/opportunities/duplicate-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/opportunities/pipelines/{pipelineId}/restore",
+        "app": "opportunities",
+        "operationId": "restorePipeline",
+        "source": "live-docs:v3/opportunities/restore-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/opportunities/pipelines/permissions",
+        "app": "opportunities",
+        "operationId": "createPipelinePermissions",
+        "source": "live-docs:v3/opportunities/create-pipeline-permissions",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -2044,6 +2782,69 @@
         "app": "social-planner",
         "operationId": "applyWatermarkToAnImage",
         "source": "live-docs:v3/social-planner/add-watermark-on-image",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ticketing/categories",
+        "app": "ticketing",
+        "operationId": "createTicketCategory",
+        "source": "live-docs:v3/ticketing/create-ticket-category",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ticketing/categories/reorder",
+        "app": "ticketing",
+        "operationId": "reorderTicketCategories",
+        "source": "live-docs:v3/ticketing/reorder-ticket-categories",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ticketing/priorities",
+        "app": "ticketing",
+        "operationId": "createTicketPriority",
+        "source": "live-docs:v3/ticketing/create-ticket-priority",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ticketing/priorities/reorder",
+        "app": "ticketing",
+        "operationId": "reorderTicketPriorities",
+        "source": "live-docs:v3/ticketing/reorder-ticket-priorities",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ticketing/statuses",
+        "app": "ticketing",
+        "operationId": "createTicketStatus",
+        "source": "live-docs:v3/ticketing/create-ticket-status",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ticketing/statuses/reorder",
+        "app": "ticketing",
+        "operationId": "reorderTicketStatuses",
+        "source": "live-docs:v3/ticketing/reorder-ticket-statuses",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "POST",
+        "path": "/ticketing/tickets",
+        "app": "ticketing",
+        "operationId": "createTicket",
+        "source": "live-docs:v3/ticketing/create-ticket",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -2265,6 +3066,24 @@
       },
       {
         "method": "PUT",
+        "path": "/links/folders/{folderId}",
+        "app": "links",
+        "operationId": "renameTriggerLinkFolder",
+        "source": "live-docs:v3/links/rename-trigger-link-folder",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/locations/{locationId}/custom-values/{id}",
+        "app": "locations",
+        "operationId": "updateCustomValue",
+        "source": "live-docs:v3/locations/update-custom-value-v-3",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
         "path": "/locations/{locationId}/features",
         "app": "locations",
         "operationId": "updateSubaccountFeatures",
@@ -2275,18 +3094,27 @@
       {
         "method": "PUT",
         "path": "/notes/{id}",
-        "app": "objects",
+        "app": "notes",
         "operationId": "updateNote",
-        "source": "live-docs:v3/objects/update-note",
+        "source": "live-docs:v3/notes/update-note",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
       {
         "method": "PUT",
         "path": "/notes/{id}/relations",
-        "app": "objects",
+        "app": "notes",
         "operationId": "updateNoteRelations",
-        "source": "live-docs:v3/objects/update-note-relations",
+        "source": "live-docs:v3/notes/update-note-relations",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/opportunities/{id}/restore",
+        "app": "opportunities",
+        "operationId": "restoreOpportunity",
+        "source": "live-docs:v3/opportunities/restore-opportunity",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
@@ -2305,6 +3133,15 @@
         "app": "opportunities",
         "operationId": "updatePipeline",
         "source": "live-docs:v3/opportunities/update-pipeline",
+        "version": "v3",
+        "verifiedDate": "2026-11-26"
+      },
+      {
+        "method": "PUT",
+        "path": "/opportunities/pipelines/{pipelineId}/permissions",
+        "app": "opportunities",
+        "operationId": "updatePipelinePermissions",
+        "source": "live-docs:v3/opportunities/update-pipeline-permissions",
         "version": "v3",
         "verifiedDate": "2026-11-26"
       },
